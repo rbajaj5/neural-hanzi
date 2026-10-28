@@ -11,3 +11,5 @@ build/
 .warp-cache/
 run_outputs/
 !examples/drone_fleet/evidence_v2/*.json.gz
+/videos/*
+!/videos/README.md

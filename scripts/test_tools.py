@@ -11,9 +11,35 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import assets
 import run_freshness_pilot as pilot
 from summarize_pilot import waiting_metrics
+from collect_videos import copy_verified, sha256, candidates, is_finished
 
 
 class ToolTests(unittest.TestCase):
+    def test_video_copy_is_idempotent_and_does_not_overwrite(self):
+        test_root = pilot.ROOT / "build" / "tests"
+        test_root.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=test_root) as folder:
+            source, dest = Path(folder) / "source.mp4", Path(folder) / "dest.mp4"
+            source.write_bytes(b"test fixture, not a real video")
+            digest = sha256(source)
+            copy_verified(source, dest, digest)
+            copy_verified(source, dest, digest)
+            self.assertEqual(sha256(dest), digest)
+            dest.write_bytes(b"keep this")
+            with self.assertRaises(FileExistsError):
+                copy_verified(source, dest, digest)
+            self.assertEqual(dest.read_bytes(), b"keep this")
+
+    def test_collector_skips_intermediates_and_cache_trees(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / ".warp-cache").mkdir()
+            (root / ".warp-cache" / "ignore.mp4").touch()
+            (root / "movie.mp4").touch()
+            self.assertEqual(list(candidates(root)), [root / "movie.mp4"])
+            self.assertFalse(is_finished(root / "movie_silent.mp4"))
+            self.assertFalse(is_finished(root / "build" / "movie.mp4"))
+
     def test_waiting_counts_never_granted_tasks(self):
         row = {"completed": 1, "events": [
             {"event": "GRANT", "drone": 0, "t": 2.0},

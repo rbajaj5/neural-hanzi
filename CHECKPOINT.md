@@ -108,3 +108,21 @@ and place it at `<case>/evidence/trajectories.npz` before running the validator.
 Do not publish private RAG passages, credentials, private messages or local
 artifacts outside the selected experiment. Large media/trajectory files belong
 in pinned releases, not ordinary Git commits.
+
+## Offline Video Library
+
+The local `videos/` folder now contains 24 distinct finished MP4s from the
+research, laundry, gardening and Neural Hanzi projects: 2,055.05 s (34.25 min),
+160,605,860 bytes (153.17 MiB). Eight have matching SRT sidecars; thirteen have
+audio streams. Historical/pilot versions remain labeled as archive material.
+One byte-identical duplicate and temporary silent/build renders were excluded.
+
+`python scripts/collect_videos.py` refreshes the collection without altering
+sources or duplicating identical files. `--dry-run` inventories without copying.
+The local `playlist.m3u8`, `INDEX.md` and `catalog.json` use relative filenames
+for offline viewing. Original copies and the generated library remain local;
+only the reusable collector and library instructions are tracked in Git.
+
+Validation: source/copy SHA-256 equality, ffprobe metadata, all playlist paths,
+48 first/last-frame decode checks, and six tooling tests passed. This is not a
+full frame-by-frame decode or a scientific re-audit of historical videos.

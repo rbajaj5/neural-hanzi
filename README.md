@@ -66,6 +66,10 @@ in their original repositories. [Provenance](docs/PROVENANCE.md).
 
 ## Explore and Reproduce
 
+For offline viewing, use the local [videos folder](videos/README.md).
+`python scripts/collect_videos.py` gathers finished local project movies,
+matching captions and a playlist without changing the original files.
+
 ### New: Freshness Sensitivity Pilot
 
 **24 new CUDA physics worlds**, two matched seeds per cell, 16 drones per world.
