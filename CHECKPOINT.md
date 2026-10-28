@@ -77,10 +77,33 @@ to reproduce physics or video. The RAG corpus is not in this repository.
 ## Publication and Pending Work
 
 - Pilot complete and audited; no simulation process remains running.
-- Public repository/release publication is the remaining handoff step.
+- Public repository: https://github.com/rbajaj5/neural-hanzi
+- Source/evidence commit: `e38f7a348b20460b1547908b14b699ed4938833e`.
+- Narrated video and captions: release `lesson-01-2026-10-28`.
+- Pilot trajectories: release `freshness-pilot-2026-10-28`.
+- All four release asset sizes and GitHub-reported SHA-256 digests match their
+  local audited files. Local Markdown links and the staged-file audit passed;
+  no MP4, NPZ, RAG corpus or credentials were included as Git objects.
 - Implement proposed humanoid/car cases individually; they are not existing
   physics results and must not be presented as Waymo validations.
 - No ongoing scheduler or unbounded GPU job has been started.
+
+Recommended next implementation: a two-robot tray handoff with verified support
+transfer and an actual failed-grasp condition. Reuse an audited articulated
+robot model, hold low-level controllers identical, and separate delayed receipts
+from absent grasps. Run unit tests and a few matched physical episodes before
+selecting a narrated clip. The autonomous-taxi conflict-zone experiment is next
+after that. Keep these separate from the existing laundry and gardening repos.
+
+To regenerate the pilot analysis in a new output directory:
+
+```powershell
+python scripts/summarize_pilot.py run_outputs/freshness_20261028 --out build/pilot_reanalysis
+```
+
+Public result case directories include their source snapshot and validators.
+Download their named release trajectory, verify the hash in `comparison.json`,
+and place it at `<case>/evidence/trajectories.npz` before running the validator.
 
 Do not publish private RAG passages, credentials, private messages or local
 artifacts outside the selected experiment. Large media/trajectory files belong

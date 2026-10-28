@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/rbajaj5/neural-hanzi",
+  "source_commit": "e38f7a348b20460b1547908b14b699ed4938833e",
+  "verified_date": "2026-10-28",
+  "verification": "GitHub release API byte sizes and server-reported SHA-256 digests match the locally verified assets; not a second full download.",
+  "releases": [
+    {
+      "tag": "lesson-01-2026-10-28",
+      "url": "https://github.com/rbajaj5/neural-hanzi/releases/tag/lesson-01-2026-10-28",
+      "assets": [
+        {
+          "name": "neural_hanzi_drone_landings.mp4",
+          "bytes": 12355568,
+          "sha256": "23c1289a1c298741b59ed83498af8d76778e4d247440e25041516445cd6d128a"
+        },
+        {
+          "name": "captions.srt",
+          "bytes": 3374,
+          "sha256": "acb1f579b66353d6b0eb19814199b837407327aead95716ea5f6381a8a416032"
+        }
+      ]
+    },
+    {
+      "tag": "freshness-pilot-2026-10-28",
+      "url": "https://github.com/rbajaj5/neural-hanzi/releases/tag/freshness-pilot-2026-10-28",
+      "assets": [
+        {
+          "name": "freshness_0120ms_trajectories.npz",
+          "bytes": 53160249,
+          "sha256": "42ee78d9e9c5bab3dd87666e665834d8c0290ac3eeafa81845b07b7601d719f3"
+        },
+        {
+          "name": "freshness_0600ms_trajectories.npz",
+          "bytes": 53437825,
+          "sha256": "6736866bd336d7d95e08fa1edd52780aa4bcccdba534c67377458aeeac40b3ff"
+        }
+      ]
+    }
+  ]
+}
