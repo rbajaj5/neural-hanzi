@@ -1,0 +1,114 @@
+# Neural Hanzi | Chinese Engineering Terms in Action
+
+An independent simulation companion by **Ravi Bajaj**, inspired by
+[Vu Hung Nguyen's Neural Hanzi / 每日AI中文 series](https://www.linkedin.com/in/nguyenvuhung/).
+This repository is not the official newsletter and does not imply collaboration,
+affiliation, or endorsement. It turns selected engineering vocabulary into
+inspectable examples of multi-agent coordination and queue-aware autonomy.
+
+## Watch: Six Memory Terms in Drone Landings
+
+[![Synchronized landing close-ups and full-fleet views](examples/drone_fleet/neural_hanzi/delivery/preview_0.jpg)](https://github.com/rbajaj5/neural-hanzi/releases/download/lesson-01-2026-10-28/neural_hanzi_drone_landings.mp4)
+
+**[Watch the narrated 3:10 MP4](https://github.com/rbajaj5/neural-hanzi/releases/download/lesson-01-2026-10-28/neural_hanzi_drone_landings.mp4)**
+| [Captions](examples/drone_fleet/neural_hanzi/delivery/captions.srt)
+| [Glossary](docs/GLOSSARY.md) | [Methods and reproduction](examples/drone_fleet/README.md)
+
+Sixteen drones share four landing pads. Large matched landing close-ups show
+timeout-based reservation release versus retaining an unresolved commitment.
+Full-fleet overviews, measured trajectories and altitude histories remain
+synchronized. English narration, Mandarin pronunciation, pinyin and captions
+connect the vocabulary to the actions.
+
+**Translation correction:** 工作记忆 means **working memory**. The existing
+video's label **active task state** describes our engineering interpretation,
+not a replacement translation. Vu Hung pointed out the established cognitive-
+science translation in our public exchange; Ravi acknowledged the correction.
+His wording does not establish that the term is restricted to cognitive science.
+[Attribution and correction](docs/ATTRIBUTION.md).
+
+| Chinese | Translation | Role in this example |
+|---|---|---|
+| 工作记忆 | Working memory | Active task state and outstanding commitments |
+| 会话状态 | Session state | Task identity, current owner and progress |
+| 团队记忆 | Team memory | Shared knowledge, distinguished from an exclusive reservation |
+| 记忆片段 | Memory fragments | Stored information whose age and provenance still matter |
+| 观测时效 | Observation freshness | Whether evidence is recent enough for a decision |
+| 长期记忆 | Long-term memory | Reusable maps and procedures, not current permission to act |
+
+**Production timing:** 511.62 s render/encode + 2.67 s audio/subtitle mux for
+189.68 s of 1080p25 video. Core Ultra 9 275HX, 32 GiB RAM, Intel Graphics OpenGL
+replay, CPU libx264. Original physics: MuJoCo Warp CUDA on an RTX 5070 Ti Laptop
+GPU (12 GB). Timings exclude simulation, speech synthesis, setup, audio assembly
+and validation. [Original measured record](examples/drone_fleet/neural_hanzi/delivery/timing.json).
+
+## What the Experiment Shows
+
+The inherited exploratory suite has **eight matched seeds per condition**, two
+coordinators, and three message conditions: 48 physics worlds, not 48 independent
+replicates of each comparison. The movie selects windows from seed 45300.
+
+| Condition | Timeout: mean completed / 16 | Queue-aware: mean completed / 16 | Pad-conflict episodes, timeout / queue-aware |
+|---|---:|---:|---|
+| Timely messages | 16 | 16 | 0/8 / 0/8 |
+| Lost acceptance receipts | 10 | 16 | 8/8 / 0/8 |
+| Lost receipts and telemetry outage | 0 | 4 | 8/8 / 0/8 |
+
+During the outage the queue-aware policy leaves twelve tasks waiting. It does
+not solve the loss of observability. There is no battery model, indefinite-hover
+guarantee, trained language-model controller, vendor-memory benchmark, or
+hardware validation. Both policies share the same flight controller and tilt-
+disarm rule. Contact outcomes are synthetic, not calibrated crash predictions.
+
+The recorded results and movie are **unchanged imports**, not new results from
+creating this repository. The earlier course study and other projects remain
+in their original repositories. [Provenance](docs/PROVENANCE.md).
+
+## Explore and Reproduce
+
+### New: Freshness Sensitivity Pilot
+
+**24 new CUDA physics worlds**, two matched seeds per cell, 16 drones per world.
+The completed run took **306.20 s**, including compilation, simulation, recording
+and validation. This is separate from the movie's original eight-seed evidence.
+
+With lost receipts but continuing telemetry, queue-aware coordination completed
+16/16 tasks in both seeds at both freshness thresholds (0.12 and 0.60 s), with
+no observed pad conflicts. Timeout-only coordination had conflicts in both seeds:
+4/16 completed at 0.12 s, versus 11/16 and 13/16 at 0.60 s.
+
+During the telemetry outage, the stricter freshness threshold also prevented
+observed conflicts in the timeout arm. Both arms then completed only 4/16 tasks
+and left twelve waiting. Stricter freshness is not uniformly better, and a
+reservation does not restore missing information. These are **two-seed synthetic
+observations**, not robust population estimates or hardware evidence.
+
+[Full paired results and raw trajectories](results/freshness_pilot_20261028/README.md)
+| [Mechanism and limitations](docs/FRESHNESS_PILOT.md)
+
+### Guides
+
+- [Lesson glossary and engineering sources](docs/GLOSSARY.md)
+- [Simulation, replay and validation instructions](examples/drone_fleet/README.md)
+- [RAG-informed next experiments](docs/SIMULATION_IDEAS.md)
+- [Repository checkpoint](CHECKPOINT.md)
+
+```powershell
+python scripts/assets.py verify
+# Download a missing trajectory archive or video, verifying SHA-256:
+python scripts/assets.py fetch
+```
+
+`verify` does not download or modify anything. Large assets are release files,
+not Git objects. See the reproduction guide for dependencies and GPU checks.
+
+## Contribution Policy
+
+Keep standard translations separate from examples. Link primary engineering
+documentation, state the modeled assumptions, preserve matched inputs, and
+report waiting costs, null results and failures alongside improvements. Clearly
+distinguish an implemented mechanism from an analogy or future experiment.
+
+Code is MIT-licensed; retained upstream copyright is in [LICENSE](LICENSE).
+Third-party articles, newsletter posts, product names and linked documentation
+remain their owners' material. Their inclusion here does not relicense them.

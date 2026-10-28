@@ -1,0 +1,5004 @@
+{
+  "config": {
+    "drone_count": 16,
+    "pad_count": 4,
+    "physics_dt_s": 0.002,
+    "control_dt_s": 0.02,
+    "duration_s": 100.0,
+    "seed_start": 48300,
+    "seed_count": 2,
+    "receipt_timeout_s": 1.2,
+    "freshness_s": 0.6,
+    "outage_start_s": 1.0,
+    "approach_s": 8.0,
+    "dwell_s": 2.0,
+    "departure_s": 8.0,
+    "separation_m": 0.8,
+    "profiles": [
+      "timely",
+      "lost_ack",
+      "telemetry_outage"
+    ],
+    "policies": [
+      "timeout_only",
+      "queue_aware"
+    ],
+    "robot_mass_kg": 1.2,
+    "rotor_max_n": 6.0,
+    "disarm_tilt_deg": 70.0,
+    "description": "Sixteen physical quadrotors sharing four preassigned landing lanes; centralized reservations and local deterministic feedback; synthetic GPU rigid-body model, not hardware validation."
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "backend": "MuJoCo Warp CUDA",
+  "nworld": 12,
+  "setup_compile_s": 61.39012210001238,
+  "simulation_and_recording_s": 78.53096550004557,
+  "n_drones": 16,
+  "n_pads": 4,
+  "velocity_dofs": 96,
+  "rotor_actuators": 64,
+  "overflow_flags": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "gpu_contact_capacity": 6144,
+  "constraints_per_world": 2048,
+  "sources": {
+    "model.py": "d3dd4b6b38d8faaed6e79a69a107138e32c949d06785ca98529c6953e5d18038",
+    "simulate.py": "3d1f36a433e021288352fec10e6ea5de917e5ee141507dfb44ed5525e3935724",
+    "config.json": "82a4c6d4b500384dd739070270a5e39ca24d103433ff9718911867ca85ad591c"
+  },
+  "packages": {
+    "mujoco": "3.17.0",
+    "mujoco-warp": "3.17.0",
+    "warp-lang": "1.17.0",
+    "numpy": "2.4.6"
+  },
+  "episodes": [
+    {
+      "policy": "timeout_only",
+      "profile": "timely",
+      "seed": 48300,
+      "input_sha256": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+      "completed": 16,
+      "unfinished": 0,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.9962806701660156,
+      "max_tilt_deg": 6.063687324523926,
+      "old_rejected": 1730,
+      "events": [
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.26,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.12,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.12,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.7,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 19.82,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.82,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 19.84,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.84,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.84,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 19.84,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 19.92,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.92,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 19.94,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 19.98,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 20.0,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 20.08,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 28.82,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 28.88,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 28.88,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 28.96,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 30.82,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 30.88,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 30.88,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 30.96,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 39.22,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 39.26,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 39.26,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 39.34,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 39.38,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.38,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 39.4,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.4,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.4,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 39.4,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 39.5,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 39.5,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.5,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 39.56,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 39.56,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 39.62,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 48.38,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 48.42,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 48.44,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 50.38,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 50.42,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 50.44,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 58.52,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 58.56,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 58.58,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 58.68,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.68,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.68,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 58.68,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 58.7,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.7,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 58.78,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.78,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 58.8,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 58.86,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 58.86,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 58.96,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 67.66,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 67.72,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 67.74,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 67.84,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 69.66,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 69.72,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 69.74,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 69.84,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 77.66,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 77.72,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 77.74,
+          "event": "FINISH",
+          "drone": 13
+        },
+        {
+          "t": 77.78,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.84,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 77.86,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.9,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 78.0,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "policy": "queue_aware",
+      "profile": "timely",
+      "seed": 48300,
+      "input_sha256": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+      "completed": 16,
+      "unfinished": 0,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.9962806701660156,
+      "max_tilt_deg": 6.063687324523926,
+      "old_rejected": 1730,
+      "events": [
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.26,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.12,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.12,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.7,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 19.82,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.82,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 19.84,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.84,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.84,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 19.84,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 19.92,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.92,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 19.94,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 19.98,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 20.0,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 20.08,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 28.82,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 28.88,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 28.88,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 28.96,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 30.82,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 30.88,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 30.88,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 30.96,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 39.22,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 39.26,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 39.26,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 39.34,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 39.38,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.38,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 39.4,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.4,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.4,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 39.4,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 39.5,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 39.5,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.5,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 39.56,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 39.56,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 39.62,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 48.38,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 48.42,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 48.44,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 50.38,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 50.42,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 50.44,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 58.52,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 58.56,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 58.58,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 58.68,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.68,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.68,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 58.68,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 58.7,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.7,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 58.78,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.78,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 58.8,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 58.86,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 58.86,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 58.96,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 67.66,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 67.72,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 67.74,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 67.84,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 69.66,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 69.72,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 69.74,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 69.84,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 77.66,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 77.72,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 77.74,
+          "event": "FINISH",
+          "drone": 13
+        },
+        {
+          "t": 77.78,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.84,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 77.86,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.9,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 78.0,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "policy": "timeout_only",
+      "profile": "lost_ack",
+      "seed": 48300,
+      "input_sha256": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+      "completed": 11,
+      "unfinished": 5,
+      "disarmed": 5,
+      "conflict_episode": true,
+      "conflict_sample_s": 11.28,
+      "separation_episode": true,
+      "min_separation_m": 0.20544330775737762,
+      "max_tilt_deg": 180.0,
+      "old_rejected": 1730,
+      "events": [
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.26,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 1.44,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 1.46,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 1.48,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 1.48,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 2.52,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 2.52,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 2.52,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 2.64,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 2.64,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 2.68,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 2.68,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 3.72,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.72,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.72,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.72,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.72,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 3.72,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 3.72,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 3.72,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 3.84,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 3.88,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 3.9,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 3.9,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 4.92,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 4.92,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 4.92,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 4.92,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 9.12,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.12,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 12.46,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 12.46,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 12.98,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 13.0,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 13.12,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 13.16,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 13.2,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 14.34,
+          "event": "DISARM",
+          "drone": 1,
+          "tilt_deg": 70.85184478759766
+        },
+        {
+          "t": 14.46,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 14.46,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 14.98,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 15.0,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 15.12,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 15.16,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 15.2,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 15.46,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 15.56,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 16.02,
+          "event": "DISARM",
+          "drone": 4,
+          "tilt_deg": 73.1296157836914
+        },
+        {
+          "t": 16.44,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 16.62,
+          "event": "DISARM",
+          "drone": 0,
+          "tilt_deg": 70.33333587646484
+        },
+        {
+          "t": 17.18,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 17.46,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 17.58,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 18.44,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 19.18,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 19.7,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 20.46,
+          "event": "DISARM",
+          "drone": 13,
+          "tilt_deg": 71.67919158935547
+        },
+        {
+          "t": 20.86,
+          "event": "DISARM",
+          "drone": 9,
+          "tilt_deg": 77.27848052978516
+        },
+        {
+          "t": 22.6,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 22.84,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 23.16,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 23.24,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 23.34,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 23.58,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 25.46,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 25.58,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 26.44,
+          "event": "FINISH",
+          "drone": 15
+        }
+      ]
+    },
+    {
+      "policy": "queue_aware",
+      "profile": "lost_ack",
+      "seed": 48300,
+      "input_sha256": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+      "completed": 16,
+      "unfinished": 0,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.9962806701660156,
+      "max_tilt_deg": 6.063687324523926,
+      "old_rejected": 1730,
+      "events": [
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.26,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.12,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.12,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.7,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 19.82,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.82,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 19.84,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.84,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.84,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 19.84,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 19.92,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.92,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 19.94,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 19.98,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 20.0,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 20.08,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 28.82,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 28.88,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 28.88,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 28.96,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 30.82,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 30.88,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 30.88,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 30.96,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 39.22,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 39.26,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 39.26,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 39.34,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 39.38,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.38,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 39.4,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.4,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.4,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 39.4,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 39.5,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 39.5,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.5,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 39.56,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 39.56,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 39.62,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 48.38,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 48.42,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 48.44,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 50.38,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 50.42,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 50.44,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 58.52,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 58.56,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 58.58,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 58.68,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.68,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.68,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 58.68,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 58.7,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.7,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 58.78,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.78,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 58.8,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 58.86,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 58.86,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 58.96,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 67.66,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 67.72,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 67.74,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 67.84,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 69.66,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 69.72,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 69.74,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 69.84,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 77.66,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 77.72,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 77.74,
+          "event": "FINISH",
+          "drone": 13
+        },
+        {
+          "t": 77.78,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.84,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 77.86,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.9,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 78.0,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "policy": "timeout_only",
+      "profile": "telemetry_outage",
+      "seed": 48300,
+      "input_sha256": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+      "completed": 0,
+      "unfinished": 16,
+      "disarmed": 8,
+      "conflict_episode": true,
+      "conflict_sample_s": 91.34,
+      "separation_episode": true,
+      "min_separation_m": 0.16939491033554077,
+      "max_tilt_deg": 180.0,
+      "old_rejected": 16,
+      "events": [
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.26,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 1.32,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 1.44,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 1.46,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 1.48,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 1.48,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.52,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 9.12,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.12,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 11.26,
+          "event": "DISARM",
+          "drone": 4,
+          "tilt_deg": 70.9349365234375
+        },
+        {
+          "t": 11.26,
+          "event": "DISARM",
+          "drone": 6,
+          "tilt_deg": 70.54804992675781
+        },
+        {
+          "t": 11.26,
+          "event": "DISARM",
+          "drone": 7,
+          "tilt_deg": 70.78237915039062
+        },
+        {
+          "t": 11.32,
+          "event": "DISARM",
+          "drone": 5,
+          "tilt_deg": 70.41670227050781
+        },
+        {
+          "t": 16.66,
+          "event": "DISARM",
+          "drone": 0,
+          "tilt_deg": 70.62044525146484
+        },
+        {
+          "t": 24.6,
+          "event": "DISARM",
+          "drone": 1,
+          "tilt_deg": 70.1754150390625
+        },
+        {
+          "t": 25.1,
+          "event": "DISARM",
+          "drone": 2,
+          "tilt_deg": 70.14358520507812
+        },
+        {
+          "t": 25.48,
+          "event": "DISARM",
+          "drone": 3,
+          "tilt_deg": 70.08800506591797
+        }
+      ]
+    },
+    {
+      "policy": "queue_aware",
+      "profile": "telemetry_outage",
+      "seed": 48300,
+      "input_sha256": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+      "completed": 4,
+      "unfinished": 12,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.9958088397979736,
+      "max_tilt_deg": 6.063687324523926,
+      "old_rejected": 16,
+      "events": [
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.12,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.24,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.26,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.12,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.14,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.12,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.14,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.7,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.72,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 0
+        }
+      ]
+    },
+    {
+      "policy": "timeout_only",
+      "profile": "timely",
+      "seed": 48301,
+      "input_sha256": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6",
+      "completed": 16,
+      "unfinished": 0,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.996220827102661,
+      "max_tilt_deg": 6.143822193145752,
+      "old_rejected": 1705,
+      "events": [
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.28,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.32,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.22,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.22,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.76,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.8,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 19.96,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.96,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 20.04,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 20.06,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 20.08,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 20.12,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 28.92,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 28.94,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 28.98,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 29.0,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 30.92,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 30.94,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 30.98,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 31.0,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 39.32,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 39.32,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 39.38,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 39.4,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 39.46,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.46,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.46,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 39.46,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 39.5,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.5,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 39.52,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.52,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 39.6,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 39.6,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 39.68,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 39.68,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 48.54,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 48.56,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 50.54,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 50.56,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 58.7,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 58.7,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 58.76,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.76,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.76,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 58.76,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 58.82,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.82,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.82,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 58.82,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 58.92,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 58.94,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 58.94,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 59.0,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 67.88,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 69.88,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 77.88,
+          "event": "FINISH",
+          "drone": 13
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 78.02,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "policy": "queue_aware",
+      "profile": "timely",
+      "seed": 48301,
+      "input_sha256": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6",
+      "completed": 16,
+      "unfinished": 0,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.996220827102661,
+      "max_tilt_deg": 6.143854141235352,
+      "old_rejected": 1705,
+      "events": [
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.28,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.32,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.22,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.22,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.76,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.8,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 19.96,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.96,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 20.04,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 20.06,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 20.08,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 20.12,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 28.92,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 28.94,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 28.98,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 29.0,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 30.92,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 30.94,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 30.98,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 31.0,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 39.32,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 39.32,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 39.38,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 39.4,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 39.46,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.46,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.46,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 39.46,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 39.5,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.5,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 39.52,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.52,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 39.6,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 39.6,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 39.68,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 39.68,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 48.54,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 48.56,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 50.54,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 50.56,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 58.7,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 58.7,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 58.76,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.76,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.76,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 58.76,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 58.82,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.82,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.82,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 58.82,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 58.92,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 58.94,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 58.94,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 59.0,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 67.88,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 69.88,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 77.88,
+          "event": "FINISH",
+          "drone": 13
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 78.02,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "policy": "timeout_only",
+      "profile": "lost_ack",
+      "seed": 48301,
+      "input_sha256": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6",
+      "completed": 13,
+      "unfinished": 3,
+      "disarmed": 3,
+      "conflict_episode": true,
+      "conflict_sample_s": 91.3,
+      "separation_episode": true,
+      "min_separation_m": 0.2039293497800827,
+      "max_tilt_deg": 180.0,
+      "old_rejected": 1705,
+      "events": [
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.28,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.32,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 1.48,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 1.5,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 1.5,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 1.52,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 2.54,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 2.54,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 2.54,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 2.68,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 2.68,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 2.7,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 2.72,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 3.74,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.74,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.74,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.74,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 3.74,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 3.74,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 3.74,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 3.74,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 3.86,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 3.9,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 3.92,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 3.92,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 4.94,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 4.94,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 4.94,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 4.94,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.22,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.06,
+          "event": "DISARM",
+          "drone": 5,
+          "tilt_deg": 73.52040100097656
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.22,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 12.5,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 12.78,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 12.82,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 13.0,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 13.06,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 13.1,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 14.22,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 14.5,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 14.78,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 14.82,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 14.96,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 15.0,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 15.06,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 15.1,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 16.04,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 16.18,
+          "event": "DISARM",
+          "drone": 13,
+          "tilt_deg": 71.9117660522461
+        },
+        {
+          "t": 16.24,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 16.96,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 17.68,
+          "event": "DISARM",
+          "drone": 7,
+          "tilt_deg": 70.7788314819336
+        },
+        {
+          "t": 18.04,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.8,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 20.84,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 22.8,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 22.84,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 22.98,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 23.08,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 23.32,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 24.48,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 25.08,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 26.04,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 30.84,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 36.0,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 36.8,
+          "event": "FINISH",
+          "drone": 10
+        }
+      ]
+    },
+    {
+      "policy": "queue_aware",
+      "profile": "lost_ack",
+      "seed": 48301,
+      "input_sha256": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6",
+      "completed": 16,
+      "unfinished": 0,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.996220827102661,
+      "max_tilt_deg": 6.143822193145752,
+      "old_rejected": 1705,
+      "events": [
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.28,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.32,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.22,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.22,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.76,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.8,
+          "event": "FINISH",
+          "drone": 0
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 19.9,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 19.96,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 19.96,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 20.04,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 20.06,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 20.08,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 20.12,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 28.92,
+          "event": "LANDED",
+          "drone": 6
+        },
+        {
+          "t": 28.94,
+          "event": "LANDED",
+          "drone": 7
+        },
+        {
+          "t": 28.98,
+          "event": "LANDED",
+          "drone": 5
+        },
+        {
+          "t": 29.0,
+          "event": "LANDED",
+          "drone": 4
+        },
+        {
+          "t": 30.92,
+          "event": "DEPART",
+          "drone": 6
+        },
+        {
+          "t": 30.94,
+          "event": "DEPART",
+          "drone": 7
+        },
+        {
+          "t": 30.98,
+          "event": "DEPART",
+          "drone": 5
+        },
+        {
+          "t": 31.0,
+          "event": "DEPART",
+          "drone": 4
+        },
+        {
+          "t": 39.32,
+          "event": "FINISH",
+          "drone": 6
+        },
+        {
+          "t": 39.32,
+          "event": "FINISH",
+          "drone": 7
+        },
+        {
+          "t": 39.38,
+          "event": "FINISH",
+          "drone": 5
+        },
+        {
+          "t": 39.4,
+          "event": "FINISH",
+          "drone": 4
+        },
+        {
+          "t": 39.46,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.46,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.46,
+          "event": "GRANT",
+          "drone": 10,
+          "pad": 2
+        },
+        {
+          "t": 39.46,
+          "event": "GRANT",
+          "drone": 11,
+          "pad": 3
+        },
+        {
+          "t": 39.5,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.5,
+          "event": "GRANT",
+          "drone": 9,
+          "pad": 1
+        },
+        {
+          "t": 39.52,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 39.52,
+          "event": "GRANT",
+          "drone": 8,
+          "pad": 0
+        },
+        {
+          "t": 39.6,
+          "event": "START",
+          "drone": 10
+        },
+        {
+          "t": 39.6,
+          "event": "START",
+          "drone": 11
+        },
+        {
+          "t": 39.68,
+          "event": "START",
+          "drone": 8
+        },
+        {
+          "t": 39.68,
+          "event": "START",
+          "drone": 9
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 10
+        },
+        {
+          "t": 48.5,
+          "event": "LANDED",
+          "drone": 11
+        },
+        {
+          "t": 48.54,
+          "event": "LANDED",
+          "drone": 9
+        },
+        {
+          "t": 48.56,
+          "event": "LANDED",
+          "drone": 8
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 10
+        },
+        {
+          "t": 50.5,
+          "event": "DEPART",
+          "drone": 11
+        },
+        {
+          "t": 50.54,
+          "event": "DEPART",
+          "drone": 9
+        },
+        {
+          "t": 50.56,
+          "event": "DEPART",
+          "drone": 8
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 10
+        },
+        {
+          "t": 58.64,
+          "event": "FINISH",
+          "drone": 11
+        },
+        {
+          "t": 58.7,
+          "event": "FINISH",
+          "drone": 8
+        },
+        {
+          "t": 58.7,
+          "event": "FINISH",
+          "drone": 9
+        },
+        {
+          "t": 58.76,
+          "event": "RELEASE",
+          "drone": 10,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.76,
+          "event": "RELEASE",
+          "drone": 11,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.76,
+          "event": "GRANT",
+          "drone": 14,
+          "pad": 2
+        },
+        {
+          "t": 58.76,
+          "event": "GRANT",
+          "drone": 15,
+          "pad": 3
+        },
+        {
+          "t": 58.82,
+          "event": "RELEASE",
+          "drone": 8,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.82,
+          "event": "RELEASE",
+          "drone": 9,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 58.82,
+          "event": "GRANT",
+          "drone": 12,
+          "pad": 0
+        },
+        {
+          "t": 58.82,
+          "event": "GRANT",
+          "drone": 13,
+          "pad": 1
+        },
+        {
+          "t": 58.92,
+          "event": "START",
+          "drone": 15
+        },
+        {
+          "t": 58.94,
+          "event": "START",
+          "drone": 12
+        },
+        {
+          "t": 58.94,
+          "event": "START",
+          "drone": 14
+        },
+        {
+          "t": 59.0,
+          "event": "START",
+          "drone": 13
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 12
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 14
+        },
+        {
+          "t": 67.8,
+          "event": "LANDED",
+          "drone": 15
+        },
+        {
+          "t": 67.88,
+          "event": "LANDED",
+          "drone": 13
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 12
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 14
+        },
+        {
+          "t": 69.8,
+          "event": "DEPART",
+          "drone": 15
+        },
+        {
+          "t": 69.88,
+          "event": "DEPART",
+          "drone": 13
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 12
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 14
+        },
+        {
+          "t": 77.8,
+          "event": "FINISH",
+          "drone": 15
+        },
+        {
+          "t": 77.88,
+          "event": "FINISH",
+          "drone": 13
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 12,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 14,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 77.92,
+          "event": "RELEASE",
+          "drone": 15,
+          "reason": "VERIFIED"
+        },
+        {
+          "t": 78.02,
+          "event": "RELEASE",
+          "drone": 13,
+          "reason": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "policy": "timeout_only",
+      "profile": "telemetry_outage",
+      "seed": 48301,
+      "input_sha256": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6",
+      "completed": 0,
+      "unfinished": 16,
+      "disarmed": 8,
+      "conflict_episode": true,
+      "conflict_sample_s": 91.3,
+      "separation_episode": true,
+      "min_separation_m": 0.1688544899225235,
+      "max_tilt_deg": 180.0,
+      "old_rejected": 21,
+      "events": [
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.28,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.32,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 0,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 1,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 2,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "RELEASE",
+          "drone": 3,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 4,
+          "pad": 0
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 5,
+          "pad": 1
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 6,
+          "pad": 2
+        },
+        {
+          "t": 1.34,
+          "event": "GRANT",
+          "drone": 7,
+          "pad": 3
+        },
+        {
+          "t": 1.48,
+          "event": "START",
+          "drone": 6
+        },
+        {
+          "t": 1.5,
+          "event": "START",
+          "drone": 4
+        },
+        {
+          "t": 1.5,
+          "event": "START",
+          "drone": 7
+        },
+        {
+          "t": 1.52,
+          "event": "START",
+          "drone": 5
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 4,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 5,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 6,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 2.54,
+          "event": "RELEASE",
+          "drone": 7,
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.22,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.04,
+          "event": "DISARM",
+          "drone": 5,
+          "tilt_deg": 70.68373107910156
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.22,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 11.36,
+          "event": "DISARM",
+          "drone": 4,
+          "tilt_deg": 70.40563201904297
+        },
+        {
+          "t": 11.36,
+          "event": "DISARM",
+          "drone": 6,
+          "tilt_deg": 71.46892547607422
+        },
+        {
+          "t": 11.36,
+          "event": "DISARM",
+          "drone": 7,
+          "tilt_deg": 70.69181823730469
+        },
+        {
+          "t": 16.34,
+          "event": "DISARM",
+          "drone": 3,
+          "tilt_deg": 72.09181213378906
+        },
+        {
+          "t": 17.2,
+          "event": "DISARM",
+          "drone": 2,
+          "tilt_deg": 71.62507629394531
+        },
+        {
+          "t": 20.46,
+          "event": "DISARM",
+          "drone": 1,
+          "tilt_deg": 71.28510284423828
+        },
+        {
+          "t": 25.16,
+          "event": "DISARM",
+          "drone": 0,
+          "tilt_deg": 70.0470962524414
+        }
+      ]
+    },
+    {
+      "policy": "queue_aware",
+      "profile": "telemetry_outage",
+      "seed": 48301,
+      "input_sha256": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6",
+      "completed": 4,
+      "unfinished": 12,
+      "disarmed": 0,
+      "conflict_episode": false,
+      "conflict_sample_s": 0.0,
+      "separation_episode": false,
+      "min_separation_m": 2.996222734451294,
+      "max_tilt_deg": 6.143822193145752,
+      "old_rejected": 21,
+      "events": [
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 0,
+          "pad": 0
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 1,
+          "pad": 1
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 2,
+          "pad": 2
+        },
+        {
+          "t": 0.14,
+          "event": "GRANT",
+          "drone": 3,
+          "pad": 3
+        },
+        {
+          "t": 0.28,
+          "event": "START",
+          "drone": 3
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 1
+        },
+        {
+          "t": 0.3,
+          "event": "START",
+          "drone": 2
+        },
+        {
+          "t": 0.32,
+          "event": "START",
+          "drone": 0
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 1
+        },
+        {
+          "t": 9.18,
+          "event": "LANDED",
+          "drone": 3
+        },
+        {
+          "t": 9.2,
+          "event": "LANDED",
+          "drone": 2
+        },
+        {
+          "t": 9.22,
+          "event": "LANDED",
+          "drone": 0
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 1
+        },
+        {
+          "t": 11.18,
+          "event": "DEPART",
+          "drone": 3
+        },
+        {
+          "t": 11.2,
+          "event": "DEPART",
+          "drone": 2
+        },
+        {
+          "t": 11.22,
+          "event": "DEPART",
+          "drone": 0
+        },
+        {
+          "t": 19.76,
+          "event": "FINISH",
+          "drone": 1
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 2
+        },
+        {
+          "t": 19.78,
+          "event": "FINISH",
+          "drone": 3
+        },
+        {
+          "t": 19.8,
+          "event": "FINISH",
+          "drone": 0
+        }
+      ]
+    }
+  ],
+  "trajectory_sha256": "6736866bd336d7d95e08fa1edd52780aa4bcccdba534c67377458aeeac40b3ff"
+}

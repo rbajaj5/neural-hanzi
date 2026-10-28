@@ -1,0 +1,134 @@
+{
+  "status": "validated",
+  "created_utc": "2026-10-28T16:48:54.586724+00:00",
+  "label": "Exploratory synthetic freshness sensitivity pilot, not preregistered",
+  "seed_start": 48300,
+  "seeds_per_cell": 2,
+  "thresholds_s": [
+    0.12,
+    0.6
+  ],
+  "planned_worlds": 24,
+  "primary_endpoints": [
+    "conflict_episode",
+    "completed",
+    "unfinished"
+  ],
+  "secondary_endpoints": [
+    "separation_episode",
+    "mean_first_grant_s",
+    "last_finish_s"
+  ],
+  "prediction": "Stricter freshness may increase waiting; improved safety is not assumed.",
+  "source_hashes": {
+    "model.py": "d3dd4b6b38d8faaed6e79a69a107138e32c949d06785ca98529c6953e5d18038",
+    "simulate.py": "3d1f36a433e021288352fec10e6ea5de917e5ee141507dfb44ed5525e3935724",
+    "validate.py": "d279e7eee63f4a63184e245c31564e15fd0accd186bd5be0f226970cb15927be",
+    "test_protocol.py": "2f164de23d12dcc75c6db5fb0fc031ebc307f64b4f35e3ed381b7c83cfb49d48"
+  },
+  "cases": [
+    {
+      "name": "freshness_0120ms",
+      "config": {
+        "drone_count": 16,
+        "pad_count": 4,
+        "physics_dt_s": 0.002,
+        "control_dt_s": 0.02,
+        "duration_s": 100.0,
+        "seed_start": 48300,
+        "seed_count": 2,
+        "receipt_timeout_s": 1.2,
+        "freshness_s": 0.12,
+        "outage_start_s": 1.0,
+        "approach_s": 8.0,
+        "dwell_s": 2.0,
+        "departure_s": 8.0,
+        "separation_m": 0.8,
+        "profiles": [
+          "timely",
+          "lost_ack",
+          "telemetry_outage"
+        ],
+        "policies": [
+          "timeout_only",
+          "queue_aware"
+        ],
+        "robot_mass_kg": 1.2,
+        "rotor_max_n": 6.0,
+        "disarm_tilt_deg": 70.0,
+        "description": "Sixteen physical quadrotors sharing four preassigned landing lanes; centralized reservations and local deterministic feedback; synthetic GPU rigid-body model, not hardware validation."
+      },
+      "status": "validated",
+      "commands": [
+        [
+          "python",
+          "-u",
+          "simulate.py",
+          "--out",
+          "evidence"
+        ],
+        [
+          "python",
+          "-u",
+          "validate.py",
+          "--out",
+          "evidence"
+        ]
+      ]
+    },
+    {
+      "name": "freshness_0600ms",
+      "config": {
+        "drone_count": 16,
+        "pad_count": 4,
+        "physics_dt_s": 0.002,
+        "control_dt_s": 0.02,
+        "duration_s": 100.0,
+        "seed_start": 48300,
+        "seed_count": 2,
+        "receipt_timeout_s": 1.2,
+        "freshness_s": 0.6,
+        "outage_start_s": 1.0,
+        "approach_s": 8.0,
+        "dwell_s": 2.0,
+        "departure_s": 8.0,
+        "separation_m": 0.8,
+        "profiles": [
+          "timely",
+          "lost_ack",
+          "telemetry_outage"
+        ],
+        "policies": [
+          "timeout_only",
+          "queue_aware"
+        ],
+        "robot_mass_kg": 1.2,
+        "rotor_max_n": 6.0,
+        "disarm_tilt_deg": 70.0,
+        "description": "Sixteen physical quadrotors sharing four preassigned landing lanes; centralized reservations and local deterministic feedback; synthetic GPU rigid-body model, not hardware validation."
+      },
+      "status": "validated",
+      "commands": [
+        [
+          "python",
+          "-u",
+          "simulate.py",
+          "--out",
+          "evidence"
+        ],
+        [
+          "python",
+          "-u",
+          "validate.py",
+          "--out",
+          "evidence"
+        ]
+      ]
+    }
+  ],
+  "paired_input_hashes": {
+    "48300": "054265ad4d777b6c0f21d7a8122aa218f0bf9fbaf5cb2e33a2f12d90add6f6af",
+    "48301": "e60d3feb0ea58af42d2ac4f443f7770eb8cf6c2ed034a51de14cb61da7d81bc6"
+  },
+  "wall_s": 306.2001192999887
+}

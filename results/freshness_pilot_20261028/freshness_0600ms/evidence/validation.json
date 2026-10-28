@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "world_states_checked": 60012,
+  "finite": true,
+  "normalized_quaternions": true,
+  "bounded_rotor_forces": true,
+  "no_gpu_overflow": true,
+  "paired_inputs": true,
+  "timely_arms_numerically_agree": true,
+  "summary_recomputed": true,
+  "nominal_pair_checks": [
+    {
+      "seed": 48300,
+      "max_position_error_m": 2.86102294921875e-06,
+      "max_attitude_error_deg": 7.78012214668666e-05,
+      "identical_protocol_events": true
+    },
+    {
+      "seed": 48301,
+      "max_position_error_m": 2.86102294921875e-06,
+      "max_attitude_error_deg": 7.43910767575276e-05,
+      "identical_protocol_events": true
+    }
+  ],
+  "nominal_position_tolerance_m": 0.0001,
+  "nominal_attitude_tolerance_deg": 0.01,
+  "queue_ownership_invariant": true,
+  "cuda_analytic_hover_error_m": 4.7683715642676816e-08,
+  "cuda_analytic_freefall_error_m": 0.001962269592285182,
+  "cuda_device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "note": "20 ms endpoint samples; not continuous-time collision certification. GPU calibration is separate from comparison episodes."
+}
