@@ -8,6 +8,15 @@ inspectable examples of multi-agent coordination and queue-aware autonomy.
 
 ## Two Humanoids, One Tray
 
+**交接确认 (jiāojiē quèrèn) · handoff confirmation.** When a receipt is late,
+the giver cannot tell whether the other robot has a grip. The queue-aware
+giver waits for a matching support receipt. If no confirmation arrives by
+the deadline, the giver keeps the tray and the transfer remains incomplete.
+
+[Release rule](examples/tray_handoff/protocol.py) ·
+[Wrong-task and duplicate receipt tests](examples/tray_handoff/test_protocol.py) ·
+[From handoffs to drone reservations](https://github.com/rbajaj5/delay-aware-runtime-assurance-lab/tree/main/case_studies/command_integrity)
+
 **[Watch the handoff and explore the results](examples/tray_handoff/README.md)** ·
 [Narrated MP4, 3:10](https://github.com/rbajaj5/neural-hanzi/releases/download/tray-handoff-v1/two_humanoids_queue_aware_tray_handoff.mp4)
 
