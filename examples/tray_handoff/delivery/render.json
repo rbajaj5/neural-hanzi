@@ -1,0 +1,10 @@
+{
+  "render_and_h264_encode_s": 177.5997010001447,
+  "frames": 4742,
+  "fps": 25,
+  "physics": "MuJoCo Warp CUDA, already retained",
+  "graphics": "MuJoCo OpenGL",
+  "encoding": "CPU libx264",
+  "trajectory_sha256": "5e852bfc12fa21b328e697d790cb2178ccb5a0262a31743338f7c4f9826cb022",
+  "render_script_sha256": "72690dbc3a8f33ac1a4c290e36459479b7b7b84d6d0b010565fc296677b333ac"
+}

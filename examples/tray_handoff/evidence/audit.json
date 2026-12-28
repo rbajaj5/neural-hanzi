@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "worlds": 32,
+  "logged_states_checked": 16032,
+  "source_and_input_hashes_verified": true,
+  "outcomes_recomputed_from_qpos": true,
+  "max_position_error_m": 0.0,
+  "max_free_quaternion_norm_error": 1.2233549440132663e-07,
+  "matched_timely_checks": [
+    {
+      "seed": 62400,
+      "timely_arm_max_qpos_difference": 0.002348310314118862,
+      "max_joint_difference_rad": 2.4794600903987885e-05,
+      "max_body_translation_difference_m": 0.0005150772631168365
+    },
+    {
+      "seed": 62401,
+      "timely_arm_max_qpos_difference": 0.002632752526551485,
+      "max_joint_difference_rad": 2.9653776437044144e-05,
+      "max_body_translation_difference_m": 0.001642659306526184
+    },
+    {
+      "seed": 62402,
+      "timely_arm_max_qpos_difference": 0.002655899617820978,
+      "max_joint_difference_rad": 3.711553290486336e-05,
+      "max_body_translation_difference_m": 0.00042708031833171844
+    },
+    {
+      "seed": 62403,
+      "timely_arm_max_qpos_difference": 0.004730205051600933,
+      "max_joint_difference_rad": 2.1532177925109863e-05,
+      "max_body_translation_difference_m": 0.0004812180995941162
+    }
+  ],
+  "results": [
+    {
+      "profile": "timely",
+      "policy": "timeout",
+      "n": 4,
+      "drops": 0,
+      "completed": 4,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 1.4299999999999997
+    },
+    {
+      "profile": "timely",
+      "policy": "queue_aware",
+      "n": 4,
+      "drops": 0,
+      "completed": 4,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 1.4299999999999997
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "timeout",
+      "n": 4,
+      "drops": 4,
+      "completed": 0,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 1.7999999999999998
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "queue_aware",
+      "n": 4,
+      "drops": 0,
+      "completed": 4,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 4.029999999999999
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "timeout",
+      "n": 4,
+      "drops": 0,
+      "completed": 4,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 1.7999999999999998
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "queue_aware",
+      "n": 4,
+      "drops": 0,
+      "completed": 4,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 3.4300000000000006
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "timeout",
+      "n": 4,
+      "drops": 4,
+      "completed": 0,
+      "aborts": 0,
+      "mean_giver_retention_after_issue_s": 1.7999999999999998
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "queue_aware",
+      "n": 4,
+      "drops": 0,
+      "completed": 0,
+      "aborts": 4,
+      "mean_giver_retention_after_issue_s": 7.5
+    }
+  ],
+  "scope": "Synthetic anchored-base, ideal-grip pilot. Four modest random perturbations per condition, not a reliability estimate."
+}

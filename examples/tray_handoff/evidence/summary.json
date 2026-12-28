@@ -1,0 +1,1408 @@
+{
+  "config": {
+    "physics_dt_s": 0.002,
+    "control_dt_s": 0.02,
+    "duration_s": 10.0,
+    "command_issue_s": 2.5,
+    "timeout_s": 1.8,
+    "abort_after_s": 6.0,
+    "approach_s": 1.0,
+    "support_dwell_s": 0.3,
+    "grasp_gap_m": 0.025,
+    "confirmed_gap_m": 0.035,
+    "drop_height_m": 0.65,
+    "profiles": [
+      "timely",
+      "late_grasp",
+      "late_receipt",
+      "failed_grasp"
+    ],
+    "policies": [
+      "timeout",
+      "queue_aware"
+    ],
+    "seed_start": 62400,
+    "seeds": 4,
+    "model_scope": "Anchored-base articulated G1 humanoids, bounded joint actuators, idealized bilateral wrist welds; CUDA rigid tray and payload contacts. Not balance, finger-contact or hardware validation."
+  },
+  "backend": "MuJoCo Warp CUDA",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "setup_s": 11.045917099982034,
+  "simulation_and_logging_s": 5.912948899960611,
+  "worlds": 32,
+  "ik_errors_m": {
+    "giver_start": 3.063963137186525e-07,
+    "giver_center": 1.1128583759316932e-07,
+    "giver_retract": 6.240021555359769e-07,
+    "receiver_ready": 4.05445972521882e-07,
+    "receiver_center": 1.113020110145244e-07,
+    "receiver_carry": 4.5510900594780255e-07,
+    "receiver_miss": 3.036475678529893e-07
+  },
+  "nq": 79,
+  "nv": 76,
+  "nu": 58,
+  "total_model_mass_kg": 67.67228399999999,
+  "sources": {
+    "config.json": "0dc25b0f453c0933134f5624baa2885d87457974946b535cc00aa954af022de9",
+    "physical.py": "e9689cd7c86234b7fe0edbb32e47a5098b9125a41203c59be5c74a378545bdb9",
+    "protocol.py": "5a60f83171d6f28dcceebf453319d48fd87efaeaf7cab5c3ac943cf126f1fd30",
+    "run.py": "23f7e87081cc6c5c8282cffd4ab79aef819d7ae2c48ce267ad8c930f2c37aca0"
+  },
+  "trajectory_sha256": "5e852bfc12fa21b328e697d790cb2178ccb5a0262a31743338f7c4f9826cb022",
+  "overflow_flags": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "packages": {
+    "mujoco": "3.17.0",
+    "mujoco-warp": "3.17.0",
+    "warp-lang": "1.17.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "episodes": [
+    {
+      "profile": "timely",
+      "policy": "timeout",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.92,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494542479515076,
+      "max_tilt_deg": 1.9862970421845363,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.42,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019454663956263968
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.92,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.92,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        },
+        {
+          "t": 3.92,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "queue_aware",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.92,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494542479515076,
+      "max_tilt_deg": 1.9862884855494425,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.42,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019454660347618367
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.92,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.92,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        },
+        {
+          "t": 3.92,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "timeout",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.017670724540948868,
+      "max_tilt_deg": 1.9241118791585947,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.16,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "queue_aware",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 6.52,
+      "receiver_commit_s": 6.44,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494542479515076,
+      "max_tilt_deg": 1.9838824827108814,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 4.02,
+      "events": [
+        {
+          "t": 5.16,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 6.16,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01949428139675984
+        },
+        {
+          "t": 6.44,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 6.52,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 6.52,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 6.44
+        },
+        {
+          "t": 6.52,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "timeout",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 4.3,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494542479515076,
+      "max_tilt_deg": 1.9799506604939694,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019454654515769082
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.92,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "queue_aware",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 5.92,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494542479515076,
+      "max_tilt_deg": 1.9795532364618753,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 3.42,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01945465884423348
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 5.92,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 5.92,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        },
+        {
+          "t": 5.92,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "timeout",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.01767069660127163,
+      "max_tilt_deg": 1.9241112392811002,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "queue_aware",
+      "seed": 62400,
+      "input_sha256": "ead335d54dd06886c3efd6904d11739c3d44b0682ce0e044cc3ee641742a360d",
+      "drop_episode": false,
+      "completed_handoff": false,
+      "release_s": null,
+      "receiver_commit_s": null,
+      "unsupported_release": false,
+      "aborted": true,
+      "min_tray_height_m": 0.9494542479515076,
+      "max_tilt_deg": 1.9241103844661764,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 7.5,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 8.5,
+          "event": "ABORT_NO_SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "timeout",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.96,
+      "receiver_commit_s": 3.86,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494752287864685,
+      "max_tilt_deg": 1.9680297177058947,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.46,
+      "events": [
+        {
+          "t": 2.58,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.58,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019438202526430106
+        },
+        {
+          "t": 3.86,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.96,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.96,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.86
+        },
+        {
+          "t": 3.96,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "queue_aware",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.96,
+      "receiver_commit_s": 3.86,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494752287864685,
+      "max_tilt_deg": 1.968036365056083,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.46,
+      "events": [
+        {
+          "t": 2.58,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.58,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01943821481215922
+        },
+        {
+          "t": 3.86,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.96,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.96,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.86
+        },
+        {
+          "t": 3.96,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "timeout",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.017384132370352745,
+      "max_tilt_deg": 1.9229507472031877,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.18,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "queue_aware",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 6.56,
+      "receiver_commit_s": 6.46,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494752287864685,
+      "max_tilt_deg": 1.9625937664141178,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 4.06,
+      "events": [
+        {
+          "t": 5.18,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 6.18,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019491780775115222
+        },
+        {
+          "t": 6.46,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 6.56,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 6.56,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 6.46
+        },
+        {
+          "t": 6.56,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "timeout",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 4.3,
+      "receiver_commit_s": 3.86,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494752287864685,
+      "max_tilt_deg": 1.9628171975552093,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.58,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.58,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01943826684278884
+        },
+        {
+          "t": 3.86,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.96,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.86
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "queue_aware",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 5.96,
+      "receiver_commit_s": 3.86,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494752287864685,
+      "max_tilt_deg": 1.9602054577453347,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 3.46,
+      "events": [
+        {
+          "t": 2.58,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.58,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01943818240066478
+        },
+        {
+          "t": 3.86,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 5.96,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 5.96,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.86
+        },
+        {
+          "t": 5.96,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "timeout",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.017384495586156845,
+      "max_tilt_deg": 1.9229507473046072,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.58,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "queue_aware",
+      "seed": 62401,
+      "input_sha256": "ef163f3e974c7704bd643f678240e2e750b1fbcef5d80e424a87f195b77699f0",
+      "drop_episode": false,
+      "completed_handoff": false,
+      "release_s": null,
+      "receiver_commit_s": null,
+      "unsupported_release": false,
+      "aborted": true,
+      "min_tray_height_m": 0.9494752287864685,
+      "max_tilt_deg": 1.922950747203567,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 7.5,
+      "events": [
+        {
+          "t": 2.58,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 8.5,
+          "event": "ABORT_NO_SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "timeout",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.9,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494593143463135,
+      "max_tilt_deg": 1.9785714509087886,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.4,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019411438240856144
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.9,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.9,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        },
+        {
+          "t": 3.9,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "queue_aware",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.9,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494593143463135,
+      "max_tilt_deg": 1.9785736223331392,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.4,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019411453989025645
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.9,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.9,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        },
+        {
+          "t": 3.9,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "timeout",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.016999537125229836,
+      "max_tilt_deg": 1.9206881600473118,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.16,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "queue_aware",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 6.5,
+      "receiver_commit_s": 6.44,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494593143463135,
+      "max_tilt_deg": 1.9724878354053756,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 4.0,
+      "events": [
+        {
+          "t": 5.16,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 6.16,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01948883268029012
+        },
+        {
+          "t": 6.44,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 6.5,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 6.5,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 6.44
+        },
+        {
+          "t": 6.5,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "timeout",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 4.3,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494593143463135,
+      "max_tilt_deg": 1.9686721590060137,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.01941145088370624
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.9,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "queue_aware",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 5.9,
+      "receiver_commit_s": 3.84,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494593143463135,
+      "max_tilt_deg": 1.9706790180185363,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 3.4000000000000004,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.56,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019411433303473582
+        },
+        {
+          "t": 3.84,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 5.9,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 5.9,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.84
+        },
+        {
+          "t": 5.9,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "timeout",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.017002234235405922,
+      "max_tilt_deg": 1.9206870944306356,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "queue_aware",
+      "seed": 62402,
+      "input_sha256": "e291b83f2854e2e1a90104e1718d4be05ddc6de9dc85484de2507f74710728f3",
+      "drop_episode": false,
+      "completed_handoff": false,
+      "release_s": null,
+      "receiver_commit_s": null,
+      "unsupported_release": false,
+      "aborted": true,
+      "min_tray_height_m": 0.9494593143463135,
+      "max_tilt_deg": 1.9206877340777717,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 7.5,
+      "events": [
+        {
+          "t": 2.56,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 8.5,
+          "event": "ABORT_NO_SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "timeout",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.94,
+      "receiver_commit_s": 3.88,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494940638542175,
+      "max_tilt_deg": 1.9673150907339265,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.44,
+      "events": [
+        {
+          "t": 2.6,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.6,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.0194406512975464
+        },
+        {
+          "t": 3.88,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.94,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.94,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.88
+        },
+        {
+          "t": 3.94,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "timely",
+      "policy": "queue_aware",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 3.94,
+      "receiver_commit_s": 3.88,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494941234588623,
+      "max_tilt_deg": 1.9673166028617903,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.44,
+      "events": [
+        {
+          "t": 2.6,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.6,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019440653369139853
+        },
+        {
+          "t": 3.88,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 3.94,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 3.94,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.88
+        },
+        {
+          "t": 3.94,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "timeout",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.01749936304986477,
+      "max_tilt_deg": 1.9242830324264781,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.2,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        }
+      ]
+    },
+    {
+      "profile": "late_grasp",
+      "policy": "queue_aware",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 6.54,
+      "receiver_commit_s": 6.48,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494940638542175,
+      "max_tilt_deg": 1.9586978901223282,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 4.04,
+      "events": [
+        {
+          "t": 5.2,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 6.2,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.0195074726819318
+        },
+        {
+          "t": 6.48,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 6.54,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 6.54,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 6.48
+        },
+        {
+          "t": 6.54,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "timeout",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 4.3,
+      "receiver_commit_s": 3.88,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494940638542175,
+      "max_tilt_deg": 1.956553565620031,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.6,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.6,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019440657897590474
+        },
+        {
+          "t": 3.88,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        },
+        {
+          "t": 5.94,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.88
+        }
+      ]
+    },
+    {
+      "profile": "late_receipt",
+      "policy": "queue_aware",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": false,
+      "completed_handoff": true,
+      "release_s": 5.94,
+      "receiver_commit_s": 3.88,
+      "unsupported_release": false,
+      "aborted": false,
+      "min_tray_height_m": 0.9494940638542175,
+      "max_tilt_deg": 1.956802927155527,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 3.4400000000000004,
+      "events": [
+        {
+          "t": 2.6,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 3.6,
+          "event": "RECEIVER_LATCHED",
+          "max_gap_m": 0.019440673114451346
+        },
+        {
+          "t": 3.88,
+          "event": "SUPPORT_COMMITTED"
+        },
+        {
+          "t": 5.94,
+          "event": "GIVER_OPENED",
+          "receiver_stable": true
+        },
+        {
+          "t": 5.94,
+          "event": "SUPPORT_RECEIPT",
+          "observed_s": 3.88
+        },
+        {
+          "t": 5.94,
+          "event": "RELEASE",
+          "reason": "SUPPORT_RECEIPT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "timeout",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": true,
+      "completed_handoff": false,
+      "release_s": 4.3,
+      "receiver_commit_s": null,
+      "unsupported_release": true,
+      "aborted": false,
+      "min_tray_height_m": -0.017498543485999107,
+      "max_tilt_deg": 1.9242828170546202,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 1.7999999999999998,
+      "events": [
+        {
+          "t": 2.6,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 4.3,
+          "event": "GIVER_OPENED",
+          "receiver_stable": false
+        },
+        {
+          "t": 4.3,
+          "event": "RELEASE",
+          "reason": "TIMEOUT"
+        }
+      ]
+    },
+    {
+      "profile": "failed_grasp",
+      "policy": "queue_aware",
+      "seed": 62403,
+      "input_sha256": "55621627a63375f2c1ce12fdfd63849b15fc457e5338a711c219e5a9a861e66d",
+      "drop_episode": false,
+      "completed_handoff": false,
+      "release_s": null,
+      "receiver_commit_s": null,
+      "unsupported_release": false,
+      "aborted": true,
+      "min_tray_height_m": 0.9494940638542175,
+      "max_tilt_deg": 1.9242843100667668,
+      "final_payload_retained": true,
+      "retention_after_issue_s": 7.5,
+      "events": [
+        {
+          "t": 2.6,
+          "event": "GRASP_COMMAND_DELIVERED",
+          "task_id": "tray-001"
+        },
+        {
+          "t": 8.5,
+          "event": "ABORT_NO_SUPPORT_RECEIPT"
+        }
+      ]
+    }
+  ]
+}

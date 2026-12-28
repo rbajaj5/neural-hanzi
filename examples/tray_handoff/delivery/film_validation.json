@@ -1,0 +1,27 @@
+{
+  "sha256": "0151b49da345204ae5f306e777f0333e1a2616e33be8e8565dff733357c102ce",
+  "frames_decoded": 4742,
+  "duration_s": 189.68,
+  "narration_dbfs_by_cue": {
+    "intro": -19.23,
+    "physics": -19.85,
+    "normal1": -19.73,
+    "normal2": -19.54,
+    "late1": -20.06,
+    "late2": -19.97,
+    "late3": -20.01,
+    "receipt1": -19.87,
+    "receipt2": -20.55,
+    "failure1": -19.86,
+    "failure2": -20.29,
+    "results": -19.87,
+    "limits": -20.13
+  },
+  "late_receipt_mean_hold_s": {
+    "timeout": 1.8,
+    "queue_aware": 3.43
+  },
+  "late_receipt_extra_s": 1.63,
+  "late_receipt_phases_verified": true,
+  "max_display_pose_component_delta": 0.00044992566108703613
+}

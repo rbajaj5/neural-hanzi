@@ -1,0 +1,119 @@
+1
+00:00:00,350 --> 00:00:06,128
+Two humanoids are passing a tray. The blue robot gives it to the green robot. But a
+
+2
+00:00:06,128 --> 00:00:10,886
+command being sent does not mean the receiving robot is already holding the load.
+
+3
+00:00:11,910 --> 00:00:19,979
+Both comparisons use the same articulated robot models, control targets, and random disturbances. An Nvidia GPU integrates
+
+4
+00:00:19,979 --> 00:00:28,049
+the joints, the free tray, two payloads, gravity, and contact. The feet are anchored and the grippers
+
+5
+00:00:28,049 --> 00:00:28,998
+are idealized.
+
+6
+00:00:30,030 --> 00:00:36,793
+First, normal delivery. Both receivers approach the handles and establish support. A matching receipt tells the giver
+
+7
+00:00:36,793 --> 00:00:40,374
+that the receiver has committed to holding the tray.
+
+8
+00:00:41,390 --> 00:00:47,986
+Both givers release, and both receivers carry the tray away. Queue awareness does not have to change
+
+9
+00:00:47,986 --> 00:00:53,030
+a successful handoff. The same low level motion controller operates on both sides.
+
+10
+00:00:54,030 --> 00:01:00,756
+Now the grasp command is delayed. On the left, a timeout allows release after one point eight
+
+11
+00:01:00,756 --> 00:01:07,086
+seconds. On the right, unresolved ownership remains active task state. The giver still owns the load.
+
+12
+00:01:08,110 --> 00:01:14,527
+Watch the tray and the close ups. The timeout expires before the receiver grasps it. The left
+
+13
+00:01:14,527 --> 00:01:20,566
+tray falls under gravity. The queue aware giver keeps holding because no support receipt has arrived.
+
+14
+00:01:21,590 --> 00:01:28,582
+The delayed command finally arrives on the right. The receiver approaches, grasps, and confirms support. Only then
+
+15
+00:01:28,582 --> 00:01:33,518
+does the giver release. The receiver carries the tray and its payloads.
+
+16
+00:01:34,550 --> 00:01:40,994
+A late receipt is different from a late grasp. Here both receivers are already supporting the tray,
+
+17
+00:01:40,994 --> 00:01:47,438
+but the confirmation message is delayed. Physical state and the coordinator's knowledge are not the same thing.
+
+18
+00:01:48,470 --> 00:01:55,678
+Both handoffs succeed in this case. The queue aware policy waits for confirmation, retaining the tray about
+
+19
+00:01:55,678 --> 00:02:02,462
+1.6 seconds longer on average. This is a real availability cost, not a free safety improvement.
+
+20
+00:02:03,470 --> 00:02:10,284
+Finally, the receiver misses the handles. It never establishes support. The same fault is applied on both
+
+21
+00:02:10,284 --> 00:02:15,494
+sides. There is no valid support receipt to unlock the queue aware handoff.
+
+22
+00:02:16,510 --> 00:02:22,773
+The timeout policy drops the tray. The queue aware policy retains it and eventually aborts. That avoids
+
+23
+00:02:22,773 --> 00:02:29,037
+this drop, but it does not complete the task. A real system would need a recovery plan
+
+24
+00:02:29,037 --> 00:02:30,142
+or human assistance.
+
+25
+00:02:31,150 --> 00:02:38,048
+Across four scenarios and four matched seeds, the timeout arm dropped the tray in 8 of 16
+
+26
+00:02:38,048 --> 00:02:44,946
+episodes and completed 8. The queue aware arm dropped it in 0 of 16 and completed 12.
+
+27
+00:02:44,946 --> 00:02:48,598
+These are small synthetic tests, not deployment reliability estimates.
+
+28
+00:02:49,630 --> 00:02:57,479
+The lesson is task coordination: distinguish a pending command, a physical grasp, and a confirmed transfer of
+
+29
+00:02:57,479 --> 00:03:05,328
+responsibility. This assumes the receiver keeps its support commitment. Anchored stances and ideal grip constraints do not
+
+30
+00:03:05,328 --> 00:03:09,022
+validate balance, finger friction, or real robot safety.

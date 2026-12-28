@@ -1,8 +1,8 @@
 # Queue-Aware Autonomy: A RAG-Grounded Experiment Queue
 
 These are testable designs, not claims that queue awareness always wins.
-Only the drone experiment and its separately labeled freshness pilot are
-implemented here. Humanoid and car scenes below are proposed extensions.
+The drone experiment, freshness pilot and two-humanoid tray handoff are
+implemented here. The other scenes below remain proposals.
 
 ## Evidence Used
 
@@ -28,7 +28,7 @@ repeats the lexical searches if the existing `aate` environment is available.
 | Priority and scene | What the coordinator must remember | Contrast and observable failure | Physical model and endpoints | Status |
 |---|---|---|---|---|
 | 1. Drone landing-pad freshness | Current pad owner, unresolved clearance, timestamp of clear-pad evidence | Tight versus loose observation-age thresholds under matched lost-ACK and outage inputs | Existing CUDA rigid-body quadrotors; completion, conflicts, separation and waiting | [Completed and validated pilot](FRESHNESS_PILOT.md); includes null and adverse effects |
-| 2. Two humanoids passing a tray | Who still supports the tray and whether the receiver has actually secured it | Release on timeout versus release after verified support transfer; include failed grasp as well as delayed receipt | Articulated masses, contact forces and grip constraints; dropped-object episodes, impulses, transfer time and aborted handoffs | Proposed; not yet a grasp/locomotion result |
+| 2. Two humanoids passing a tray | Who holds the tray and whether the receiver has committed to supporting it | Timeout release versus waiting for a matching support receipt | Anchored articulated robots, idealized grips, tray and payload contact; drops, hold time, transfers and aborts | [Completed CUDA pilot and narrated replay](../examples/tray_handoff/README.md) |
 | 3. Humanoid teams sharing an elevator | Car/door state, occupancy and an outstanding enter/exit command | Reassigning doorway space after a missing receipt versus holding it until verified clear | Door articulation, collision geometry, payload and robot clearance; conflicting entry, successful trips, waiting and deadlock | Proposed; cannot assume holding a doorway is always safe |
 | 4. Autonomous taxis sharing a narrow road | Accepted entry permits, direction and verified exit | Opposing permissions after an ACK timeout versus exclusive conflict-zone ownership | Road vehicle dynamics and stopping-distance checks; overlap, braking margin, delay and throughput | Proposed; inspired by fleet operations, not Waymo software or validation |
 | 5. Gardening robots sharing water | Outstanding valve commands and committed water volume | Duplicate watering after a missing completion receipt versus idempotent task identity and reserved budget | Reuse gardening plant/robot assets only after auditing their interfaces; overwatering, unmet demand, conservation and wait time | Proposed; not a new result in this repository |

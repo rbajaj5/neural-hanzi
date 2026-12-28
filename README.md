@@ -6,6 +6,19 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## Two Humanoids, One Tray
+
+**[Watch the handoff and explore the results](examples/tray_handoff/README.md)** ·
+[Narrated MP4, 3:10](https://github.com/rbajaj5/neural-hanzi/releases/download/tray-handoff-v1/two_humanoids_queue_aware_tray_handoff.mp4)
+
+[![At 1:51 the timeout giver has let go, while the queue-aware giver still holds the tray.](examples/tray_handoff/delivery/offline_check.jpg)](examples/tray_handoff/README.md)
+
+Did the receiver miss the handles, or is the confirmation just late?
+In this synthetic CUDA pilot, timeout release led to **8 drops in 16 trials**;
+waiting for confirmation led to **0 in 16**, with four aborted transfers.
+When only the receipt was delayed, both policies succeeded, but the queue-aware
+giver held the tray **1.63 seconds longer on average** across four matched seeds.
+
 ## Watch: Six Memory Terms in Drone Landings
 
 [![Synchronized landing close-ups and full-fleet views](examples/drone_fleet/neural_hanzi/delivery/preview_0.jpg)](https://github.com/rbajaj5/neural-hanzi/releases/download/lesson-01-2026-10-28/neural_hanzi_drone_landings.mp4)
@@ -60,7 +73,7 @@ guarantee, trained language-model controller, vendor-memory benchmark, or
 hardware validation. Both policies share the same flight controller and tilt-
 disarm rule. Contact outcomes are synthetic, not calibrated crash predictions.
 
-The recorded results and movie are **unchanged imports**, not new results from
+The original drone results and movie are **unchanged imports**, not new results from
 creating this repository. The earlier course study and other projects remain
 in their original repositories. [Provenance](docs/PROVENANCE.md).
 

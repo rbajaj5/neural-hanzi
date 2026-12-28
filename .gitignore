@@ -13,3 +13,7 @@ run_outputs/
 !examples/drone_fleet/evidence_v2/*.json.gz
 /videos/*
 !/videos/README.md
+/examples/tray_handoff/models/
+/examples/tray_handoff/pilot_*/
+/examples/tray_handoff/delivery/preview_*.jpg
+/examples/tray_handoff/delivery/review*.jpg

@@ -1,0 +1,18 @@
+{
+  "physics_dt_s": 0.002,
+  "control_dt_s": 0.02,
+  "duration_s": 10.0,
+  "command_issue_s": 2.5,
+  "timeout_s": 1.8,
+  "abort_after_s": 6.0,
+  "approach_s": 1.0,
+  "support_dwell_s": 0.3,
+  "grasp_gap_m": 0.025,
+  "confirmed_gap_m": 0.035,
+  "drop_height_m": 0.65,
+  "profiles": ["timely", "late_grasp", "late_receipt", "failed_grasp"],
+  "policies": ["timeout", "queue_aware"],
+  "seed_start": 62400,
+  "seeds": 4,
+  "model_scope": "Anchored-base articulated G1 humanoids, bounded joint actuators, idealized bilateral wrist welds; CUDA rigid tray and payload contacts. Not balance, finger-contact or hardware validation."
+}

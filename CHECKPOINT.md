@@ -88,12 +88,10 @@ to reproduce physics or video. The RAG corpus is not in this repository.
   physics results and must not be presented as Waymo validations.
 - No ongoing scheduler or unbounded GPU job has been started.
 
-Recommended next implementation: a two-robot tray handoff with verified support
-transfer and an actual failed-grasp condition. Reuse an audited articulated
-robot model, hold low-level controllers identical, and separate delayed receipts
-from absent grasps. Run unit tests and a few matched physical episodes before
-selecting a narrated clip. The autonomous-taxi conflict-zone experiment is next
-after that. Keep these separate from the existing laundry and gardening repos.
+The [tray handoff](examples/tray_handoff/README.md) is complete. Release
+`tray-handoff-v1` carries the narrated MP4, SRT and raw CUDA states. See the
+experiment page for the matched outcomes, waiting cost and audit commands.
+The autonomous-taxi conflict-zone experiment remains a proposal.
 
 To regenerate the pilot analysis in a new output directory:
 
@@ -111,10 +109,10 @@ in pinned releases, not ordinary Git commits.
 
 ## Offline Video Library
 
-The local `videos/` folder now contains 24 distinct finished MP4s from the
-research, laundry, gardening and Neural Hanzi projects: 2,055.05 s (34.25 min),
-160,605,860 bytes (153.17 MiB). Eight have matching SRT sidecars; thirteen have
-audio streams. Historical/pilot versions remain labeled as archive material.
+The local `videos/` folder now contains 25 distinct finished MP4s from the
+research, laundry, gardening and Neural Hanzi projects: 2,244.73 s (37.41 min),
+175,136,103 bytes. The tray handoff includes audio and matching SRT captions.
+Historical/pilot versions remain labeled as archive material.
 One byte-identical duplicate and temporary silent/build renders were excluded.
 
 `python scripts/collect_videos.py` refreshes the collection without altering

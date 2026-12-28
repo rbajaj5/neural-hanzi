@@ -1,0 +1,316 @@
+{
+  "duration_s": 189.68,
+  "fps": 25,
+  "cues": [
+    {
+      "id": "intro",
+      "title": "The handoff problem",
+      "profile": "timely",
+      "sim_start": 0,
+      "sim_end": 2.5,
+      "text": "Two humanoids are passing a tray. The blue robot gives it to the green robot. But a command being sent does not mean the receiving robot is already holding the load.",
+      "start": 0.0,
+      "end": 11.56,
+      "audio_start": 0.35,
+      "audio_end": 10.886
+    },
+    {
+      "id": "physics",
+      "title": "Actual simulated motion",
+      "profile": "timely",
+      "sim_start": 2.5,
+      "sim_end": 3.5,
+      "text": "Both comparisons use the same articulated robot models, control targets, and random disturbances. An Nvidia GPU integrates the joints, the free tray, two payloads, gravity, and contact. The feet are anchored and the grippers are idealized.",
+      "start": 11.56,
+      "end": 29.68,
+      "audio_start": 11.91,
+      "audio_end": 28.998
+    },
+    {
+      "id": "normal1",
+      "title": "1 / Normal delivery",
+      "profile": "timely",
+      "sim_start": 0,
+      "sim_end": 4.3,
+      "text": "First, normal delivery. Both receivers approach the handles and establish support. A matching receipt tells the giver that the receiver has committed to holding the tray.",
+      "start": 29.68,
+      "end": 41.04,
+      "audio_start": 30.03,
+      "audio_end": 40.374
+    },
+    {
+      "id": "normal2",
+      "title": "1 / Normal delivery",
+      "profile": "timely",
+      "sim_start": 4.3,
+      "sim_end": 10,
+      "text": "Both givers release, and both receivers carry the tray away. Queue awareness does not have to change a successful handoff. The same low level motion controller operates on both sides.",
+      "start": 41.04,
+      "end": 53.68,
+      "audio_start": 41.39,
+      "audio_end": 53.03
+    },
+    {
+      "id": "late1",
+      "title": "2 / The grasp command arrives late",
+      "profile": "late_grasp",
+      "sim_start": 2.5,
+      "sim_end": 4.3,
+      "text": "Now the grasp command is delayed. On the left, a timeout allows release after one point eight seconds. On the right, unresolved ownership remains active task state. The giver still owns the load.",
+      "start": 53.68,
+      "end": 67.76,
+      "audio_start": 54.03,
+      "audio_end": 67.086
+    },
+    {
+      "id": "late2",
+      "title": "2 / Watch the tray, not just the receipt",
+      "profile": "late_grasp",
+      "sim_start": 4.3,
+      "sim_end": 5.4,
+      "text": "Watch the tray and the close ups. The timeout expires before the receiver grasps it. The left tray falls under gravity. The queue aware giver keeps holding because no support receipt has arrived.",
+      "start": 67.76,
+      "end": 81.24000000000001,
+      "audio_start": 68.11,
+      "audio_end": 80.566
+    },
+    {
+      "id": "late3",
+      "title": "2 / Delayed execution, completed handoff",
+      "profile": "late_grasp",
+      "sim_start": 5.4,
+      "sim_end": 10,
+      "text": "The delayed command finally arrives on the right. The receiver approaches, grasps, and confirms support. Only then does the giver release. The receiver carries the tray and its payloads.",
+      "start": 81.24000000000001,
+      "end": 94.20000000000002,
+      "audio_start": 81.59,
+      "audio_end": 93.518
+    },
+    {
+      "id": "receipt1",
+      "title": "3 / Support is real; the receipt is late",
+      "profile": "late_receipt",
+      "sim_start": 2.5,
+      "sim_end": 4.3,
+      "text": "A late receipt is different from a late grasp. Here both receivers are already supporting the tray, but the confirmation message is delayed. Physical state and the coordinator's knowledge are not the same thing.",
+      "start": 94.20000000000002,
+      "end": 108.12000000000002,
+      "audio_start": 94.55000000000001,
+      "audio_end": 107.43800000000002
+    },
+    {
+      "id": "receipt2",
+      "title": "3 / Waiting has a measurable cost",
+      "profile": "late_receipt",
+      "sim_start": 4.3,
+      "sim_end": 10,
+      "text": "Both handoffs succeed in this case. The queue aware policy waits for confirmation, retaining the tray about 1.6 seconds longer on average. This is a real availability cost, not a free safety improvement.",
+      "start": 108.12000000000002,
+      "end": 123.12000000000002,
+      "audio_start": 108.47000000000001,
+      "audio_end": 122.46200000000002
+    },
+    {
+      "id": "failure1",
+      "title": "4 / A receiver that never grasps",
+      "profile": "failed_grasp",
+      "sim_start": 2.5,
+      "sim_end": 4.3,
+      "text": "Finally, the receiver misses the handles. It never establishes support. The same fault is applied on both sides. There is no valid support receipt to unlock the queue aware handoff.",
+      "start": 123.12000000000002,
+      "end": 136.16000000000003,
+      "audio_start": 123.47000000000001,
+      "audio_end": 135.494
+    },
+    {
+      "id": "failure2",
+      "title": "4 / Retaining is not completing",
+      "profile": "failed_grasp",
+      "sim_start": 4.3,
+      "sim_end": 10,
+      "text": "The timeout policy drops the tray. The queue aware policy retains it and eventually aborts. That avoids this drop, but it does not complete the task. A real system would need a recovery plan or human assistance.",
+      "start": 136.16000000000003,
+      "end": 150.8,
+      "audio_start": 136.51000000000002,
+      "audio_end": 150.14200000000002
+    },
+    {
+      "id": "results",
+      "title": "Measured outcomes across four matched seeds",
+      "profile": "late_grasp",
+      "sim_start": 10,
+      "sim_end": 10,
+      "text": "Across four scenarios and four matched seeds, the timeout arm dropped the tray in 8 of 16 episodes and completed 8. The queue aware arm dropped it in 0 of 16 and completed 12. These are small synthetic tests, not deployment reliability estimates.",
+      "start": 150.8,
+      "end": 169.28,
+      "audio_start": 151.15,
+      "audio_end": 168.598
+    },
+    {
+      "id": "limits",
+      "title": "What this does, and does not, demonstrate",
+      "profile": "late_receipt",
+      "sim_start": 8,
+      "sim_end": 10,
+      "text": "The lesson is task coordination: distinguish a pending command, a physical grasp, and a confirmed transfer of responsibility. This assumes the receiver keeps its support commitment. Anchored stances and ideal grip constraints do not validate balance, finger friction, or real robot safety.",
+      "start": 169.28,
+      "end": 189.68,
+      "audio_start": 169.63,
+      "audio_end": 189.022
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.35,
+      "end": 6.127806451612902,
+      "text": "Two humanoids are passing a tray. The blue robot gives it to the green robot. But a"
+    },
+    {
+      "start": 6.127806451612902,
+      "end": 10.886,
+      "text": "command being sent does not mean the receiving robot is already holding the load."
+    },
+    {
+      "start": 11.91,
+      "end": 19.979333333333333,
+      "text": "Both comparisons use the same articulated robot models, control targets, and random disturbances. An Nvidia GPU integrates"
+    },
+    {
+      "start": 19.979333333333333,
+      "end": 28.048666666666666,
+      "text": "the joints, the free tray, two payloads, gravity, and contact. The feet are anchored and the grippers"
+    },
+    {
+      "start": 28.048666666666666,
+      "end": 28.997999999999998,
+      "text": "are idealized."
+    },
+    {
+      "start": 30.03,
+      "end": 36.79338461538462,
+      "text": "First, normal delivery. Both receivers approach the handles and establish support. A matching receipt tells the giver"
+    },
+    {
+      "start": 36.79338461538462,
+      "end": 40.374,
+      "text": "that the receiver has committed to holding the tray."
+    },
+    {
+      "start": 41.39,
+      "end": 47.986000000000004,
+      "text": "Both givers release, and both receivers carry the tray away. Queue awareness does not have to change"
+    },
+    {
+      "start": 47.986000000000004,
+      "end": 53.03,
+      "text": "a successful handoff. The same low level motion controller operates on both sides."
+    },
+    {
+      "start": 54.03,
+      "end": 60.755818181818185,
+      "text": "Now the grasp command is delayed. On the left, a timeout allows release after one point eight"
+    },
+    {
+      "start": 60.755818181818185,
+      "end": 67.086,
+      "text": "seconds. On the right, unresolved ownership remains active task state. The giver still owns the load."
+    },
+    {
+      "start": 68.11,
+      "end": 74.52672727272727,
+      "text": "Watch the tray and the close ups. The timeout expires before the receiver grasps it. The left"
+    },
+    {
+      "start": 74.52672727272727,
+      "end": 80.566,
+      "text": "tray falls under gravity. The queue aware giver keeps holding because no support receipt has arrived."
+    },
+    {
+      "start": 81.59,
+      "end": 88.58227586206897,
+      "text": "The delayed command finally arrives on the right. The receiver approaches, grasps, and confirms support. Only then"
+    },
+    {
+      "start": 88.58227586206897,
+      "end": 93.518,
+      "text": "does the giver release. The receiver carries the tray and its payloads."
+    },
+    {
+      "start": 94.55000000000001,
+      "end": 100.99400000000001,
+      "text": "A late receipt is different from a late grasp. Here both receivers are already supporting the tray,"
+    },
+    {
+      "start": 100.99400000000001,
+      "end": 107.43800000000002,
+      "text": "but the confirmation message is delayed. Physical state and the coordinator's knowledge are not the same thing."
+    },
+    {
+      "start": 108.47000000000001,
+      "end": 115.67800000000001,
+      "text": "Both handoffs succeed in this case. The queue aware policy waits for confirmation, retaining the tray about"
+    },
+    {
+      "start": 115.67800000000001,
+      "end": 122.46200000000002,
+      "text": "1.6 seconds longer on average. This is a real availability cost, not a free safety improvement."
+    },
+    {
+      "start": 123.47000000000001,
+      "end": 130.2836,
+      "text": "Finally, the receiver misses the handles. It never establishes support. The same fault is applied on both"
+    },
+    {
+      "start": 130.2836,
+      "end": 135.494,
+      "text": "sides. There is no valid support receipt to unlock the queue aware handoff."
+    },
+    {
+      "start": 136.51000000000002,
+      "end": 142.77335135135138,
+      "text": "The timeout policy drops the tray. The queue aware policy retains it and eventually aborts. That avoids"
+    },
+    {
+      "start": 142.77335135135138,
+      "end": 149.03670270270274,
+      "text": "this drop, but it does not complete the task. A real system would need a recovery plan"
+    },
+    {
+      "start": 149.0367027027027,
+      "end": 150.142,
+      "text": "or human assistance."
+    },
+    {
+      "start": 151.15,
+      "end": 158.04804651162792,
+      "text": "Across four scenarios and four matched seeds, the timeout arm dropped the tray in 8 of 16"
+    },
+    {
+      "start": 158.04804651162792,
+      "end": 164.94609302325583,
+      "text": "episodes and completed 8. The queue aware arm dropped it in 0 of 16 and completed 12."
+    },
+    {
+      "start": 164.94609302325583,
+      "end": 168.598,
+      "text": "These are small synthetic tests, not deployment reliability estimates."
+    },
+    {
+      "start": 169.63,
+      "end": 177.47914285714285,
+      "text": "The lesson is task coordination: distinguish a pending command, a physical grasp, and a confirmed transfer of"
+    },
+    {
+      "start": 177.47914285714285,
+      "end": 185.3282857142857,
+      "text": "responsibility. This assumes the receiver keeps its support commitment. Anchored stances and ideal grip constraints do not"
+    },
+    {
+      "start": 185.3282857142857,
+      "end": 189.022,
+      "text": "validate balance, finger friction, or real robot safety."
+    }
+  ],
+  "voice": "en-US-AndrewNeural",
+  "speech_preparation_s": 228.25646360003157
+}

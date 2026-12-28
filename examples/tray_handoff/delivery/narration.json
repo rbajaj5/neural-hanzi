@@ -1,0 +1,122 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "-4%",
+  "cues": [
+    {
+      "id": "intro",
+      "title": "The handoff problem",
+      "profile": "timely",
+      "sim_start": 0,
+      "sim_end": 2.5,
+      "text": "Two humanoids are passing a tray. The blue robot gives it to the green robot. But a command being sent does not mean the receiving robot is already holding the load."
+    },
+    {
+      "id": "physics",
+      "title": "Actual simulated motion",
+      "profile": "timely",
+      "sim_start": 2.5,
+      "sim_end": 3.5,
+      "text": "Both comparisons use the same articulated robot models, control targets, and random disturbances. An Nvidia GPU integrates the joints, the free tray, two payloads, gravity, and contact. The feet are anchored and the grippers are idealized."
+    },
+    {
+      "id": "normal1",
+      "title": "1 / Normal delivery",
+      "profile": "timely",
+      "sim_start": 0,
+      "sim_end": 4.3,
+      "text": "First, normal delivery. Both receivers approach the handles and establish support. A matching receipt tells the giver that the receiver has committed to holding the tray."
+    },
+    {
+      "id": "normal2",
+      "title": "1 / Normal delivery",
+      "profile": "timely",
+      "sim_start": 4.3,
+      "sim_end": 10,
+      "text": "Both givers release, and both receivers carry the tray away. Queue awareness does not have to change a successful handoff. The same low level motion controller operates on both sides."
+    },
+    {
+      "id": "late1",
+      "title": "2 / The grasp command arrives late",
+      "profile": "late_grasp",
+      "sim_start": 2.5,
+      "sim_end": 4.3,
+      "text": "Now the grasp command is delayed. On the left, a timeout allows release after one point eight seconds. On the right, unresolved ownership remains active task state. The giver still owns the load."
+    },
+    {
+      "id": "late2",
+      "title": "2 / Watch the tray, not just the receipt",
+      "profile": "late_grasp",
+      "sim_start": 4.3,
+      "sim_end": 5.4,
+      "text": "Watch the tray and the close ups. The timeout expires before the receiver grasps it. The left tray falls under gravity. The queue aware giver keeps holding because no support receipt has arrived."
+    },
+    {
+      "id": "late3",
+      "title": "2 / Delayed execution, completed handoff",
+      "profile": "late_grasp",
+      "sim_start": 5.4,
+      "sim_end": 10,
+      "text": "The delayed command finally arrives on the right. The receiver approaches, grasps, and confirms support. Only then does the giver release. The receiver carries the tray and its payloads."
+    },
+    {
+      "id": "receipt1",
+      "title": "3 / Support is real; the receipt is late",
+      "profile": "late_receipt",
+      "sim_start": 2.5,
+      "sim_end": 4.3,
+      "text": "A late receipt is different from a late grasp. Here both receivers are already supporting the tray, but the confirmation message is delayed. Physical state and the coordinator's knowledge are not the same thing."
+    },
+    {
+      "id": "receipt2",
+      "title": "3 / Waiting has a measurable cost",
+      "profile": "late_receipt",
+      "sim_start": 4.3,
+      "sim_end": 10,
+      "text": "Both handoffs succeed in this case. The queue aware policy waits for confirmation, retaining the tray about 1.6 seconds longer on average. This is a real availability cost, not a free safety improvement."
+    },
+    {
+      "id": "failure1",
+      "title": "4 / A receiver that never grasps",
+      "profile": "failed_grasp",
+      "sim_start": 2.5,
+      "sim_end": 4.3,
+      "text": "Finally, the receiver misses the handles. It never establishes support. The same fault is applied on both sides. There is no valid support receipt to unlock the queue aware handoff."
+    },
+    {
+      "id": "failure2",
+      "title": "4 / Retaining is not completing",
+      "profile": "failed_grasp",
+      "sim_start": 4.3,
+      "sim_end": 10,
+      "text": "The timeout policy drops the tray. The queue aware policy retains it and eventually aborts. That avoids this drop, but it does not complete the task. A real system would need a recovery plan or human assistance."
+    },
+    {
+      "id": "results",
+      "title": "Measured outcomes across four matched seeds",
+      "profile": "late_grasp",
+      "sim_start": 10,
+      "sim_end": 10,
+      "text": "Across four scenarios and four matched seeds, the timeout arm dropped the tray in 8 of 16 episodes and completed 8. The queue aware arm dropped it in 0 of 16 and completed 12. These are small synthetic tests, not deployment reliability estimates."
+    },
+    {
+      "id": "limits",
+      "title": "What this does, and does not, demonstrate",
+      "profile": "late_receipt",
+      "sim_start": 8,
+      "sim_end": 10,
+      "text": "The lesson is task coordination: distinguish a pending command, a physical grasp, and a confirmed transfer of responsibility. This assumes the receiver keeps its support commitment. Anchored stances and ideal grip constraints do not validate balance, finger friction, or real robot safety."
+    }
+  ],
+  "stats": {
+    "timeout": {
+      "n": 16,
+      "drops": 8,
+      "complete": 8
+    },
+    "queue_aware": {
+      "n": 16,
+      "drops": 0,
+      "complete": 12
+    }
+  }
+}
