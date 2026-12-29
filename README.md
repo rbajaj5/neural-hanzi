@@ -6,6 +6,29 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## Which jurisdiction? Testing clarification on Swiss legal citations
+
+[![Watch Which jurisdiction?](examples/swiss_clarification/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/swiss-clarification-v1/which-jurisdiction.mp4)
+
+**[Watch the narrated MP4 (3:09)](https://github.com/rbajaj5/neural-hanzi/releases/download/swiss-clarification-v1/which-jurisdiction.mp4)**
+· [Study and reproduction](examples/swiss_clarification/README.md)
+· [Captions](examples/swiss_clarification/which-jurisdiction.srt)
+· [Measured scores](examples/swiss_clarification/results.json)
+
+**澄清问题 · clarification question.** Should a search agent ask which country's
+law applies when its collection already specifies Switzerland?
+
+On the ten labeled Kaggle validation questions, adding “Switzerland” gave
+the hybrid retriever one extra citation match. **Germany and the Netherlands
+tied that score** in the same Swiss index. In five-fold cross-validation
+on 1,139 training questions, hybrid macro F1 changed from 0.04085 to 0.03987.
+Asking did not beat supplying the known scope automatically.
+
+Across 256 simulated reply schedules, a verified retry raised coverage from
+67.9% to 86.9%. The questions and citation labels came from Kaggle; the replies
+were simulated. No competition submission. RTX 5070 Ti Laptop GPU retrieval
+and queue replay. CPU render and mux: 51.30 s, excluding synthesis and experiments.
+
 ## Ask before pouring
 
 [![Watch Ask before pouring](examples/clarify_queue/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/clarify-queue-v1/ask-before-pouring.mp4)

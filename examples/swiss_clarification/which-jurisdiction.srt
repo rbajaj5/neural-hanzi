@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:08,250
+Should a legal search agent ask which country's law applies?
+In this experiment, one extra correct citation almost fooled us.
+
+2
+00:00:08,250 --> 00:00:18,708
+We used the actual Kaggle data for Swiss legal retrieval.
+The questions and reference citations are real benchmark data. The replies are simulated.
+
+3
+00:00:18,708 --> 00:00:26,167
+Here's the catch. The task already tells us to search Swiss law.
+A document written in German doesn't make it German law.
+
+4
+00:00:26,167 --> 00:00:36,042
+Our Swiss retrieval agents break each question into searches.
+They retrieve similar training questions and vote for the citations those questions used.
+
+5
+00:00:36,042 --> 00:00:46,917
+We tested word matching and a hybrid that also compares neural embeddings.
+Both run the ranking on the GPU. Neither searches beyond the training citations.
+
+6
+00:00:46,917 --> 00:00:55,000
+That matters. Of the two hundred fifty one reference entries in validation,
+only fifty one even appear in the training answers.
+
+7
+00:00:55,000 --> 00:01:06,042
+We measure exact citation overlap with F one, balancing precision and recall.
+Each question gets one vote in the average. An unanswered question scores zero.
+
+8
+00:01:06,042 --> 00:01:13,958
+Start with ten validation questions.
+The hybrid retrieved three correct citation entries without adding a country label.
+
+9
+00:01:13,958 --> 00:01:21,167
+Add Switzerland and it finds four.
+That looks like an improvement. But the entire gain comes from question six.
+
+10
+00:01:21,167 --> 00:01:30,417
+Now try the wrong country names. Germany and the Netherlands get the same score.
+We changed the wording, but we never switched out the Swiss collection.
+
+11
+00:01:30,417 --> 00:01:39,875
+So we ran a larger check. Every training question took a turn outside the index,
+scored against citations retrieved from the other four folds.
+
+12
+00:01:39,875 --> 00:01:47,833
+The hybrid score slipped slightly with Switzerland in the query.
+The word matching score barely moved in the opposite direction.
+
+13
+00:01:47,833 --> 00:01:56,542
+Look at the hybrid results one question at a time.
+Twenty seven scores improved. Forty seven fell. Over a thousand stayed the same.
+
+14
+00:01:56,542 --> 00:02:06,042
+What if an agent actually waits for an answer?
+We simulated delayed replies, silence, old messages, and answers meant for a different question.
+
+15
+00:02:06,042 --> 00:02:14,958
+First check that the answer belongs to this request and version.
+Then check the country against the collection. A mismatch means we can't proceed.
+
+16
+00:02:14,958 --> 00:02:23,708
+With one verified question, the agent produced a citation list for about sixty eight percent of requests.
+The rest got no answer.
+
+17
+00:02:23,708 --> 00:02:32,292
+One retry raised that to almost eighty seven percent.
+That's a recovery in coverage. It doesn't mean the citations are more accurate.
+
+18
+00:02:32,292 --> 00:02:40,375
+Now count every question, including the ones left open.
+The retry still scores below using the Swiss label immediately.
+
+19
+00:02:40,375 --> 00:02:49,083
+We can fall back to the known country when a reply fails.
+That ties the automatic label, but adds more than five ticks of waiting on average.
+
+20
+00:02:49,083 --> 00:02:56,792
+So on this benchmark, use the scope you already know.
+We found no advantage to asking the user for that same information.
+
+21
+00:02:56,792 --> 00:03:09,333
+The next test needs genuinely ambiguous questions, more than one legal collection,
+and verified citations for each. Then a clarification could change where the agent searches.

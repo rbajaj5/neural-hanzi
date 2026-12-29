@@ -1,0 +1,28 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "transformers": "5.3.0",
+  "cuda": "12.8",
+  "sklearn": "1.8.0",
+  "numpy": "2.4.2",
+  "cv_seed": 87729,
+  "peak_torch_bytes": 481588736,
+  "scopes": {
+    "raw": "",
+    "CH": "Jurisdiction: Switzerland | ",
+    "DE": "Jurisdiction: Germany | ",
+    "NL": "Jurisdiction: Netherlands | "
+  },
+  "inputs": 32906,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "encoder_seconds": 49.765,
+  "experiment_seconds": 66.999,
+  "sources": {
+    "agentic/planner.py": "92581e3f153cc77b4b10e8c5ea13a0d1c3d2634c603667348eefe0349aa8e87f",
+    "agentic/agents.py": "d966c973c3613056e8239b046920cadef788ea22054a77a010ce7d566dab3f02",
+    "agentic/orchestrator.py": "fa3d9a65f3cd9dcc25b00afe2639f11f29bd0c82e201101a717bd3e208a4d213",
+    "agentic/types.py": "dd2decaed21312bad565000c45bbd1aeaed7fcf39387e58086659feb2d9f949d",
+    "evaluation/metrics.py": "b74efe1665aca1896dfca19896a868886d12caace94fa2a8a25ca710797c3064"
+  }
+}

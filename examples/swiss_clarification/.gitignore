@@ -1,0 +1,9 @@
+build/
+*.zip
+*.parquet
+train.csv
+val.csv
+test.csv
+laws_de.csv
+court_considerations.csv
+*.mp4

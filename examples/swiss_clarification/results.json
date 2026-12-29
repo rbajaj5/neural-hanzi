@@ -1,0 +1,487 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "seed": 8125,
+  "schedules": 256,
+  "deadline": 12,
+  "prompt": "Which jurisdiction should I search?",
+  "fault_pct": {
+    "faithful": 68,
+    "silence": 10,
+    "old_version": 6,
+    "other_order": 4,
+    "changed": 8,
+    "unclear": 4
+  },
+  "val_tfidf": {
+    "n": 10,
+    "mean_f1": {
+      "raw": 0.010555555555555556,
+      "CH": 0.010555555555555556,
+      "DE": 0.010555555555555556,
+      "NL": 0.010555555555555556
+    },
+    "delta": 0.0,
+    "paired_percentiles": [
+      0.0,
+      0.0
+    ],
+    "improved": 0,
+    "worse": 0,
+    "tied": 10,
+    "gold": 251,
+    "reachable": 51,
+    "hits": {
+      "raw": 3,
+      "CH": 3,
+      "DE": 3,
+      "NL": 3
+    },
+    "arms": {
+      "as_is": {
+        "f1": 0.010555555555555554,
+        "coverage": 1.0,
+        "conditional_f1": 0.010555555555555554,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.010555555555555556,
+          0.010555555555555556
+        ]
+      },
+      "context_CH": {
+        "f1": 0.010555555555555554,
+        "coverage": 1.0,
+        "conditional_f1": 0.010555555555555554,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.010555555555555556,
+          0.010555555555555556
+        ]
+      },
+      "ideal_reply": {
+        "f1": 0.010555555555555554,
+        "coverage": 1.0,
+        "conditional_f1": 0.010555555555555554,
+        "questions": 1.0,
+        "ticks": 3.95390625,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.010555555555555556,
+          0.010555555555555556
+        ]
+      },
+      "any_reply": {
+        "f1": 0.00900390625,
+        "coverage": 0.8625,
+        "conditional_f1": 0.010439311594202898,
+        "questions": 1.0,
+        "ticks": 4.2734375,
+        "bad_binding": 0.103515625,
+        "conflicting_scope": 0.146875,
+        "seed_range": [
+          0.0,
+          0.010555555555555556
+        ]
+      },
+      "verified_once": {
+        "f1": 0.007055121527777777,
+        "coverage": 0.68125,
+        "conditional_f1": 0.010356141692150865,
+        "questions": 1.0,
+        "ticks": 4.2734375,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.0,
+          0.010555555555555556
+        ]
+      },
+      "verified_retry": {
+        "f1": 0.008953993055555555,
+        "coverage": 0.8738281250000001,
+        "conditional_f1": 0.010246858391695226,
+        "questions": 1.31875,
+        "ticks": 5.5863281250000005,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.0,
+          0.010555555555555556
+        ]
+      },
+      "fallback_CH": {
+        "f1": 0.010555555555555554,
+        "coverage": 1.0,
+        "conditional_f1": 0.010555555555555554,
+        "questions": 1.31875,
+        "ticks": 5.5863281250000005,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.010555555555555556,
+          0.010555555555555556
+        ]
+      }
+    }
+  },
+  "val_hybrid": {
+    "n": 10,
+    "mean_f1": {
+      "raw": 0.010375180375180374,
+      "CH": 0.014541847041847042,
+      "DE": 0.014541847041847042,
+      "NL": 0.014541847041847042
+    },
+    "delta": 0.0041666666666666675,
+    "paired_percentiles": [
+      0.0,
+      0.0125
+    ],
+    "improved": 1,
+    "worse": 0,
+    "tied": 9,
+    "gold": 251,
+    "reachable": 51,
+    "hits": {
+      "raw": 3,
+      "CH": 4,
+      "DE": 4,
+      "NL": 4
+    },
+    "arms": {
+      "as_is": {
+        "f1": 0.010375180375180378,
+        "coverage": 1.0,
+        "conditional_f1": 0.010375180375180378,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.010375180375180376,
+          0.010375180375180376
+        ]
+      },
+      "context_CH": {
+        "f1": 0.014541847041847043,
+        "coverage": 1.0,
+        "conditional_f1": 0.014541847041847043,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.014541847041847043,
+          0.014541847041847043
+        ]
+      },
+      "ideal_reply": {
+        "f1": 0.014541847041847043,
+        "coverage": 1.0,
+        "conditional_f1": 0.014541847041847043,
+        "questions": 1.0,
+        "ticks": 3.95390625,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.014541847041847043,
+          0.014541847041847043
+        ]
+      },
+      "any_reply": {
+        "f1": 0.01251382406655844,
+        "coverage": 0.8625,
+        "conditional_f1": 0.014508781526444569,
+        "questions": 1.0,
+        "ticks": 4.2734375,
+        "bad_binding": 0.103515625,
+        "conflicting_scope": 0.146875,
+        "seed_range": [
+          0.002777777777777778,
+          0.014541847041847043
+        ]
+      },
+      "verified_once": {
+        "f1": 0.009582205988455989,
+        "coverage": 0.68125,
+        "conditional_f1": 0.014065623469293194,
+        "questions": 1.0,
+        "ticks": 4.2734375,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.0,
+          0.014541847041847043
+        ]
+      },
+      "verified_retry": {
+        "f1": 0.012371468592171718,
+        "coverage": 0.8738281250000001,
+        "conditional_f1": 0.01415778256413035,
+        "questions": 1.31875,
+        "ticks": 5.5863281250000005,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.0025974025974025974,
+          0.014541847041847043
+        ]
+      },
+      "fallback_CH": {
+        "f1": 0.014541847041847043,
+        "coverage": 1.0,
+        "conditional_f1": 0.014541847041847043,
+        "questions": 1.31875,
+        "ticks": 5.5863281250000005,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.014541847041847043,
+          0.014541847041847043
+        ]
+      }
+    }
+  },
+  "cv_tfidf": {
+    "n": 1139,
+    "mean_f1": {
+      "raw": 0.04439556050835952,
+      "CH": 0.04452891176882981,
+      "DE": 0.04439556050835952,
+      "NL": 0.04439556050835952
+    },
+    "delta": 0.0001333512604702902,
+    "paired_percentiles": [
+      -0.00032486932363734325,
+      0.0005584095606326464
+    ],
+    "improved": 7,
+    "worse": 4,
+    "tied": 1128,
+    "gold": 4659,
+    "reachable": 1870,
+    "hits": {
+      "raw": 923,
+      "CH": 926,
+      "DE": 923,
+      "NL": 923
+    },
+    "arms": {
+      "as_is": {
+        "f1": 0.04439556050835953,
+        "coverage": 1.0,
+        "conditional_f1": 0.04439556050835953,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.04439556050835952,
+          0.04439556050835953
+        ]
+      },
+      "context_CH": {
+        "f1": 0.04452891176882981,
+        "coverage": 1.0,
+        "conditional_f1": 0.04452891176882981,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.04452891176882981,
+          0.04452891176882981
+        ]
+      },
+      "ideal_reply": {
+        "f1": 0.04452891176882981,
+        "coverage": 1.0,
+        "conditional_f1": 0.04452891176882981,
+        "questions": 1.0,
+        "ticks": 4.000655042800703,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.04452891176882981,
+          0.04452891176882981
+        ]
+      },
+      "any_reply": {
+        "f1": 0.038165216176465656,
+        "coverage": 0.8589017230026339,
+        "conditional_f1": 0.04443490466295015,
+        "questions": 1.0,
+        "ticks": 4.3028149692712905,
+        "bad_binding": 0.10111322980684812,
+        "conflicting_scope": 0.14657182835820895,
+        "seed_range": [
+          0.03594526438146065,
+          0.040137690102585014
+        ]
+      },
+      "verified_once": {
+        "f1": 0.03012592579355652,
+        "coverage": 0.6786449187884109,
+        "conditional_f1": 0.04439129353143987,
+        "questions": 1.0,
+        "ticks": 4.3028149692712905,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.027352582934782058,
+          0.03314378245845543
+        ]
+      },
+      "verified_retry": {
+        "f1": 0.03867161590826616,
+        "coverage": 0.8688405399473222,
+        "conditional_f1": 0.04450945153941691,
+        "questions": 1.321355081211589,
+        "ticks": 5.604292416593503,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.03659190442402916,
+          0.04100258205403878
+        ]
+      },
+      "fallback_CH": {
+        "f1": 0.04452891176882981,
+        "coverage": 1.0,
+        "conditional_f1": 0.04452891176882981,
+        "questions": 1.321355081211589,
+        "ticks": 5.604292416593503,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.04452891176882981,
+          0.04452891176882981
+        ]
+      }
+    }
+  },
+  "cv_hybrid": {
+    "n": 1139,
+    "mean_f1": {
+      "raw": 0.04084752822862715,
+      "CH": 0.03987248716008965,
+      "DE": 0.04040264702681118,
+      "NL": 0.04026341035368271
+    },
+    "delta": -0.000975041068537506,
+    "paired_percentiles": [
+      -0.0018860018529074972,
+      -6.0014610213930084e-05
+    ],
+    "improved": 27,
+    "worse": 47,
+    "tied": 1065,
+    "gold": 4659,
+    "reachable": 1870,
+    "hits": {
+      "raw": 852,
+      "CH": 829,
+      "DE": 839,
+      "NL": 839
+    },
+    "arms": {
+      "as_is": {
+        "f1": 0.04084752822862715,
+        "coverage": 1.0,
+        "conditional_f1": 0.04084752822862715,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.04084752822862715,
+          0.04084752822862715
+        ]
+      },
+      "context_CH": {
+        "f1": 0.03987248716008965,
+        "coverage": 1.0,
+        "conditional_f1": 0.03987248716008965,
+        "questions": 0.0,
+        "ticks": 0.0,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.03987248716008965,
+          0.03987248716008965
+        ]
+      },
+      "ideal_reply": {
+        "f1": 0.03987248716008965,
+        "coverage": 1.0,
+        "conditional_f1": 0.03987248716008965,
+        "questions": 1.0,
+        "ticks": 4.000655042800703,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.03987248716008965,
+          0.03987248716008965
+        ]
+      },
+      "any_reply": {
+        "f1": 0.03425855738625864,
+        "coverage": 0.8589017230026339,
+        "conditional_f1": 0.03988646950956644,
+        "questions": 1.0,
+        "ticks": 4.3028149692712905,
+        "bad_binding": 0.10111322980684812,
+        "conflicting_scope": 0.14657182835820895,
+        "seed_range": [
+          0.031779190404253484,
+          0.03640333253875464
+        ]
+      },
+      "verified_once": {
+        "f1": 0.02696503928341635,
+        "coverage": 0.6786449187884109,
+        "conditional_f1": 0.039733649419430125,
+        "questions": 1.0,
+        "ticks": 4.3028149692712905,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.024585872363820174,
+          0.029722695808768747
+        ]
+      },
+      "verified_retry": {
+        "f1": 0.03461859480224871,
+        "coverage": 0.8688405399473222,
+        "conditional_f1": 0.03984458966929378,
+        "questions": 1.321355081211589,
+        "ticks": 5.604292416593503,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.032866907402829555,
+          0.03650830666557832
+        ]
+      },
+      "fallback_CH": {
+        "f1": 0.03987248716008965,
+        "coverage": 1.0,
+        "conditional_f1": 0.03987248716008965,
+        "questions": 1.321355081211589,
+        "ticks": 5.604292416593503,
+        "bad_binding": 0.0,
+        "conflicting_scope": 0.0,
+        "seed_range": [
+          0.03987248716008965,
+          0.03987248716008965
+        ]
+      }
+    }
+  }
+}

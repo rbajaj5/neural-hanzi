@@ -1,0 +1,36 @@
+{
+  "train": {
+    "rows": 1139,
+    "missing": 0,
+    "distinct_ids": 1139,
+    "distinct_normalized_questions": 1139,
+    "unique_citations": 2695,
+    "gold_items": 4659,
+    "gold_items_outside_corpus": 1340
+  },
+  "val": {
+    "rows": 10,
+    "missing": 0,
+    "distinct_ids": 10,
+    "distinct_normalized_questions": 10,
+    "unique_citations": 222,
+    "gold_items": 251,
+    "gold_items_outside_corpus": 0
+  },
+  "exact_split_overlap": 0,
+  "sha256": {
+    "train": "437d89a40477d3d7024be1b8c3185176e9cce7d4f4624c1440ad8c6d60b9baff",
+    "val": "41862ef772801995cae80cf5ea947b08e197603aa37ef93aefb632e0d9de5f7f"
+  },
+  "archive_sha256": "ed8ba6431007fff90ac159991c72da4606e427b8c546b3004ca2b97769a30a42",
+  "test_rows_not_scored": 40,
+  "laws_de.csv": {
+    "rows": 175933,
+    "crc32": "f1270ba2"
+  },
+  "court_considerations.csv": {
+    "rows": 2476315,
+    "crc32": "43bc50d1"
+  },
+  "cache_sha256": "8fb107da6b771887b3aab4343aca0c750f2c489b6685ef0ad420768f7f0ac2e8"
+}
