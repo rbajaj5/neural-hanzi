@@ -741,6 +741,10 @@ def produce(preview):
         [2972, 100, 0, 68],
     ]
     assert int(stats["outage", "confirmed"]["unserved"]) == 895
+    encode(preview, "Tea or water?")
+
+
+def encode(preview, title_text):
     spans = track()
     total = spans[-1][1]
     print("Duration", total / FPS, "s", total, "frames", flush=True)
@@ -809,7 +813,7 @@ def produce(preview):
         "-movflags",
         "+faststart",
         "-metadata",
-        "title=Tea or water? | Neural Hanzi | Ravi Bajaj",
+        f"title={title_text} | Neural Hanzi | Ravi Bajaj",
         str(ROOT / f"{NAME}.mp4"),
     ]
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as proc:

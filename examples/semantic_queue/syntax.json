@@ -1,0 +1,42 @@
+{
+  "example_3": [
+    "p/p",
+    "p\\p"
+  ],
+  "add_negation": {
+    "total": 18,
+    "syntax_pass": 18
+  },
+  "drop_negation": {
+    "total": 36,
+    "syntax_pass": 36
+  },
+  "flip_rephrased": {
+    "total": 18,
+    "syntax_pass": 18
+  },
+  "implicit_me": {
+    "total": 36,
+    "syntax_pass": 36
+  },
+  "intact": {
+    "total": 54,
+    "syntax_pass": 54
+  },
+  "lose_clause": {
+    "total": 18,
+    "syntax_pass": 18
+  },
+  "rephrase": {
+    "total": 54,
+    "syntax_pass": 54
+  },
+  "reverse_clauses": {
+    "total": 18,
+    "syntax_pass": 18
+  },
+  "swap_drink": {
+    "total": 54,
+    "syntax_pass": 54
+  }
+}

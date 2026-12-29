@@ -6,6 +6,32 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## Same order? A missing negation at the drinks counter
+
+[![Watch Same order? A missing negation at the drinks counter](examples/semantic_queue/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/semantic-queue-v1/same-order.mp4)
+
+**[Watch the narrated MP4 (3:47)](https://github.com/rbajaj5/neural-hanzi/releases/download/semantic-queue-v1/same-order.mp4)**
+· [Experiment, results and reproduction](examples/semantic_queue/README.md)
+· [English captions](examples/semantic_queue/same-order.srt)
+· [All 306 comparisons](examples/semantic_queue/decisions.csv)
+
+**请不要给我水。** and **别给我水。** both mean “Don't give me water.”
+**请给我水。** asks for it. All three sentences parse. Which should a robot act on?
+
+Across seven languages and nine writing forms, Qwen3-4B missed 8 of 36
+lost negations. A narrow rule checked each drink and its polarity against
+a trusted order. It caught all 36 and accepted 72 of 108 valid variations.
+A follow-up rule for a known single customer accepted the remaining 36.
+These were hand-built examples, not an evaluation on unseen language.
+
+In a stress test with all cancellations corrupted, checking both meaning
+and final version cut pours after cancellation from **956 to 0** per form.
+Correct live service held at **2,895 of 3,072**, but unresolved orders rose
+from **245 to 1,201**. Corrupt both copies and the benefit disappears.
+
+Synthetic text and matched queues on an RTX 5070 Ti Laptop GPU. English
+narration. CPU render and mux: 54.89 s, excluding synthesis and experiments.
+
 ## Tea or water? When a correction arrives first
 
 [![Play the narrated film: Tea or water?](examples/script_queue/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/tea-or-water-v1/tea-or-water.mp4)

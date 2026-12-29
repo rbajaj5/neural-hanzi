@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "transformers": "5.3.0",
+  "batch": 12,
+  "dtype": "bfloat16",
+  "cuda": "12.8",
+  "batch_seconds": 20.346076800022274,
+  "peak_allocated_bytes": 8340930048,
+  "prompts": 468,
+  "pairs": 306,
+  "response_ids": [
+    32,
+    33
+  ],
+  "prompt": "A customer orders water or tea for themself from one dispenser. Compare two messages in {lang} ({tag}). Is the complete order the same? Preserve every requested and forbidden drink. A missing or added negation, changed drink, lost clause or contradiction is DIFFERENT. Ignore politeness, an implicit 'me', and clause order. Reply with one letter: A for same, B for different.\nFirst: {first}\nSecond: {second}\nAnswer:"
+}

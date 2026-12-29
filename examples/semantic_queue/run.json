@@ -1,0 +1,24 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "device": "cuda",
+  "seed": 87729,
+  "schedules_per_channel": 4096,
+  "channels": [
+    "ordered",
+    "jitter",
+    "outage"
+  ],
+  "cpu_agreement": true,
+  "pairs": 306,
+  "forms": 9,
+  "languages": 7,
+  "cache": {
+    "changed": 36,
+    "stale_passes": {
+      "version_key": 36,
+      "payload_key": 0
+    }
+  },
+  "torch": "2.12.0.dev20260408+cu128",
+  "numpy": "2.4.2"
+}

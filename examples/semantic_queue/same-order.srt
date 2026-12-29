@@ -1,0 +1,134 @@
+1
+00:00:00,000 --> 00:00:07,542
+The customer said, don't give me water.
+The dispenser reads, please give me water. Both messages say version two.
+
+2
+00:00:07,542 --> 00:00:13,125
+The queue can confirm that this is the latest message.
+Can it tell whether the meaning survived?
+
+3
+00:00:13,125 --> 00:00:21,958
+Look at these three Mandarin sentences. The first two both refuse water.
+The last one asks for it. Which change should stop the dispenser?
+
+4
+00:00:21,958 --> 00:00:30,333
+We give the verifier a trusted copy of the order.
+It checks each drink separately. Is it requested, forbidden, or not mentioned?
+
+5
+00:00:30,333 --> 00:00:38,333
+Swap the two clauses, and both instructions still match.
+Remove the prohibition, and the customer appears to want both drinks.
+
+6
+00:00:38,333 --> 00:00:46,417
+In Vietnamese, these two different words both mean don't.
+We want to accept that change without accepting the positive request.
+
+7
+00:00:46,417 --> 00:00:56,583
+We used constructed examples in seven languages and nine written forms.
+These two rows show Vietnamese in the Latin alphabet and in historical script.
+
+8
+00:00:56,583 --> 00:01:04,167
+In Uyghur, look at the verb on the left. In Mongolian, written here in Cyrillic,
+the prohibition is a separate word.
+
+9
+00:01:04,167 --> 00:01:11,750
+Traditional Mongolian and Manchu run down the page.
+Watch what happens when the negative expression disappears.
+
+10
+00:01:11,750 --> 00:01:21,083
+The last three rows show Mandarin, Japanese and Korean.
+We ran the comparison on a laptop GPU, using three hundred and six pairs.
+
+11
+00:01:21,083 --> 00:01:27,875
+A grammar can check whether two pieces fit together.
+Both give me water and don't give me water pass that test.
+
+12
+00:01:27,875 --> 00:01:36,708
+In fact, all thirty six examples with a lost negation still parsed.
+A well formed sentence can give exactly the wrong instruction.
+
+13
+00:01:36,708 --> 00:01:43,250
+Exact matching caught every missing negation.
+But it also turned down every valid change in wording.
+
+14
+00:01:43,250 --> 00:01:53,500
+We asked a four billion parameter model to compare each pair in both orders.
+It accepted seventy two valid variations, but missed eight dropped negations.
+
+15
+00:01:53,500 --> 00:02:03,208
+All eight misses came from these two sets of vertical script examples.
+That's a reason to investigate these particular prompts, not a verdict on a language.
+
+16
+00:02:03,208 --> 00:02:11,958
+Our small grammar caught all thirty six deletions.
+It accepted seventy two paraphrases and set another thirty six aside for review.
+
+17
+00:02:11,958 --> 00:02:18,833
+Here is the sticking point. Who is the drink for?
+In a shared session, our rule won't guess when the word me is missing.
+
+18
+00:02:18,833 --> 00:02:27,458
+With one confirmed customer, the recipient is clear.
+That recovered the remaining examples. We built this rule after seeing the misses.
+
+19
+00:02:27,458 --> 00:02:36,792
+Now suppose the system remembers an earlier approval.
+If it only checks the order number and version, all thirty six changed messages slip through.
+
+20
+00:02:36,792 --> 00:02:45,375
+Tie that approval to both texts and the rule instead.
+A change now forces another check. None of those stale approvals gets through.
+
+21
+00:02:45,375 --> 00:02:53,042
+So what would the dispenser actually do?
+We replayed the same four thousand ninety six delayed orders in each writing system.
+
+22
+00:02:53,042 --> 00:03:04,250
+In this stress test, every cancellation lost its negative wording.
+Confirming the final version alone still let nine hundred fifty six drinks through after cancellation.
+
+23
+00:03:04,250 --> 00:03:13,833
+Checking meaning alone also failed. An older order can be perfectly worded.
+The dispenser still served eight hundred fifty five cancelled orders.
+
+24
+00:03:13,833 --> 00:03:21,208
+Together, the checks stopped every cancelled pour here,
+while serving the same number of correct drinks as confirmation alone.
+
+25
+00:03:21,208 --> 00:03:29,917
+There was a cost. All cancellations stayed unresolved,
+alongside a hundred seventy seven active orders the dispenser couldn't serve.
+
+26
+00:03:29,917 --> 00:03:38,250
+And if the trusted copy loses the same word, the comparison fails.
+Nine hundred fifty six mistaken pours come right back.
+
+27
+00:03:38,250 --> 00:03:46,542
+Check that the order is current, and that its meaning survived.
+If the two copies disagree, ask again before pouring.

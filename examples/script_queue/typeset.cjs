@@ -3,6 +3,7 @@ const { chromium } = require(process.argv[2] || 'playwright');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const forms = require('./sentences.json');
+const variants = process.argv.includes('--semantic') ? require('../semantic_queue/variants.json') : null;
 const dir = 'build';
 fs.mkdirSync(dir, { recursive: true });
 
@@ -22,7 +23,9 @@ fs.mkdirSync(dir, { recursive: true });
     </style><main></main>`);
     const label = page.locator("main");
     for (const [i,f] of forms.entries()) {
-      for (const [kind,words] of [["request",f.give[0]],["negation",f.stop[0]],["tea",f.give[1]],["no-tea",f.stop[1]]]) {
+      const extra = variants ? [["same",variants[f.id].stop[0]],["short",variants[f.id].short[2]]] :
+        [["tea",f.give[1]],["no-tea",f.stop[1]]];
+      for (const [kind,words] of [["request",f.give[0]],["negation",f.stop[0]],...extra]) {
         await label.evaluate(async (el,{id,words}) => {
           el.lang=id;
           el.dir=id==='ug-Arab'?'rtl':'ltr';
