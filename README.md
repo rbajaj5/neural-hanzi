@@ -6,6 +6,30 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## Ask before pouring
+
+[![Watch Ask before pouring](examples/clarify_queue/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/clarify-queue-v1/ask-before-pouring.mp4)
+
+**[Watch the narrated MP4 (3:26)](https://github.com/rbajaj5/neural-hanzi/releases/download/clarify-queue-v1/ask-before-pouring.mp4)**
+· [Experiment, limits and replay](examples/clarify_queue/README.md)
+· [English captions](examples/clarify_queue/ask-before-pouring.srt)
+· [Follow order 466](examples/clarify_queue/ledger.csv)
+
+**澄清 (chéngqīng) · clarification.** What should an agent do when an
+instruction loses the word “don't”? Ask for a fresh restatement, then check
+the order ID, final version and meaning before acting.
+
+In the same 4,096 simulated orders per writing form, **1,201** remained
+unresolved without asking, **429** after one verified question and **301**
+with one retry allowed. The retry policy confirmed 786 cancellations and
+served 114 additional drinks, with no erroneous pours observed. It asked
+2,136 questions. Trusting any readable reply instead led to 199 pours after
+cancellation in the one-question control.
+
+Seven languages, nine writing forms, synthetic text replies and matched delays.
+RTX 5070 Ti Laptop GPU replay. English narration. CPU render and mux: 51.71 s,
+excluding simulation and voice synthesis.
+
 ## Same order? A missing negation at the drinks counter
 
 [![Watch Same order? A missing negation at the drinks counter](examples/semantic_queue/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/semantic-queue-v1/same-order.mp4)

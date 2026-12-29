@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:06,958
+The customer says, don't give me water. The dispenser reads, give me water.
+It stops. Good. But now what?
+
+2
+00:00:06,958 --> 00:00:15,333
+Our last experiment left twelve hundred and one orders unresolved.
+Most were cancellations. A smaller group still wanted a drink.
+
+3
+00:00:15,333 --> 00:00:24,000
+Let's give the agent one new move. Ask the customer to restate the whole order,
+including anything they don't want. Don't suggest an answer.
+
+4
+00:00:24,000 --> 00:00:32,000
+Follow order four sixty six in the simulation.
+At tick nine, the first message asks for water. The agent waits.
+
+5
+00:00:32,000 --> 00:00:39,500
+At tick eleven, the register confirms that version two is final.
+The dispenser hasn't received that message yet.
+
+6
+00:00:39,500 --> 00:00:46,708
+Here it comes. It says to give me water. But the original says not to.
+The agent asks for clarification.
+
+7
+00:00:46,708 --> 00:00:56,083
+The reply arrives at tick eighteen. It says water again.
+Look at the version. It's the old order. The agent rejects it and asks once more.
+
+8
+00:00:56,083 --> 00:01:04,750
+One tick later the answer is clear. No water.
+This time the order number, final version and meaning all match. Cancel, without pouring.
+
+9
+00:01:04,750 --> 00:01:12,417
+We replayed the same orders in seven languages, written nine ways.
+Here are two ways to write the Vietnamese refusal.
+
+10
+00:01:12,417 --> 00:01:20,292
+In each row, the original and the fresh answer mean the same thing.
+A customer can change the wording without changing the order.
+
+11
+00:01:20,292 --> 00:01:28,917
+These are constructed examples, including traditional Mongolian and Manchu.
+We simulated the replies. We didn't interview speakers.
+
+12
+00:01:28,917 --> 00:01:38,417
+The GPU checked the same reply schedules in every writing system.
+The numbers that follow are per writing form, not nine independent studies.
+
+13
+00:01:38,417 --> 00:01:46,750
+Each run starts with four thousand ninety six orders.
+We deliberately damaged every cancellation, and kept the original deadline.
+
+14
+00:01:46,750 --> 00:01:56,250
+Ask once and check the reply. Unresolved orders fall to four hundred twenty nine.
+No wrong drinks or pours after cancellation in this run.
+
+15
+00:01:56,250 --> 00:02:03,833
+Allow one retry and that falls to three hundred and one.
+That's nine hundred more decisions than holding without a question.
+
+16
+00:02:03,833 --> 00:02:12,583
+But that doesn't mean nine hundred more drinks.
+We confirmed seven hundred eighty six cancellations and served a hundred fourteen extra drinks.
+
+17
+00:02:12,583 --> 00:02:20,500
+Sixty three live requests still went unserved.
+And two hundred thirty eight cancellations still lacked a verified reply.
+
+18
+00:02:20,500 --> 00:02:29,625
+Why not just trust whatever comes back? That looks better on the backlog.
+But the dispenser pours after cancellation a hundred ninety nine times.
+
+19
+00:02:29,625 --> 00:02:39,542
+Checking the order number and version helps. It still misses changes in meaning.
+And just resending the corrupted text confirms no cancellations at all.
+
+20
+00:02:39,542 --> 00:02:47,500
+Questions cost attention. We asked about missing messages after four ticks,
+and immediately when we detected a contradiction.
+
+21
+00:02:47,500 --> 00:02:55,625
+Double the grace period and we ask six hundred eighty two fewer questions.
+But another hundred forty five orders miss the deadline.
+
+22
+00:02:55,625 --> 00:03:06,292
+Across sixteen simulated reply schedules, the retry policy left between
+two hundred seventy and three hundred nineteen orders open. We saw no mistaken pours.
+
+23
+00:03:06,292 --> 00:03:15,833
+Take away some final version confirmations, and the backlog grows again.
+Clarification can't replace a missing record of which order is final.
+
+24
+00:03:15,833 --> 00:03:26,042
+So ask for a fresh answer. Check which order it belongs to,
+and compare its meaning with the trusted copy. If the evidence runs out, don't pour.

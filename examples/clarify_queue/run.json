@@ -1,0 +1,42 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "cuda": "12.8",
+  "torch": "2.12.0.dev20260408+cu128",
+  "numpy": "2.4.2",
+  "seed": 87729,
+  "orders": 4096,
+  "reply_seed": 8125,
+  "seeds": 16,
+  "forms": [
+    "vi-Latn",
+    "vi-Hani",
+    "ug-Arab",
+    "mn-Cyrl",
+    "mn-Mong",
+    "mnc-Mong",
+    "zh-Hans",
+    "ja-Jpan",
+    "ko-Kore"
+  ],
+  "languages": 7,
+  "prompt": "Please restate your final order, including what you do not want.",
+  "deadline": 20,
+  "grace": 4,
+  "timeout": 7,
+  "fault_pct": {
+    "faithful": 68,
+    "silence": 10,
+    "old_version": 6,
+    "other_order": 4,
+    "changed": 8,
+    "unclear": 4
+  },
+  "latency_ticks": [
+    1,
+    7
+  ],
+  "gpu_batch_wall_s": 0.615,
+  "peak_allocated": 187372544,
+  "cpu_match": true,
+  "prior_match": true
+}
