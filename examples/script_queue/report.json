@@ -1,0 +1,64 @@
+{
+  "entries": [
+    [
+      "vi-Latn",
+      "Vietnamese",
+      "nước",
+      "water",
+      "country"
+    ],
+    [
+      "vi-Hani",
+      "Vietnamese / chữ Nôm",
+      "渃",
+      "water",
+      "country"
+    ],
+    [
+      "ug-Arab",
+      "Uyghur",
+      "سۇ",
+      "water",
+      "river"
+    ],
+    [
+      "mn-Cyrl",
+      "Mongolian",
+      "ус",
+      "water"
+    ],
+    [
+      "mn-Mong",
+      "Mongolian",
+      "ᠤᠰᠤ",
+      "water"
+    ],
+    [
+      "mnc-Mong",
+      "Manchu",
+      "ᠮᡠᡴᡝ",
+      "water"
+    ],
+    [
+      "mn-Cyrl",
+      "Mongolian",
+      "мөрөн",
+      "river"
+    ],
+    [
+      "mn-Mong",
+      "Mongolian",
+      "ᠮᠥᠷᠡᠨ",
+      "river"
+    ]
+  ],
+  "tests": 52,
+  "expected_accept": 10,
+  "first_gloss_false_accept": 24,
+  "sense_only_false_accept": 12,
+  "checked_false_accept": 0,
+  "ambiguous_without_sense": 3,
+  "byte_splits": 56,
+  "split_decode_correct": 18,
+  "reassembled_correct": 56
+}

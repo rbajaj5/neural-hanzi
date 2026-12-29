@@ -1,0 +1,109 @@
+1
+00:00:00,000 --> 00:00:07,917
+I asked for water. Then I changed my mind and asked for tea.
+Which drink would you serve if my messages came in backwards?
+
+2
+00:00:07,917 --> 00:00:15,917
+A robot can read both sentences correctly and still get the order wrong.
+Let's watch it happen at a simulated drinks counter.
+
+3
+00:00:15,917 --> 00:00:24,375
+First, compare two ways of writing the same Vietnamese request.
+On the left, give me water. On the right, do not give me water.
+
+4
+00:00:24,375 --> 00:00:33,792
+In Uyghur, read from right to left. The verb changes at the end.
+In the Cyrillic Mongolian example, a separate word marks the prohibition.
+
+5
+00:00:33,792 --> 00:00:41,875
+Here are traditional Mongolian and Manchu, read down the page.
+The columns share a layout, but these are different languages.
+
+6
+00:00:41,875 --> 00:00:49,833
+Our last three examples are Mandarin, Japanese and Korean.
+In every row, the word for water appears on both sides.
+
+7
+00:00:49,833 --> 00:00:59,167
+These are constructed sentences. Our program recognizes a fixed list,
+not arbitrary speech. Changing the script should not change the decision.
+
+8
+00:00:59,167 --> 00:01:08,583
+Now follow one order from the experiment. Version one asks for water.
+Four ticks later, the customer says, don't give me water. Give me tea.
+
+9
+00:01:08,583 --> 00:01:14,542
+The correction travels quickly. At tick five,
+the dispenser already has the request for tea.
+
+10
+00:01:14,542 --> 00:01:22,417
+At tick seven, the older message finally arrives.
+The latest arrival now says water. The highest version still says tea.
+
+11
+00:01:22,417 --> 00:01:30,000
+Service opens. The first policy pours water.
+The second picks the highest version it has seen, and pours tea.
+
+12
+00:01:30,000 --> 00:01:38,875
+A third policy waits for the order register to confirm the final version.
+That confirmation comes at tick eleven. Now it serves tea.
+
+13
+00:01:38,875 --> 00:01:47,375
+The fourth policy waits until the deadline. It also serves tea.
+But waiting longer cannot recover a message that never arrives.
+
+14
+00:01:47,375 --> 00:01:56,625
+We replayed four thousand ninety six orders per condition on the GPU.
+A quarter were cancelled. That left three thousand seventy two drinks to serve.
+
+15
+00:01:56,625 --> 00:02:05,125
+With delays and missing updates, arrival order got five hundred ninety four drinks wrong.
+Keeping the highest version helped only a little.
+
+16
+00:02:05,125 --> 00:02:13,542
+Waiting until the deadline served the most correct drinks.
+It also served a hundred wrong drinks, and acted on sixty eight cancellations.
+
+17
+00:02:13,542 --> 00:02:21,500
+Requiring confirmation prevented both errors here.
+The cost was a hundred seventy seven live requests left unserved.
+
+18
+00:02:21,500 --> 00:02:29,208
+Now keep the very same requests, but drop about a quarter
+of the final version confirmations. What happens to service?
+
+19
+00:02:29,208 --> 00:02:38,833
+The confirmation policy now leaves eight hundred ninety five drinks unserved.
+Even simple arrival order serves more correct drinks in this condition.
+
+20
+00:02:38,833 --> 00:02:45,083
+One last test. What if a message loses the word that means don't,
+but keeps the right version number?
+
+21
+00:02:45,083 --> 00:02:53,000
+All four policies serve the water. Even a perfect queue record
+cannot fix an instruction that was changed before the check.
+
+22
+00:02:53,000 --> 00:03:03,542
+So ask two questions before acting. What does the sentence mean?
+And is it still the customer's order? We tested the second with a small, fixed language.

@@ -1,0 +1,47 @@
+[
+  {
+    "id":"vi-Latn", "name":"Vietnamese", "script":"Quốc ngữ",
+    "give":["Cho tôi nước.","Cho tôi trà."],
+    "stop":["Đừng cho tôi nước.","Đừng cho tôi trà."]
+  },
+  {
+    "id":"vi-Hani", "name":"Vietnamese", "script":"Chữ Nôm",
+    "give":["咮倅渃。","咮倅茶。"],
+    "stop":["仃咮倅渃。","仃咮倅茶。"]
+  },
+  {
+    "id":"ug-Arab", "name":"Uyghur", "script":"Arabic script",
+    "give":["ماڭا سۇ بېرىڭ.","ماڭا چاي بېرىڭ."],
+    "stop":["ماڭا سۇ بەرمەڭ.","ماڭا چاي بەرمەڭ."]
+  },
+  {
+    "id":"mn-Cyrl", "name":"Mongolian", "script":"Cyrillic",
+    "give":["Надад ус өг.","Надад цай өг."],
+    "stop":["Надад ус бүү өг.","Надад цай бүү өг."]
+  },
+  {
+    "id":"mn-Mong", "name":"Mongolian", "script":"Traditional",
+    "give":["ᠨᠠᠳᠤᠷ ᠤᠰᠤ ᠥᠭ᠃","ᠨᠠᠳᠤᠷ ᠴᠠᠢ ᠥᠭ᠃"],
+    "stop":["ᠨᠠᠳᠤᠷ ᠤᠰᠤ ᠪᠦᠦ ᠥᠭ᠃","ᠨᠠᠳᠤᠷ ᠴᠠᠢ ᠪᠦᠦ ᠥᠭ᠃"]
+  },
+  {
+    "id":"mnc-Mong", "name":"Manchu", "script":"Manchu",
+    "give":["ᠮᡳᠨᡩᡝ ᠮᡠᡴᡝ ᠪᡠ᠉","ᠮᡳᠨᡩᡝ ᠴᠠᡳ ᠪᡠ᠉"],
+    "stop":["ᠮᡳᠨᡩᡝ ᠮᡠᡴᡝ ᡠᠮᡝ ᠪᡠᡵᡝ᠉","ᠮᡳᠨᡩᡝ ᠴᠠᡳ ᡠᠮᡝ ᠪᡠᡵᡝ᠉"]
+  },
+  {
+    "id":"zh-Hans", "name":"Mandarin", "script":"Simplified Chinese",
+    "give":["请给我水。","请给我茶。"],
+    "stop":["请不要给我水。","请不要给我茶。"]
+  },
+  {
+    "id":"ja-Jpan", "name":"Japanese", "script":"Kanji and kana",
+    "give":["私に水をください。","私にお茶をください。"],
+    "stop":["私に水を渡さないでください。","私にお茶を渡さないでください。"]
+  },
+  {
+    "id":"ko-Kore", "name":"Korean", "script":"Hangul",
+    "give":["저에게 물을 주세요.","저에게 차를 주세요."],
+    "stop":["저에게 물을 주지 마세요.","저에게 차를 주지 마세요."]
+  }
+]

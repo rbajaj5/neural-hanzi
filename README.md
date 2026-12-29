@@ -6,6 +6,28 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## Tea or water? When a correction arrives first
+
+[![Play the narrated film: Tea or water?](examples/script_queue/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/tea-or-water-v1/tea-or-water.mp4)
+
+**[Watch the narrated MP4 (3:04)](https://github.com/rbajaj5/neural-hanzi/releases/download/tea-or-water-v1/tea-or-water.mp4)**
+· [Sentences and results](examples/script_queue/README.md)
+· [English captions](examples/script_queue/tea-or-water.srt)
+· [Replay the experiment](examples/script_queue/METHODS.md)
+
+**请给我水。** Give me water. **请不要给我水。请给我茶。** Do not give me water. Give me tea.
+What happens when the correction arrives before the original request?
+
+We replayed 4,096 orders per condition in **seven languages and nine written forms**.
+With delayed messages, waiting for the confirmed final version served 2,895 of
+3,072 active orders correctly, versus 2,478 for last arrival. With a 25% chance
+of losing the confirmation, correct service fell to 2,177. All four policies
+failed a separate test that removed a negation without changing the version.
+
+Synthetic, fixed-vocabulary protocol test, not a translation benchmark.
+CUDA simulation on an RTX 5070 Ti Laptop GPU. English narration; 1080p render
+and mux took 39.77 seconds on CPU, excluding speech generation and simulation.
+
 ## Two Humanoids, One Tray
 
 **交接确认 (jiāojiē quèrèn) · handoff confirmation.** When a receipt is late,
