@@ -1,0 +1,114 @@
+1
+00:00:00,000 --> 00:00:07,417
+Three agents agree on which country to search.
+Is that three pieces of evidence, or one mistake delivered three times?
+
+2
+00:00:07,417 --> 00:00:17,333
+We searched real constitutional texts from Switzerland, Germany, and the Netherlands.
+We wrote the questions and selected the reference articles ourselves.
+
+3
+00:00:17,333 --> 00:00:25,708
+Each question has three possible destinations.
+The text stays identical. Only the user's intended country changes.
+
+4
+00:00:25,708 --> 00:00:34,208
+Take equal treatment. Search everything at once, and the Dutch article wins.
+That same answer misses the Swiss and German targets.
+
+5
+00:00:34,208 --> 00:00:42,958
+Now ask the user which country they meant. Read across each row.
+Choosing the matching column finds all three targets for this question.
+
+6
+00:00:42,958 --> 00:00:51,583
+Try the same thing with a question about judicial review of detention.
+Even after the country is clear, none of the first results match.
+
+7
+00:00:51,583 --> 00:01:01,250
+All three reference articles came second. That's a retrieval error in our test.
+Asking the country again won't fix it. Reviewing another candidate might.
+
+8
+00:01:01,250 --> 00:01:11,542
+Across ninety cases, searching all countries together found twenty one targets first.
+With no country signal, even a perfect pooled ranking could get at most thirty.
+
+9
+00:01:11,542 --> 00:01:20,000
+Supplying the right country raised the count to fifty four.
+That's a reference point, not the performance of a real clarification system.
+
+10
+00:01:20,000 --> 00:01:27,417
+So we simulated replies. Some were late, some unclear,
+and some belonged to a different question or an older version.
+
+11
+00:01:27,417 --> 00:01:35,292
+In this example, two replies say Germany.
+But one is stale. After the check, two current replies disagree, so we wait.
+
+12
+00:01:35,292 --> 00:01:45,917
+Picture a cube. Each axis is one reply, and every cell counts an ordered triple.
+One slice holds the first reply fixed and shows what the other two said.
+
+13
+00:01:45,917 --> 00:01:53,167
+Turn the cube to look from another side.
+Swapping the order of the three votes cannot change a two out of three decision.
+
+14
+00:01:53,167 --> 00:02:03,292
+But exchanging the first response with the last can change a single reply policy.
+What stays the same depends on the rule, not just the shape of the data.
+
+15
+00:02:03,292 --> 00:02:13,542
+Here's a separate math example. Label eight corners with zeros, ones, or twos.
+A whole cube rotation keeps a number called the hyperdeterminant unchanged.
+
+16
+00:02:13,542 --> 00:02:24,000
+Twist just one face. More than half the cubes change value, yet the histogram stays identical.
+That's why we compare individual decisions, not just totals.
+
+17
+00:02:24,000 --> 00:02:34,792
+With independent replies, one checked response gave the wrong country about eight percent of the time.
+Requiring two matching votes out of three cut that to under one percent.
+
+18
+00:02:34,792 --> 00:02:44,125
+That vote left about twenty three percent unresolved.
+A single retry found more first choice targets, but sent more questions to the wrong country.
+
+19
+00:02:44,125 --> 00:02:53,625
+The vote also cost three requests every time.
+Retrying only after a missing or unusable reply averaged just over one request.
+
+20
+00:02:53,625 --> 00:03:04,750
+Now make the replies copies of the same source. The delivery times can still differ.
+Only the diagonal survives in the cube, including the cells for repeated mistakes.
+
+21
+00:03:04,750 --> 00:03:13,833
+The vote now gives exactly the same answers as one checked reply.
+It still costs three requests. Repetition is not corroboration.
+
+22
+00:03:13,833 --> 00:03:25,292
+The lesson for a queue aware agent is to check both identity and independence.
+After routing, check the citation separately. Even the right country can yield the wrong article.
+
+23
+00:03:25,292 --> 00:03:37,542
+These are controlled simulations, not legal advice or a field trial.
+Next, test actual clarification dialogues and have local reviewers judge the citations.

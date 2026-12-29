@@ -1,0 +1,189 @@
+{
+  "seeds": 256,
+  "first_seed": 8125,
+  "deadline": 12,
+  "cpu_check": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "metrics": {
+    "pooled": {
+      "top1": 0.23333333333333334,
+      "wrong_country": 0.6666666666666667,
+      "wrong_article_in_country": 0.1,
+      "unresolved": 0.0,
+      "answered_top1": 0.23333333333333334,
+      "questions": 0.0,
+      "ticks": 0.0,
+      "by_country": {
+        "CH": 0.3333333333333333,
+        "DE": 0.03333333333333333,
+        "NL": 0.3333333333333333
+      },
+      "schedule_range": [
+        0.23333333333333334,
+        0.23333333333333334
+      ]
+    },
+    "oracle": {
+      "top1": 0.6,
+      "wrong_country": 0.0,
+      "wrong_article_in_country": 0.4,
+      "unresolved": 0.0,
+      "answered_top1": 0.6,
+      "questions": 0.0,
+      "ticks": 0.0,
+      "by_country": {
+        "CH": 0.7333333333333333,
+        "DE": 0.43333333333333335,
+        "NL": 0.6333333333333333
+      },
+      "schedule_range": [
+        0.6,
+        0.6
+      ]
+    },
+    "independent_trust_one": {
+      "top1": 0.4299045138888889,
+      "wrong_country": 0.14379340277777777,
+      "wrong_article_in_country": 0.2848524305555556,
+      "unresolved": 0.1414496527777778,
+      "answered_top1": 0.5007330266417269,
+      "questions": 1.0,
+      "ticks": 4.295659722222222,
+      "by_country": {
+        "CH": 0.5317708333333333,
+        "DE": 0.30377604166666666,
+        "NL": 0.45416666666666666
+      },
+      "schedule_range": [
+        0.33333333333333337,
+        0.5222222222222223
+      ]
+    },
+    "independent_bound_one": {
+      "top1": 0.41046006944444446,
+      "wrong_country": 0.07673611111111112,
+      "wrong_article_in_country": 0.27174479166666665,
+      "unresolved": 0.2410590277777778,
+      "answered_top1": 0.5408326661329064,
+      "questions": 1.0,
+      "ticks": 4.295659722222222,
+      "by_country": {
+        "CH": 0.5071614583333334,
+        "DE": 0.28984375,
+        "NL": 0.434375
+      },
+      "schedule_range": [
+        0.32222222222222224,
+        0.5222222222222223
+      ]
+    },
+    "independent_bound_retry": {
+      "top1": 0.4949652777777778,
+      "wrong_country": 0.09110243055555556,
+      "wrong_article_in_country": 0.3272569444444445,
+      "unresolved": 0.08667534722222223,
+      "answered_top1": 0.5419379366059972,
+      "questions": 1.2410590277777778,
+      "ticks": 5.249088541666667,
+      "by_country": {
+        "CH": 0.6114583333333333,
+        "DE": 0.3528645833333333,
+        "NL": 0.5205729166666666
+      },
+      "schedule_range": [
+        0.4,
+        0.5777777777777778
+      ]
+    },
+    "independent_triple": {
+      "top1": 0.4573784722222222,
+      "wrong_country": 0.008854166666666666,
+      "wrong_article_in_country": 0.30386284722222223,
+      "unresolved": 0.22990451388888888,
+      "answered_top1": 0.5939243645381277,
+      "questions": 3.0,
+      "ticks": 6.053993055555556,
+      "by_country": {
+        "CH": 0.563671875,
+        "DE": 0.3328125,
+        "NL": 0.47565104166666666
+      },
+      "schedule_range": [
+        0.35555555555555557,
+        0.5666666666666667
+      ]
+    },
+    "shared_trust_one": {
+      "top1": 0.4299045138888889,
+      "wrong_country": 0.14379340277777777,
+      "wrong_article_in_country": 0.2848524305555556,
+      "unresolved": 0.1414496527777778,
+      "answered_top1": 0.5007330266417269,
+      "questions": 1.0,
+      "ticks": 4.295659722222222,
+      "by_country": {
+        "CH": 0.5317708333333333,
+        "DE": 0.30377604166666666,
+        "NL": 0.45416666666666666
+      },
+      "schedule_range": [
+        0.33333333333333337,
+        0.5222222222222223
+      ]
+    },
+    "shared_bound_one": {
+      "top1": 0.41046006944444446,
+      "wrong_country": 0.07673611111111112,
+      "wrong_article_in_country": 0.27174479166666665,
+      "unresolved": 0.2410590277777778,
+      "answered_top1": 0.5408326661329064,
+      "questions": 1.0,
+      "ticks": 4.295659722222222,
+      "by_country": {
+        "CH": 0.5071614583333334,
+        "DE": 0.28984375,
+        "NL": 0.434375
+      },
+      "schedule_range": [
+        0.32222222222222224,
+        0.5222222222222223
+      ]
+    },
+    "shared_bound_retry": {
+      "top1": 0.41046006944444446,
+      "wrong_country": 0.07673611111111112,
+      "wrong_article_in_country": 0.27174479166666665,
+      "unresolved": 0.2410590277777778,
+      "answered_top1": 0.5408326661329064,
+      "questions": 1.2410590277777778,
+      "ticks": 5.350130208333334,
+      "by_country": {
+        "CH": 0.5071614583333334,
+        "DE": 0.28984375,
+        "NL": 0.434375
+      },
+      "schedule_range": [
+        0.32222222222222224,
+        0.5222222222222223
+      ]
+    },
+    "shared_triple": {
+      "top1": 0.41046006944444446,
+      "wrong_country": 0.07673611111111112,
+      "wrong_article_in_country": 0.27174479166666665,
+      "unresolved": 0.2410590277777778,
+      "answered_top1": 0.5408326661329064,
+      "questions": 3.0,
+      "ticks": 5.833637152777778,
+      "by_country": {
+        "CH": 0.5071614583333334,
+        "DE": 0.28984375,
+        "NL": 0.434375
+      },
+      "schedule_range": [
+        0.32222222222222224,
+        0.5222222222222223
+      ]
+    }
+  }
+}

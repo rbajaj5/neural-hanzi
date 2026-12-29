@@ -1,0 +1,32 @@
+{
+  "countries": [
+    "CH",
+    "DE",
+    "NL"
+  ],
+  "per_collection": {
+    "CH": 32,
+    "DE": 26,
+    "NL": 23
+  },
+  "chunks": 92,
+  "sha256_laws_de": "6602c06fbfe83ee9942f05083402fe5265e43df7be6b48748c7be4f52650609e",
+  "sources": {
+    "DE": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
+    "NL": "https://puc.overheid.nl/mp-bundels/doc/PUC_33051_10/20230222/"
+  },
+  "tensor": [
+    30,
+    3,
+    3
+  ],
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.12.0.dev20260408+cu128",
+  "transformers": "5.3.0",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "cuda": "12.8",
+  "peak_memory_bytes": 579603968,
+  "cpu_rank_match": true,
+  "retrieval_seconds": 3.262
+}

@@ -1,0 +1,58 @@
+{
+  "reply_order": {
+    "independent": {
+      "cases": 23040,
+      "occupied_out_of_192": 172,
+      "first_vs_last_changed": 10954,
+      "majority_changed": 0
+    },
+    "shared": {
+      "cases": 23040,
+      "occupied_out_of_192": 12,
+      "first_vs_last_changed": 0,
+      "majority_changed": 0
+    }
+  },
+  "binary_axes": {
+    "field": 3,
+    "corner_permutations": {
+      "tested": 40320,
+      "preserve_opposites": 384,
+      "preserve_value": 48
+    },
+    "tensors": 6561,
+    "axis_symmetries": 48,
+    "one_face_changes": 3504,
+    "histogram": [
+      2241,
+      3456,
+      864
+    ],
+    "example": {
+      "cube": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "before": 0,
+      "after": 1
+    }
+  }
+}

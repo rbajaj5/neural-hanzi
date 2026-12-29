@@ -6,6 +6,26 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## Three replies, one mistake?
+
+[![Three replies, one mistake?](examples/three_jurisdictions/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/jurisdiction-triples-v1/three-jurisdictions.mp4)
+
+**[Watch the narrated MP4 (3:38)](https://github.com/rbajaj5/neural-hanzi/releases/download/jurisdiction-triples-v1/three-jurisdictions.mp4)**
+· [Study, results and reproduction](examples/three_jurisdictions/README.md)
+· [Cube symmetries and proof](examples/three_jurisdictions/CUBE.md)
+· [Captions](examples/three_jurisdictions/three-jurisdictions.srt)
+
+We searched real Swiss, German and Dutch constitutional texts on the GPU.
+With independent simulated replies, two matching votes out of three cut
+wrong-country routing from **7.67% to 0.89%** compared with one checked reply.
+Voting left **22.99%** unresolved. One retry instead found more target articles
+(49.50% vs 45.74%), but picked the wrong country more often (9.11%).
+When the three replies copied one source, voting changed **zero decisions**.
+
+At **2:03**, a cube puzzle shows why matching totals can hide different outcomes.
+The questions and replies are experimental, not a validation of legal advice.
+CPU render and mux: 44.87 s, excluding voice synthesis and experiments.
+
 ## Which jurisdiction? Testing clarification on Swiss legal citations
 
 [![Watch Which jurisdiction?](examples/swiss_clarification/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/swiss-clarification-v1/which-jurisdiction.mp4)
