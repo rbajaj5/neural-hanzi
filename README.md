@@ -177,6 +177,18 @@ Synthetic, fixed-vocabulary protocol test, not a translation benchmark.
 CUDA simulation on an RTX 5070 Ti Laptop GPU. English narration; 1080p render
 and mux took 39.77 seconds on CPU, excluding speech generation and simulation.
 
+## When does local sensing take over?
+
+**[AEI population experiment](examples/aei_population/README.md)** ·
+[Adoption curves](examples/aei_population/results/adoption.png) ·
+[Results across 20 scenarios](examples/aei_population/results/summary.csv)
+
+In a population of 240 simulated tray givers, the hybrid averaged 97.68%
+adoption at baseline. With tenfold fewer independent false alarms, local
+sensing averaged 95.48%, yet only 35.43% of robots kept using it throughout
+the final 100 rounds. The experiment uses archived handoff times and a
+hypothetical sensor model.
+
 ## Two Humanoids, One Tray
 
 **交接确认 (jiāojiē quèrèn) · handoff confirmation.** When a receipt is late,
