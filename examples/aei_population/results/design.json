@@ -1,0 +1,502 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "seed": 20261230,
+  "runs": 128,
+  "window": 100,
+  "team_size": 16,
+  "extend": [
+    "accurate",
+    "accurate_closed",
+    "accurate_panel",
+    "baseline",
+    "closed",
+    "late_receipts",
+    "neutral",
+    "neutral_closed",
+    "panel_feedback",
+    "sticky_alarm"
+  ],
+  "scenarios": [
+    {
+      "name": "baseline",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "accurate",
+      "fp": 0.0001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "perfect",
+      "fp": 0,
+      "fn": 0,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "noisy",
+      "fp": 0.01,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "cheap_error",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 1.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "expensive_error",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 20.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "low_delay",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.85,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "late_receipts",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.1,
+        0.05,
+        0.8,
+        0.05
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "neutral",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "isolated",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "mostly_J",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        8,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "rare_J",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        2,
+        19,
+        19
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "larger",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 60,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "panel_feedback",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": true,
+      "sticky": false
+    },
+    {
+      "name": "accurate_panel",
+      "fp": 0.0001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": true,
+      "sticky": false
+    },
+    {
+      "name": "sticky_alarm",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": true
+    },
+    {
+      "name": "near_tie",
+      "fp": 0.00035,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0.002,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "closed",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "accurate_closed",
+      "fp": 0.0001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 4.0,
+      "mix": 0.1,
+      "redraw": 0,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    },
+    {
+      "name": "neutral_closed",
+      "fp": 0.001,
+      "fn": 0.05,
+      "penalty": 5.0,
+      "wait": 0.1,
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "beta": 0,
+      "mix": 0.1,
+      "redraw": 0,
+      "start": [
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "sampled": false,
+      "sticky": false
+    }
+  ]
+}

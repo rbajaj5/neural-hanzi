@@ -1,0 +1,20 @@
+Per-policy draws 16000000 Fixed traces 16
+J
+success    0.7467684375 (SE 0.0000141196)
+unsafe     0.0091491875 (SE 0.0000236740)
+abort      0.2440823750 (SE 0.0000190026)
+hold       3.5558007250 (SE 0.0000810086)
+reward     0.3454424275 (SE 0.0001206517)
+C
+success    0.7500000000 (SE 0.0000000000)
+unsafe     0.0000000000 (SE 0.0000000000)
+abort      0.2500000000 (SE 0.0000000000)
+hold       4.0975000000 (SE 0.0000000004)
+reward     0.3402500000 (SE 0.0000000001)
+H
+success    0.7499973750 (SE 0.0000004050)
+unsafe     0.0000080625 (SE 0.0000007099)
+abort      0.2499945625 (SE 0.0000005830)
+hold       3.7480189750 (SE 0.0000137043)
+reward     0.3751551650 (SE 0.0000038578)
+PASS: all twelve estimates agree within six simulation standard errors.

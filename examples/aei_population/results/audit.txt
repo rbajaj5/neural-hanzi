@@ -1,0 +1,14 @@
+Checked 150 summary rows against 19200 replicate rows.
+J and H expected rewards cross at 0.03544270% false positives per check.
+Expected outcomes in a balanced start and a late population, per fresh handoff
+scenario          mix        completion  premature     hold(s)     reward
+baseline          start      0.7489223  0.0030566    3.800412   0.353598
+baseline          late       0.7499594  0.0001158    3.749694   0.374411
+neutral           start      0.7489223  0.0030566    3.800412   0.353598
+neutral           late       0.7489160  0.0030746    3.808644   0.352679
+accurate          start      0.7498917  0.0003081    3.808563   0.367495
+accurate          late       0.7496899  0.0008824    3.590618   0.386216
+sticky_alarm      start      0.7498333  0.0003333    3.808122   0.367354
+sticky_alarm      late       0.7497520  0.0004960    3.589212   0.388351
+late_receipts     start      0.9497845  0.0006113    2.549422   0.691786
+late_receipts     late       0.9493614  0.0018111    1.848087   0.755497
