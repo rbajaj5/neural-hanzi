@@ -1,0 +1,60 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "checkpoint_verified": true,
+  "study_hash": "da5d3aa6bac73c2116568e53d98d53d54974ba6f878d77f4e84e6147d34ef8b4",
+  "input_hash": "bce35e26a95193a177fb6075a417496155a64ac4d901f07a54a893dcd21d5ed7",
+  "started_utc": "2026-12-30T01:40:45.668303+00:00",
+  "arm": "assisted",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "sm": 46,
+  "free_bytes": 11578376192,
+  "total_bytes": 12820480000,
+  "driver": "610.91",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cuda": "12.8",
+  "cudnn": 92000,
+  "versions": {
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.3.0",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.7.0",
+    "numpy": "2.4.2",
+    "accelerate": "1.13.0",
+    "regex": "2026.2.28"
+  },
+  "seed": 714,
+  "dtype": "torch.bfloat16",
+  "attention": "sdpa",
+  "settings": {
+    "do_sample": false,
+    "max_new_tokens": 224,
+    "pad_token_id": 151643,
+    "disable_compile": true,
+    "top_k": 50,
+    "top_p": 1.0,
+    "temperature": 1.0
+  },
+  "tokenizer": "Qwen2Tokenizer",
+  "template_hash": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+  "batch": 8,
+  "rows": 3,
+  "batches": [
+    {
+      "start": 0,
+      "size": 3,
+      "seconds": 7.273586999857798,
+      "padded_input_tokens": 207,
+      "steps": 100
+    }
+  ],
+  "peak_bytes": 8291195904,
+  "answers_hash": "6c62bcd1567e1c552ea9e7904e71e5746cb667e1c3aa0ad773c04e34c3ee391e",
+  "finished_utc": "2026-12-30T01:41:02.348726+00:00"
+}

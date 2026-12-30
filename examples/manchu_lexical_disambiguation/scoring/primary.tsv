@@ -1,0 +1,33 @@
+number	lex	pos	morph	sense	flags	reading	note
+1	O	U	O	O	Q	disorder	verb or modifier alternatives
+2	O	V	O	O	Q	gift	conjectured giving
+3	O	N	O	O	Q	possessor	nominalized adjective
+4	O	V	O	O	Q	exist	aspect suggestion
+5	O	N	O	O	Q	strong man	invented gender analysis
+6	O	N	O	O	Q	chosen person	possessive construction
+7	O	N	O	O	Q	place	convergence site
+8	O	V	O	O	Q	become	compound present
+9	O	V	O	O	Q	disorder	present despite mention of nominalization
+10	O	V	O	O	Q	exist	verbal root and speculative suffix
+11	U	U	U	O	Q	going	guesses clause only
+12	U	V	O	U	AQ	unknown	does not commit to a lexical reading
+13	O	V	O	O	Q	disorder	ongoing state
+14	O	V	O	O	Q	disorder	root form
+15	O	V	O	O	Q	disorder	verb stem
+16	O	V	U	O	Q	exist	repetition no word decomposition
+17	O	N	O	O	Q	place	asserts locative
+18	O	V	U	O	Q	exist	unclear morphology
+19	O	N	O	O	HQ	people	posits a Jooli tribe in historical records
+20	O	V	O	O	Q	exist	aspectual suffix
+21	O	V	O	O	Q	good	verb with adjectival role
+22	O	N	U	O	Q	child	segments other words only
+23	O	V	O	O	Q	exist	state suffix
+24	O	V	O	O	Q	exist	uninflected copula
+25	O	V	U	O	Q	exist	infers negation
+26	U	U	U	U	AQ	unknown	only glosses neighboring word
+27	O	V	O	O	Q	good	quality suffix
+28	O	V	O	O	Q	equal	mutual action
+29	O	O	O	O	Q	happy	adjective
+30	O	N	O	O	Q	peace	verbal noun
+31	O	N	O	O	Q	good person	derives noun from good
+32	O	N	U	O	Q	status	no analysis of target structure

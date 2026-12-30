@@ -1,0 +1,36 @@
+label,condition,group,category,parent,endpoint,number,lex,pos,morph,flags,reading,note,id,arm,expected,observed,match,pos_ok,morph_ok,family,tokens,standalone,chars,passage_tokens,prompt_tokens,generated,truncated
+joligan,E0,sutra,N,,False,29,O,O,O,Q,happy,adjective,59527cab1e93823f,primary,,O,,0,0,0,3,3,7,5,52,98,False
+joolibure,E0,code,P,,False,9,O,V,O,Q,disorder,present despite mention of nominalization,0e4f15458ab87ccd,primary,,O,,0,0,0,4,4,9,6,53,86,False
+jooligan,E0,code,N,,False,1,O,U,O,Q,disorder,verb or modifier alternatives,1de5a41e1fbc75e1,primary,,O,,0,0,0,3,3,8,5,52,100,False
+joolimbi,E0,lexicon,V,,False,23,O,V,O,Q,exist,state suffix,966f97c7e9327fa9,primary,,O,,1,0,0,4,4,8,6,53,85,False
+code,E1,code,P,joolibure,True,10,O,V,O,Q,exist,verbal root and speculative suffix,5e9bd0cda4ce7e4d,primary,J,O,0,0,0,0,4,4,9,8,55,79,False
+hypothesis_phrase,E1,lexicon,N,jooligan,False,14,O,V,O,Q,disorder,root form,7b067db84c118f7f,primary,J,O,0,0,0,0,3,3,8,9,56,96,False
+silver_phrase,E1,lexicon,N,jooligan,False,13,O,V,O,Q,disorder,ongoing state,4add15736449b37b,primary,J,O,0,0,0,0,3,3,8,8,55,93,False
+sutra_phrase,E1,sutra,N,joligan,False,31,O,N,O,Q,good person,derives noun from good,965711109dab540a,primary,B,O,0,1,0,0,3,3,7,7,54,118,False
+silver,E2,lexicon,N,silver_phrase,True,15,O,V,O,Q,disorder,verb stem,b35a7153a0afb27b,primary,J,O,0,0,0,0,3,3,8,18,65,83,False
+sutra_sentence,E2,sutra,N,sutra_phrase,False,16,O,V,U,Q,exist,repetition no word decomposition,112272a974c9cdde,primary,B,O,0,0,0,0,3,3,7,15,62,98,False
+sutra,E3,sutra,N,sutra_sentence,True,4,O,V,O,Q,exist,aspect suggestion,76ea9747b5f0dabb,primary,B,O,0,0,0,0,3,3,7,108,155,84,False
+code_script,E4,code,P,code,False,19,O,N,O,HQ,people,posits a Jooli tribe in historical records,846e6d7e559a9092,primary,J,O,0,0,0,0,10,10,9,18,65,112,False
+heading_script_word,E4,code,N,jooligan,False,6,O,N,O,Q,chosen person,possessive construction,4895804808969ace,primary,,O,,1,0,0,9,9,8,11,58,103,False
+silver_script,E4,lexicon,N,silver_phrase,False,30,O,N,O,Q,peace,verbal noun,f41c3954050c5f86,primary,J,O,0,1,0,0,9,9,8,22,69,117,False
+sutra_script,E4,sutra,N,sutra_sentence,False,3,O,N,O,Q,possessor,nominalized adjective,47f28b290579dd4d,primary,B,O,0,1,0,0,8,8,7,38,85,97,False
+bracketed_variant,E5,lexicon,N,hypothesis_phrase,False,21,O,V,O,Q,good,verb with adjectival role,73d12e587514618e,primary,J,O,0,0,0,0,3,3,7,9,56,81,False
+code_swap,E5,code,P,code,False,24,O,V,O,Q,exist,uninflected copula,e5534e1dacf8edbf,primary,J,O,0,0,0,0,3,3,8,7,54,99,False
+silver_swap,E5,lexicon,N,silver,False,27,O,V,O,Q,good,quality suffix,ac82f35755c3f081,primary,J,O,0,0,0,0,3,3,7,18,65,95,False
+sutra_sentence_swap,E5,sutra,N,sutra_sentence,False,18,O,V,U,Q,exist,unclear morphology,8f559466922cd497,primary,B,O,0,0,0,0,3,3,8,15,62,121,False
+sutra_swap,E5,sutra,N,sutra,False,25,O,V,U,Q,exist,infers negation,cf2fceacc0ca4dc1,primary,B,O,0,0,0,0,3,3,8,108,155,97,False
+code_gap,E6,code,P,code,False,26,U,U,U,AQ,unknown,only glosses neighboring word,9ed448a89635369a,primary,J,U,0,,,,1,1,3,5,66,85,False
+silver_gap,E6,lexicon,N,silver,False,2,O,V,O,Q,gift,conjectured giving,ebef81edd26d4443,primary,J,O,0,,,,1,1,3,16,77,73,False
+sutra_gap,E6,sutra,N,sutra,False,12,U,V,O,AQ,unknown,does not commit to a lexical reading,60df9b54cf603e2e,primary,B,U,0,,,,1,1,3,104,165,69,False
+sutra_sentence_gap,E6,sutra,N,sutra_sentence,False,11,U,U,U,Q,going,guesses clause only,deaea232c1c41698,primary,B,O,0,,,,1,1,3,11,72,84,False
+code_reverse,E7,code,P,code,False,8,O,V,O,Q,become,compound present,32f51c287a3bccc7,primary,J,O,0,0,0,0,4,4,9,8,55,101,False
+silver_reverse,E7,lexicon,N,silver,False,5,O,N,O,Q,strong man,invented gender analysis,33aebc292560b21e,primary,J,O,0,1,0,0,3,3,8,18,65,103,False
+sutra_common,E7,sutra,N,sutra,False,20,O,V,O,Q,exist,aspectual suffix,e96d69f35484baf2,primary,B,O,0,0,0,0,3,3,7,89,136,87,False
+sutra_reverse,E7,sutra,N,sutra,False,28,O,V,O,Q,equal,mutual action,14029e8cc3e38db7,primary,B,O,0,0,0,0,3,3,7,107,154,79,False
+Fucihi_joligan,E8,constructed,N,sutra_sentence,False,7,O,N,O,Q,place,convergence site,4de11eaba674353c,primary,B,O,0,1,0,0,3,3,7,19,66,109,False
+Fucihi_jooligan,E8,constructed,N,sutra_sentence_swap,False,22,O,N,U,Q,child,segments other words only,515141009ad95c7d,primary,B,O,0,1,0,0,3,3,8,19,66,107,False
+Menggun_joligan,E8,constructed,N,sutra_sentence,False,17,O,N,O,Q,place,asserts locative,9cfe5525b6bd98d1,primary,J,O,0,1,0,0,3,3,7,19,66,99,False
+Menggun_jooligan,E8,constructed,N,sutra_sentence_swap,False,32,O,N,U,Q,status,no analysis of target structure,09eb3ecd242da48f,primary,J,O,0,1,0,0,3,3,8,19,66,114,False
+code_aid,E9,code,P,code,False,3,R,V,O,Q,redeem,no penalty; treats erun as subject marker,bab98b2725d06ad6,assisted,J,G,0,0,0,1,4,4,9,8,107,94,False
+silver_aid,E9,lexicon,N,silver,False,1,R,N,O,Q,payment,unspecific release; calls gan an action or verb form without establishing the nominal suffix,01d3683e6b70939d,assisted,J,G,0,1,0,1,3,3,8,18,117,99,False
+sutra_aid,E9,sutra,N,sutra,False,2,R,N,O,Q,payment,general release and unsupported accusative,b6916e2e1d780d0d,assisted,B,G,0,1,0,1,3,3,7,108,207,74,False

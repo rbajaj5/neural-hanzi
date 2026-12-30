@@ -1,0 +1,19 @@
+{
+  "status": "modern synthetic cue pairs; NOT quotations or validated Manchu sentences",
+  "template": "{cue}. Tere {noun} yala {noun} kai.",
+  "cues": [
+    [
+      "Fucihi",
+      "B"
+    ],
+    [
+      "Menggun",
+      "J"
+    ]
+  ],
+  "nouns": [
+    "joligan",
+    "jooligan"
+  ],
+  "note": "One-word priming fragments (Buddha / silver) before an unchanged sentence frame. Association probe only: silver by itself need not imply a legal payment."
+}

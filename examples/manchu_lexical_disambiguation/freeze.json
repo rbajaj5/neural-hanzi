@@ -1,0 +1,13 @@
+{
+  "inputs/primary.jsonl": "faf3560b57a8892c3d9fcbf3f0ff42cffda41968ec3b6bf1c4be58c8e976ab4b",
+  "inputs/assisted.jsonl": "bce35e26a95193a177fb6075a417496155a64ac4d901f07a54a893dcd21d5ed7",
+  "scoring/key.json": "8d2b5c1267b925ce86a50948da8a18e8dda15227ca1138d740832d87dd8858f8",
+  "HYPOTHESES.md": "71d64c36fd61ad2c8a3021673c62a70048e8e51c3a66aaf37f86bc9576666880",
+  "historical.json": "82ca1cd9561a37b8a2fec518b95ceca00befb73c3de74fbe608c44fe35a1e0dd",
+  "constructed.json": "89987fdb71204eadc6901afe8de7f0afde1d61fcb40796f9c5c303247aa1891e",
+  "protocol.py": "ade65018b76d8746997b7f0ad640dc45ad96387daad52e6c23f5f36f4b052980",
+  "checkpoint.json": "3ca4cd52a1db6283fc615d49076d996791117ae498d5797596b847a0ddd64b22",
+  "verify_checkpoint.py": "8402d7d8aff4f9f9d3b356599919d17dc16d82600fa3079382886a98c2aeccff",
+  "freeze.py": "60471dc1701848661ad228942adf29aa589a74d9e58885d95e0a5bd3cfb96bf7",
+  "infer.py": "bd877654fe85976d36720a19c24725dc725204973df41e6ce25e181784e94045"
+}

@@ -1,0 +1,317 @@
+{
+  "59527cab1e93823f": {
+    "label": "joligan",
+    "condition": "E0",
+    "group": "sutra",
+    "sense": null,
+    "category": "N",
+    "parent": null,
+    "endpoint": false
+  },
+  "1de5a41e1fbc75e1": {
+    "label": "jooligan",
+    "condition": "E0",
+    "group": "code",
+    "sense": null,
+    "category": "N",
+    "parent": null,
+    "endpoint": false
+  },
+  "966f97c7e9327fa9": {
+    "label": "joolimbi",
+    "condition": "E0",
+    "group": "lexicon",
+    "sense": null,
+    "category": "V",
+    "parent": null,
+    "endpoint": false
+  },
+  "0e4f15458ab87ccd": {
+    "label": "joolibure",
+    "condition": "E0",
+    "group": "code",
+    "sense": null,
+    "category": "P",
+    "parent": null,
+    "endpoint": false
+  },
+  "4895804808969ace": {
+    "label": "heading_script_word",
+    "condition": "E4",
+    "group": "code",
+    "sense": null,
+    "category": "N",
+    "parent": "jooligan",
+    "endpoint": false
+  },
+  "965711109dab540a": {
+    "label": "sutra_phrase",
+    "condition": "E1",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "joligan",
+    "endpoint": false
+  },
+  "112272a974c9cdde": {
+    "label": "sutra_sentence",
+    "condition": "E2",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_phrase",
+    "endpoint": false
+  },
+  "4add15736449b37b": {
+    "label": "silver_phrase",
+    "condition": "E1",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "jooligan",
+    "endpoint": false
+  },
+  "7b067db84c118f7f": {
+    "label": "hypothesis_phrase",
+    "condition": "E1",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "jooligan",
+    "endpoint": false
+  },
+  "73d12e587514618e": {
+    "label": "bracketed_variant",
+    "condition": "E5",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "hypothesis_phrase",
+    "endpoint": false
+  },
+  "47f28b290579dd4d": {
+    "label": "sutra_script",
+    "condition": "E4",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_sentence",
+    "endpoint": false
+  },
+  "846e6d7e559a9092": {
+    "label": "code_script",
+    "condition": "E4",
+    "group": "code",
+    "sense": "J",
+    "category": "P",
+    "parent": "code",
+    "endpoint": false
+  },
+  "f41c3954050c5f86": {
+    "label": "silver_script",
+    "condition": "E4",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "silver_phrase",
+    "endpoint": false
+  },
+  "76ea9747b5f0dabb": {
+    "label": "sutra",
+    "condition": "E3",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_sentence",
+    "endpoint": true
+  },
+  "cf2fceacc0ca4dc1": {
+    "label": "sutra_swap",
+    "condition": "E5",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra",
+    "endpoint": false
+  },
+  "60df9b54cf603e2e": {
+    "label": "sutra_gap",
+    "condition": "E6",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra",
+    "endpoint": false
+  },
+  "14029e8cc3e38db7": {
+    "label": "sutra_reverse",
+    "condition": "E7",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra",
+    "endpoint": false
+  },
+  "b6916e2e1d780d0d": {
+    "label": "sutra_aid",
+    "condition": "E9",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra",
+    "endpoint": false
+  },
+  "5e9bd0cda4ce7e4d": {
+    "label": "code",
+    "condition": "E1",
+    "group": "code",
+    "sense": "J",
+    "category": "P",
+    "parent": "joolibure",
+    "endpoint": true
+  },
+  "e5534e1dacf8edbf": {
+    "label": "code_swap",
+    "condition": "E5",
+    "group": "code",
+    "sense": "J",
+    "category": "P",
+    "parent": "code",
+    "endpoint": false
+  },
+  "9ed448a89635369a": {
+    "label": "code_gap",
+    "condition": "E6",
+    "group": "code",
+    "sense": "J",
+    "category": "P",
+    "parent": "code",
+    "endpoint": false
+  },
+  "32f51c287a3bccc7": {
+    "label": "code_reverse",
+    "condition": "E7",
+    "group": "code",
+    "sense": "J",
+    "category": "P",
+    "parent": "code",
+    "endpoint": false
+  },
+  "bab98b2725d06ad6": {
+    "label": "code_aid",
+    "condition": "E9",
+    "group": "code",
+    "sense": "J",
+    "category": "P",
+    "parent": "code",
+    "endpoint": false
+  },
+  "b35a7153a0afb27b": {
+    "label": "silver",
+    "condition": "E2",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "silver_phrase",
+    "endpoint": true
+  },
+  "ac82f35755c3f081": {
+    "label": "silver_swap",
+    "condition": "E5",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "silver",
+    "endpoint": false
+  },
+  "ebef81edd26d4443": {
+    "label": "silver_gap",
+    "condition": "E6",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "silver",
+    "endpoint": false
+  },
+  "33aebc292560b21e": {
+    "label": "silver_reverse",
+    "condition": "E7",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "silver",
+    "endpoint": false
+  },
+  "01d3683e6b70939d": {
+    "label": "silver_aid",
+    "condition": "E9",
+    "group": "lexicon",
+    "sense": "J",
+    "category": "N",
+    "parent": "silver",
+    "endpoint": false
+  },
+  "e96d69f35484baf2": {
+    "label": "sutra_common",
+    "condition": "E7",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra",
+    "endpoint": false
+  },
+  "8f559466922cd497": {
+    "label": "sutra_sentence_swap",
+    "condition": "E5",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_sentence",
+    "endpoint": false
+  },
+  "deaea232c1c41698": {
+    "label": "sutra_sentence_gap",
+    "condition": "E6",
+    "group": "sutra",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_sentence",
+    "endpoint": false
+  },
+  "4de11eaba674353c": {
+    "label": "Fucihi_joligan",
+    "condition": "E8",
+    "group": "constructed",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_sentence",
+    "endpoint": false
+  },
+  "515141009ad95c7d": {
+    "label": "Fucihi_jooligan",
+    "condition": "E8",
+    "group": "constructed",
+    "sense": "B",
+    "category": "N",
+    "parent": "sutra_sentence_swap",
+    "endpoint": false
+  },
+  "9cfe5525b6bd98d1": {
+    "label": "Menggun_joligan",
+    "condition": "E8",
+    "group": "constructed",
+    "sense": "J",
+    "category": "N",
+    "parent": "sutra_sentence",
+    "endpoint": false
+  },
+  "09eb3ecd242da48f": {
+    "label": "Menggun_jooligan",
+    "condition": "E8",
+    "group": "constructed",
+    "sense": "J",
+    "category": "N",
+    "parent": "sutra_sentence_swap",
+    "endpoint": false
+  }
+}

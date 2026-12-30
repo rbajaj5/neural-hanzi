@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:04,167
+What does redemption mean?
+That depends on what you're trying to put right.
+
+2
+00:00:04,167 --> 00:00:10,542
+In one Manchu text, it's about past wrongdoing.
+In another, it's a way to settle a legal penalty.
+
+3
+00:00:10,542 --> 00:00:16,625
+Could a language model tell the difference?
+We gave it three historical examples in Roman letters.
+
+4
+00:00:16,625 --> 00:00:22,583
+First, no hints. No titles, no translations,
+and no list of answers to choose from.
+
+5
+00:00:22,583 --> 00:00:28,625
+Then we tried the same texts with a short glossary.
+We scored each answer against the same rules.
+
+6
+00:00:28,625 --> 00:00:34,792
+Look at the repeated word in the Diamond Sutra.
+The model also saw the explanation that follows.
+
+7
+00:00:34,792 --> 00:00:40,458
+Without help, it guessed “to be.”
+With the glossary, it described a payment to secure release.
+
+8
+00:00:40,458 --> 00:00:47,667
+But nobody pays money here. The passage describes how
+suffering in this life can clear wrongdoing from a past life.
+
+9
+00:00:47,667 --> 00:00:52,625
+Now look at this heading in the Great Qing Code.
+The second word means punishment.
+
+10
+00:00:52,625 --> 00:00:58,417
+The blind answer was about existence.
+With the glossary, the model said, “it is redeemed.”
+
+11
+00:00:58,417 --> 00:01:05,583
+It even mistook the word for punishment for a grammar marker.
+It missed that payment can take the place of a penalty.
+
+12
+00:01:05,583 --> 00:01:11,167
+The third example comes from a historical dictionary.
+This time, the clue is silver.
+
+13
+00:01:11,167 --> 00:01:17,292
+The first answer described confusion or disorder.
+The second correctly mentioned a payment.
+
+14
+00:01:17,292 --> 00:01:23,083
+But what was the payment for? The passage is about
+checking silver paid in place of a punishment.
+
+15
+00:01:23,083 --> 00:01:28,667
+Could one extra letter give the answer away?
+We tried each spelling in both noun contexts.
+
+16
+00:01:28,667 --> 00:01:34,917
+In the silver example, the guess changed from good
+to disorder. Neither reading explained the payment.
+
+17
+00:01:34,917 --> 00:01:41,875
+We also compared Roman letters with vertical Manchu script.
+Each line here pairs the same piece of text.
+
+18
+00:01:41,875 --> 00:01:48,417
+The model needed more tokens in Manchu script.
+All four guesses changed. That doesn't tell us why.
+
+19
+00:01:48,417 --> 00:01:55,667
+So how much did the glossary help? For the broad word family,
+the score went from zero out of three to three out of three.
+
+20
+00:01:55,667 --> 00:02:02,292
+It also helped the model identify two nouns.
+That's useful, but a noun can have more than one meaning.
+
+21
+00:02:02,292 --> 00:02:08,583
+On the question we started with, neither version
+explained the specific meaning in any of the three cases.
+
+22
+00:02:08,583 --> 00:02:16,125
+These were three selected contexts, not thirty-five
+independent passages. The ratings still need expert review.
+
+23
+00:02:16,125 --> 00:02:21,500
+Here's a test you can try on a translation.
+Ask what was settled, by whom, and how.
+
+24
+00:02:21,500 --> 00:02:27,708
+A dictionary can give you the right word.
+The rest of the sentence tells you what it means.

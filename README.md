@@ -6,6 +6,29 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
+## What does redemption mean? Qwen reads historical Manchu
+
+[![What does redemption mean? Two Manchu spellings, joligan and jooligan](examples/manchu_lexical_disambiguation/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-in-context-v1/manchu-in-context.mp4)
+
+**[Watch the narrated MP4 (2:28)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-in-context-v1/manchu-in-context.mp4)**
+· [Experiment and reproduction](examples/manchu_lexical_disambiguation/README.md)
+· [English captions](examples/manchu_lexical_disambiguation/manchu-in-context.srt)
+
+At **0:29**, the Diamond Sutra describes clearing past wrongdoing. At **0:48**,
+the Great Qing Code describes paying to commute a punishment. Compare Qwen3-4B's
+answers to those passages and a dictionary example about silver. Giving the
+model a glossary improved broad word-family matches from **0/3 to 3/3**.
+Specific contextual matches stayed at **0/3**. This is a pilot with provisional
+ratings, not 35 independent historical passages.
+
+[Results and plots](examples/manchu_lexical_disambiguation/RESULTS.md)
+· [Manchu witnesses and scan locations](examples/manchu_lexical_disambiguation/SOURCES.md)
+· [Blind answers](examples/manchu_lexical_disambiguation/runs/primary/review.jsonl)
+· [Assisted answers](examples/manchu_lexical_disambiguation/runs/assisted/review.jsonl)
+
+GPU inference on an RTX 5070 Ti Laptop GPU. CPU render and mux: 36.72 s,
+excluding speech synthesis and typesetting.
+
 ## Three replies, one mistake?
 
 [![Three replies, one mistake?](examples/three_jurisdictions/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/jurisdiction-triples-v1/three-jurisdictions.mp4)
