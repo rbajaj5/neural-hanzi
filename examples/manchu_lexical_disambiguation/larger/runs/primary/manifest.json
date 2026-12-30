@@ -1,0 +1,108 @@
+{
+  "model": "Qwen/Qwen3-14B-GGUF",
+  "revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+  "quantization": "Q4_K_M",
+  "sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+  "study_hash": "da5d3aa6bac73c2116568e53d98d53d54974ba6f878d77f4e84e6147d34ef8b4",
+  "input_hash": "faf3560b57a8892c3d9fcbf3f0ff42cffda41968ec3b6bf1c4be58c8e976ab4b",
+  "design_hash": "2300141adaa143d61bb46d83fdef768414e47fe336c5dda7e1d13da57870d5b8",
+  "runner_hash": "384af73e2ebe49d88e0b448ab5d9119aa012e0a97224232e4672fa633d9bfd1e",
+  "arm": "primary",
+  "settings": {
+    "n_predict": 224,
+    "temperature": 0,
+    "seed": 714,
+    "stream": false,
+    "cache_prompt": false,
+    "return_tokens": true,
+    "repeat_penalty": 1.0
+  },
+  "system_prompt": null,
+  "thinking": false,
+  "rows": 32,
+  "started_utc": "2026-12-30T02:16:31.775177+00:00",
+  "before": {
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "driver_version": "610.91",
+    "memory.total": "12227",
+    "memory.free": "11944",
+    "utilization.gpu": "0"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26300-SP0",
+  "review_order": "review/14b/714/",
+  "batches": [
+    {
+      "start": 0,
+      "size": 4,
+      "seconds": 5.16950670001097
+    },
+    {
+      "start": 4,
+      "size": 4,
+      "seconds": 4.543151400052011
+    },
+    {
+      "start": 8,
+      "size": 4,
+      "seconds": 5.101184800034389
+    },
+    {
+      "start": 12,
+      "size": 4,
+      "seconds": 4.455790299922228
+    },
+    {
+      "start": 16,
+      "size": 4,
+      "seconds": 5.626903400057927
+    },
+    {
+      "start": 20,
+      "size": 4,
+      "seconds": 5.498708400176838
+    },
+    {
+      "start": 24,
+      "size": 4,
+      "seconds": 6.43418710003607
+    },
+    {
+      "start": 28,
+      "size": 4,
+      "seconds": 4.956179399974644
+    }
+  ],
+  "llama_version": [
+    "version: 1.1.0-dev (build 1, commit 59b716523)",
+    "built with Clang 18.1.8 for Windows AMD64"
+  ],
+  "options": [
+    "--verbosity",
+    "4",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "all",
+    "--fit",
+    "off",
+    "--parallel",
+    "4",
+    "--ctx-size",
+    "4096",
+    "--no-webui",
+    "--no-slots",
+    "--cache-ram",
+    "0"
+  ],
+  "offload": "offloaded 41/41 layers to GPU",
+  "loaded": {
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "driver_version": "610.91",
+    "memory.total": "12227",
+    "memory.free": "2839",
+    "utilization.gpu": "0"
+  },
+  "finished_utc": "2026-12-30T02:17:36.981283+00:00",
+  "answers_hash": "262183781fe3156093b0d46a7c425960e54cf8b626c579afac36c582d5de9fd8"
+}

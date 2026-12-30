@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:05,167
+A ransom was paid with silver.
+That sounds like a perfectly good translation.
+
+2
+00:00:05,167 --> 00:00:10,292
+But what if the text is actually about checking a payment
+that took the place of a punishment?
+
+3
+00:00:10,292 --> 00:00:16,375
+We tested two versions of the same model family
+on three short samples of historical Manchu.
+
+4
+00:00:16,375 --> 00:00:23,458
+First, each model read the text in Roman letters,
+with no title, no glossary, and no answer choices.
+
+5
+00:00:23,458 --> 00:00:30,917
+Then we gave both models the same dictionary hints.
+The question was whether they could explain the meaning in context.
+
+6
+00:00:30,917 --> 00:00:37,833
+In the Diamond Sutra, look for the word marked twice.
+Both models also saw the explanation that follows.
+
+7
+00:00:37,833 --> 00:00:44,167
+Without hints, the smaller model guessed “to be.”
+The larger one recognized a noun, but guessed “person.”
+
+8
+00:00:44,167 --> 00:00:50,958
+With hints, both focused on payment or ransom.
+Here, suffering in this life can clear past wrongdoing.
+
+9
+00:00:50,958 --> 00:00:56,000
+Now compare this heading in the Great Qing Code.
+The second word means punishment.
+
+10
+00:00:56,000 --> 00:01:01,125
+The smaller model guessed existence.
+The larger one said, “the man is sleeping.”
+
+11
+00:01:01,125 --> 00:01:08,792
+The glossary moved the larger model to “the ransom was paid.”
+But this heading describes a penalty that can be commuted.
+
+12
+00:01:08,792 --> 00:01:14,083
+That brings us back to the silver.
+This example comes from a historical dictionary.
+
+13
+00:01:14,083 --> 00:01:20,125
+Without help, one model described confusion.
+The other told a story about a mother and child.
+
+14
+00:01:20,125 --> 00:01:26,708
+With help, the larger model recovered silver.
+It still missed the inspection, and what the money was for.
+
+15
+00:01:26,708 --> 00:01:33,167
+Was the extra letter in the spelling giving away the meaning?
+We tried both spellings in both noun contexts.
+
+16
+00:01:33,167 --> 00:01:39,375
+The larger model changed its guesses in both passages.
+Neither spelling gave us the distinction.
+
+17
+00:01:39,375 --> 00:01:46,417
+Here's what did improve. Without hints, the larger model
+identified both nouns. The smaller one missed them.
+
+18
+00:01:46,417 --> 00:01:53,542
+With the glossary, both models found the right word family
+in all three cases. But the hints supplied those words.
+
+19
+00:01:53,542 --> 00:02:00,458
+On the stricter test, neither explained the specific meaning
+in any of the three contexts, even with the glossary.
+
+20
+00:02:00,458 --> 00:02:07,542
+Listen to how certain the larger model sounded.
+All three assisted answers explicitly denied uncertainty.
+
+21
+00:02:07,542 --> 00:02:14,667
+That gives us a practical test for a translation tool.
+Can it point to the words that support its interpretation?
+
+22
+00:02:14,667 --> 00:02:20,750
+This was a small pilot on a laptop graphics processor.
+The larger model used four-bit weights.
+
+23
+00:02:20,750 --> 00:02:27,125
+More than model size changed. And these are three texts,
+not thirty-five independent examples.
+
+24
+00:02:27,125 --> 00:02:34,958
+A specialist still needs to review the readings.
+For now, the lesson is simple. Ask what the payment was for.

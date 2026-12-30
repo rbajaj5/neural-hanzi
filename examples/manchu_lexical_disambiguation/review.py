@@ -22,7 +22,8 @@ def records(root, arm):
     for src, ans in zip(inputs(arm), raw, strict=True):
         if src["id"] != ans["id"] or ans["output_tokens"] != len(ans["output_ids"]):
             raise ValueError("Damaged record")
-    return sorted(raw, key=lambda r: sha("review/714/" + r["id"]))
+    salt = manifest.get("review_order", "review/714/")
+    return sorted(raw, key=lambda r: sha(salt + r["id"]))
 
 
 def worksheet(root, arm):

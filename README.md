@@ -6,9 +6,25 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
-## What does redemption mean? Qwen reads historical Manchu
+## Did a larger Qwen read Manchu better?
 
-[![What does redemption mean? Two Manchu spellings, joligan and jooligan](examples/manchu_lexical_disambiguation/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-in-context-v1/manchu-in-context.mp4)
+[![Two spellings, three passages: Qwen3-4B versus Qwen3-14B](examples/manchu_lexical_disambiguation/larger/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-comparison-v2/manchu-4b-vs-14b.mp4)
+
+**[Watch the narrated comparison (2:35)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-comparison-v2/manchu-4b-vs-14b.mp4)**
+· [Passages, model answers and results](examples/manchu_lexical_disambiguation/larger/README.md)
+· [Captions](examples/manchu_lexical_disambiguation/larger/manchu-4b-vs-14b.srt)
+
+**Better at identifying nouns, not at explaining these passages.** Without
+hints, Qwen3-14B recognized two nouns that 4B missed. With dictionary hints,
+both found the word family in **3/3** passages but explained the specific
+meaning in **0/3**. At **1:14**, listen for what “ransom” leaves out of the
+silver inspection. At **2:00**, compare the larger model's claims of certainty.
+
+Three historical contexts, provisional readings. The 14B replay used Q4_K_M
+on an RTX 5070 Ti Laptop GPU. More than size changed between models.
+Video render and mux: **42.63 s**, excluding inference, typesetting and speech synthesis.
+
+### Original study: What does redemption mean? Qwen reads historical Manchu
 
 **[Watch the narrated MP4 (2:28)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-in-context-v1/manchu-in-context.mp4)**
 · [Experiment and reproduction](examples/manchu_lexical_disambiguation/README.md)

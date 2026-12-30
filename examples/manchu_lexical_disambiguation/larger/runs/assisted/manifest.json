@@ -1,0 +1,73 @@
+{
+  "model": "Qwen/Qwen3-14B-GGUF",
+  "revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+  "quantization": "Q4_K_M",
+  "sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+  "study_hash": "da5d3aa6bac73c2116568e53d98d53d54974ba6f878d77f4e84e6147d34ef8b4",
+  "input_hash": "bce35e26a95193a177fb6075a417496155a64ac4d901f07a54a893dcd21d5ed7",
+  "design_hash": "2300141adaa143d61bb46d83fdef768414e47fe336c5dda7e1d13da57870d5b8",
+  "runner_hash": "384af73e2ebe49d88e0b448ab5d9119aa012e0a97224232e4672fa633d9bfd1e",
+  "arm": "assisted",
+  "settings": {
+    "n_predict": 224,
+    "temperature": 0,
+    "seed": 714,
+    "stream": false,
+    "cache_prompt": false,
+    "return_tokens": true,
+    "repeat_penalty": 1.0
+  },
+  "system_prompt": null,
+  "thinking": false,
+  "rows": 3,
+  "started_utc": "2026-12-30T02:18:05.826722+00:00",
+  "before": {
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "driver_version": "610.91",
+    "memory.total": "12227",
+    "memory.free": "11944",
+    "utilization.gpu": "0"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26300-SP0",
+  "review_order": "review/14b/714/",
+  "batches": [
+    {
+      "start": 0,
+      "size": 3,
+      "seconds": 7.464903100160882
+    }
+  ],
+  "llama_version": [
+    "version: 1.1.0-dev (build 1, commit 59b716523)",
+    "built with Clang 18.1.8 for Windows AMD64"
+  ],
+  "options": [
+    "--verbosity",
+    "4",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "all",
+    "--fit",
+    "off",
+    "--parallel",
+    "4",
+    "--ctx-size",
+    "4096",
+    "--no-webui",
+    "--no-slots",
+    "--cache-ram",
+    "0"
+  ],
+  "offload": "offloaded 41/41 layers to GPU",
+  "loaded": {
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "driver_version": "610.91",
+    "memory.total": "12227",
+    "memory.free": "2839",
+    "utilization.gpu": "0"
+  },
+  "finished_utc": "2026-12-30T02:18:36.610124+00:00",
+  "answers_hash": "1b45902d388e4cf882d9a114ee08d0bf934a2279bdf2389b048093068fe045a7"
+}

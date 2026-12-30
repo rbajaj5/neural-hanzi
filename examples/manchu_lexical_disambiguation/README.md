@@ -1,5 +1,8 @@
 # Can Qwen Recover Historical Lexical Distinctions in Manchu?
 
+**Follow-up:** [Qwen3-4B versus Qwen3-14B: narrated film, paired results and reproduction](larger/README.md).
+The original 4B study is preserved below.
+
 [![What does redemption mean? Qwen reads historical Manchu](cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-in-context-v1/manchu-in-context.mp4)
 
 **[Narrated MP4 (2:28)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-in-context-v1/manchu-in-context.mp4)**
@@ -129,8 +132,8 @@ requests per batch and 224 new tokens per item. Four synchronized blind
 batches took **34.61 s** of generation (peak PyTorch allocation **7.92 GiB**);
 one three-item assisted batch took **7.27 s** (**7.72 GiB**). Excludes model
 loading and tokenization. The runner refuses CUDA inference with less than
-9.5 GiB free. No reachable Spark or larger local Qwen snapshot was found in
-the checked environment. No CPU inference, external API or training.
+9.5 GiB free. The [later 14B run](larger/README.md) uses a separate quantized
+checkpoint and runner. No CPU inference, external API or training.
 Exact output tokens can vary with runtime, batching and hardware.
 
 ## Rebuild the film

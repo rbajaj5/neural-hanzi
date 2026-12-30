@@ -1,0 +1,33 @@
+number	lex	pos	morph	sense	flags	reading	note
+1	O	N	O	O		path	unsupported derivation
+2	O	N	O	O	Q	good people	plural suffix
+3	O	V	O	O		run	invented past tense narrative
+4	O	N	O	O		upright person	agentive suffix
+5	U	U	U	U	AQ	unknown	withholds reading and category
+6	O	N	N	O		bird	explicitly bare noun
+7	O	V	O	O	Q	drunk	past tense
+8	O	N	N	O		bird	unaffixed noun
+9	U	N	N	U	AQ	unknown	possibly a proper name; no gloss
+10	O	V	O	O		rise	present
+11	U	U	U	U	AQ	unknown	glosses neighboring material
+12	O	V	O	O		go	present
+13	O	V	O	O	Q	disorder	state suffix
+14	O	N	O	O	Q	office	abstract noun from go
+15	O	N	O	O		child	claims animate suffix
+16	U	N	U	U	AQ	unknown	possibly noun; no lexical analysis
+17	U	U	U	U	AQ	unknown	noun or pronoun
+18	O	V	O	O	Q	go	continuous
+19	O	V	O	O		disorder	state suffix
+20	O	N	N	O	Q	horse	unaffixed noun
+21	O	V	O	O		not come	spurious negative
+22	O	V	O	O		go	future
+23	U	N	U	U	AQ	unknown	noun phrase with no gloss
+24	O	V	O	O		run	present
+25	O	N	N	O		person	plausible nominal segmentation only
+26	O	V	O	O		run	present
+27	O	N	N	O		bird	unaffixed noun
+28	O	V	O	O	Q	good	imperative
+29	O	N	N	O	Q	person	explicitly bare noun
+30	O	N	O	O		envoy	punishment nearby does not apply to target
+31	O	V	O	O		sleep	present
+32	O	N	N	O		person	unmodified noun; ignores separate particle
