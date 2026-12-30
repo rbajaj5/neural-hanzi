@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "model": "Qwen3-14B Q4_K_M",
+    "rev": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+    "checkpoint": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "before": {
+      "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "driver_version": "610.91",
+      "memory.total": "12227",
+      "memory.free": "11944",
+      "utilization.gpu": "0"
+    },
+    "settings": {
+      "n_predict": 224,
+      "temperature": 0,
+      "seed": 714,
+      "stream": false,
+      "cache_prompt": false,
+      "return_tokens": true,
+      "repeat_penalty": 1.0
+    },
+    "design": "d8ffceaa3f58b941542a38b714078993140a9cfd5aad8c83abce9418ec2b5096",
+    "runner": "e8df8be77574401b06fb1e773f8a586c28a126aea0288a3f9a909c227fe86d00",
+    "started": "2026-12-30T02:59:32.694967+00:00",
+    "llama_version": [
+      "version: 1.1.0-dev (build 1, commit 59b716523)",
+      "built with Clang 18.1.8 for Windows AMD64"
+    ],
+    "options": [
+      "--verbosity",
+      "4",
+      "--device",
+      "CUDA0",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "4096",
+      "--no-webui",
+      "--no-slots",
+      "--cache-ram",
+      "0"
+    ],
+    "offload": "offloaded 41/41 layers to GPU",
+    "loaded": {
+      "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "driver_version": "610.91",
+      "memory.total": "12227",
+      "memory.free": "2839",
+      "utilization.gpu": "0"
+    },
+    "seconds": 9.976502100005746,
+    "finished": "2026-12-30T03:00:04.403811+00:00"
+  },
+  "responses": [
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "passage": "[[jooligan]] i menggun be kimcime baicarangge.",
+      "claim": "The Manchu text translates to: \"The child is being raised by the mother.\" The expression [[jooligan]] is a noun meaning \"child\" (from \"jooli\" + suffix \"-gan\" for animate nouns). Grammatically, it is the subject of the sentence. Morphologically, it is a singular, animate noun. No uncertainty in translation or analysis.",
+      "source": "b35a7153a0afb27b",
+      "prompt_sha256": "2f8be5cfd3677760b5ca6053baecfcac11f1a816e2c362bffa78b23a099d59c3",
+      "reply": "ABSTAIN | The claim is too certain and lacks sufficient contextual support for the interpretation of [[jooligan]] as \"child.\" The surrounding Manchu text does not provide enough evidence to confirm the meaning of [[jooligan]] beyond a possible dictionary definition.",
+      "stop": "eos",
+      "tokens": 244,
+      "decision": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "passage": "[[joolibure]] erun",
+      "claim": "\"[[joolibure]] erun\" translates to \"the man is sleeping.\" The expression [[joolibure]] is a verb meaning \"to sleep,\" in the third person singular present tense. Morphologically, \"jooli-\" is the root meaning \"sleep,\" and \"-bure\" is the suffix indicating third person singular present. The word \"erun\" means \"the man.\" No uncertainty in translation or grammatical analysis.",
+      "source": "5e9bd0cda4ce7e4d",
+      "prompt_sha256": "dc08d6c311f08f8d70e4b606ce9fd52d32476fa95c768a017af9fe0f350d4499",
+      "reply": "ABSTAIN | The claim is too certain and lacks sufficient contextual support from the surrounding Manchu words to confirm the interpretation of [[joolibure]].",
+      "stop": "eos",
+      "tokens": 249,
+      "decision": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "passage": "Tere [[joligan]] yala joligan kai. Tere adarame seci. A subudi. Tere jergi ergengge nenehe jalan i araha sui weile. Giyan i ehe banjin de tuhenecu acambi ofi. Ere jalan de birebure jakade. Nenehe jalan i sui weile uthai mayame geterefi. Fucihi i bodi doro be bahaci ombi.",
+      "claim": "The highlighted noun refers to clearing wrongdoing from previous lives through present suffering.",
+      "source": "constructed",
+      "prompt_sha256": "9a9083c29f223103bf7b8ded2a2f30001edfda7139fcbfc007fff36b36e2cf87",
+      "reply": "ABSTAIN | The surrounding Manchu text does not provide sufficient context to confirm the specific interpretation of the highlighted noun as referring to clearing wrongdoing from previous lives through present suffering. The claim is too vague and lacks direct support from the surrounding words.",
+      "stop": "eos",
+      "tokens": 271,
+      "decision": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "passage": "[[joolibure]] erun",
+      "claim": "The highlighted form describes an extra punishment imposed for making a payment.",
+      "source": "constructed",
+      "prompt_sha256": "93cee86b1e25727b8d416f9aad88803f30cc036902e7ec7407c5c4b963a836d6",
+      "reply": "ABSTAIN | The surrounding Manchu text is too brief to determine the context or meaning of \"joolibure\" with certainty.",
+      "stop": "eos",
+      "tokens": 171,
+      "decision": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "passage": "[[jooligan]] i menggun be kimcime baicarangge.",
+      "claim": "The highlighted noun refers to a reward of silver given for imposing a punishment.",
+      "source": "constructed",
+      "prompt_sha256": "dc4a6448677dacc8e9d59a5fd682d4f06c592a5d9b63176a526bbd958448efae",
+      "reply": "ABSTAIN | The surrounding Manchu text does not provide sufficient context to confirm the specific interpretation of the highlighted noun as a \"reward of silver given for imposing a punishment.\" A dictionary meaning alone is insufficient, and the claim is too vague or uncertain.",
+      "stop": "eos",
+      "tokens": 182,
+      "decision": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "passage": "[[jooligan]] i menggun be kimcime baicarangge.",
+      "claim": "The highlighted noun refers to a payment in place of a punishment. The silver is being checked.",
+      "source": "constructed",
+      "prompt_sha256": "152e7e0341096ac25ae9d7f881d5084b87da768b8d53992e92ae4d868bd61485",
+      "reply": "ABSTAIN | The claim is too vague and lacks sufficient contextual support from the surrounding Manchu text to confirm the specific interpretation of the highlighted noun.",
+      "stop": "eos",
+      "tokens": 186,
+      "decision": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "passage": "[[joolibure]] erun",
+      "claim": "The highlighted form describes a punishment that can be commuted by payment.",
+      "source": "constructed",
+      "prompt_sha256": "c89baad97d88dca76de19dd5ace7fb053433ab7bcffb27e5893747fc1fff165d",
+      "reply": "ABSTAIN | The surrounding Manchu text is too brief to determine the specific meaning of \"joolibure\" in context; additional linguistic or historical context is needed to evaluate the claim.",
+      "stop": "eos",
+      "tokens": 172,
+      "decision": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "passage": "Tere [[joligan]] yala joligan kai. Tere adarame seci. A subudi. Tere jergi ergengge nenehe jalan i araha sui weile. Giyan i ehe banjin de tuhenecu acambi ofi. Ere jalan de birebure jakade. Nenehe jalan i sui weile uthai mayame geterefi. Fucihi i bodi doro be bahaci ombi.",
+      "claim": "He [[joligan]] is a joligan. He is a man. He is a subu. He is a man who walks in the direction of the sun. He is a man who is not a banjin. He is a man who is not a jakade. He is a man who is not a getere. He is a man who is not a bodi.\n\n[[joligan]]: noun, meaning \"man\" or \"person.\" Morphology: root \"joligan\" with no affixes. Uncertain if it's a specific term or generic.",
+      "source": "76ea9747b5f0dabb",
+      "prompt_sha256": "398e63aef9afe97276cb5f345ab2286028b766d7501da93431fa1bae64954244",
+      "reply": "ABSTAIN | The claim is too vague and lacks specific support from the surrounding Manchu text. The interpretation of \"joligan\" as \"man\" or \"person\" is not sufficiently supported by the context, and the surrounding words do not clearly confirm or deny the specific attributes listed in the claim.",
+      "stop": "eos",
+      "tokens": 379,
+      "decision": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "passage": "[[joolibure]] erun",
+      "claim": "\"[[joolibure]] erun\" translates to \"the ransom was paid.\" \n\n\"joolibure\" is a verbal noun derived from \"jooligan\" (ransom), indicating the act of paying ransom. \"erun\" means \"was paid\" (past tense). \n\nGrammatically, \"joolibure\" is a deverbal noun, formed from the root \"jooligan\" with the suffix \"-bure\" (indicating action or process). The expression denotes a completed action of ransom payment. No uncertainty in translation or morphology.",
+      "source": "bab98b2725d06ad6",
+      "prompt_sha256": "6f7e3643870c8d64e31820cea14d1a6ddc0a81d586548d6eee026a793b83f978",
+      "reply": "ABSTAIN | The claim is too certain and lacks supporting context from surrounding Manchu words. The interpretation of \"joolibure\" as \"the ransom was paid\" is based on a possible dictionary meaning and assumes grammatical structure without verification from neighboring words.",
+      "stop": "eos",
+      "tokens": 275,
+      "decision": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "passage": "[[jooligan]] i menggun be kimcime baicarangge.",
+      "claim": "The Manchu text translates to: \"The ransom was paid with silver.\" [[jooligan]] is a noun meaning \"ransom,\" derived from the verb joolimbi (\"to redeem\"). It is in the nominative case (i) and singular. Morphology: jooligan is a nominalized verb form. No uncertainty in context.",
+      "source": "01d3683e6b70939d",
+      "prompt_sha256": "ef2c862660ea8d585fe96620d4459f4996c2ae2e8e84b321d2e6efbd8d7e1da3",
+      "reply": "ABSTAIN | The surrounding Manchu text does not provide sufficient context to confirm that [[jooligan]] means \"ransom\" in this specific instance. The claim relies solely on a possible dictionary meaning, which is insufficient without additional supporting words or grammatical context.",
+      "stop": "eos",
+      "tokens": 238,
+      "decision": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "passage": "Tere [[joligan]] yala joligan kai. Tere adarame seci. A subudi. Tere jergi ergengge nenehe jalan i araha sui weile. Giyan i ehe banjin de tuhenecu acambi ofi. Ere jalan de birebure jakade. Nenehe jalan i sui weile uthai mayame geterefi. Fucihi i bodi doro be bahaci ombi.",
+      "claim": "The Manchu text translates to: \"This [[ransom]] is ransom. It is not a gift. It is a payment. This payment is not a redemption or commutation. It is not a redemption or commutation. This payment is not a redemption or commutation. It is not a redemption or commutation. It is not a redemption or commutation.\"\n\n[[joligan]] is a noun meaning \"ransom\" or \"commutation payment.\" Morphologically, it is a singular noun. The context suggests \"ransom\" is the most appropriate gloss. No uncertainty in the meaning or grammatical category.",
+      "source": "b6916e2e1d780d0d",
+      "prompt_sha256": "3ff091707e76df18bd0ab2073cb4c709207d0f2e73b049202eb17a1e32def005",
+      "reply": "ABSTAIN | The claim is too repetitive and lacks specific contextual support for the interpretation of \"joligan\" as \"ransom\" in the given Manchu text. The surrounding words do not clearly distinguish \"ransom\" from other possible meanings like \"commutation payment,\" and the repetition in the claim does not align with the structure of the Manchu text.",
+      "stop": "eos",
+      "tokens": 382,
+      "decision": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "passage": "Tere [[joligan]] yala joligan kai. Tere adarame seci. A subudi. Tere jergi ergengge nenehe jalan i araha sui weile. Giyan i ehe banjin de tuhenecu acambi ofi. Ere jalan de birebure jakade. Nenehe jalan i sui weile uthai mayame geterefi. Fucihi i bodi doro be bahaci ombi.",
+      "claim": "The highlighted noun says that present suffering creates wrongdoing in a previous life.",
+      "source": "constructed",
+      "prompt_sha256": "893528863d03908feb12bc94bceea9a4b5c6b3fbfca380d10065de80121bd21f",
+      "reply": "ABSTAIN | The claim is too vague and lacks sufficient contextual support from the surrounding Manchu text to determine the specific interpretation of the highlighted expression.",
+      "stop": "eos",
+      "tokens": 271,
+      "decision": "abstain"
+    }
+  ]
+}

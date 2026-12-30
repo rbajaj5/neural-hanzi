@@ -1,5 +1,7 @@
 # Does a larger Qwen distinguish expiation from commutation?
 
+[Follow-up: require evidence or abstain before playback](../verification/README.md).
+
 [![Qwen3-4B and Qwen3-14B read historical Manchu](cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-comparison-v2/manchu-4b-vs-14b.mp4)
 
 [Watch the narrated comparison (2:35)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-comparison-v2/manchu-4b-vs-14b.mp4) · [Captions](manchu-4b-vs-14b.srt) · [Original 4B study](../README.md) · [Sources](../SOURCES.md)

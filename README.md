@@ -6,9 +6,26 @@ This repository is not the official newsletter and does not imply collaboration,
 affiliation, or endorsement. It turns selected engineering vocabulary into
 inspectable examples of multi-agent coordination and queue-aware autonomy.
 
-## Did a larger Qwen read Manchu better?
+## Should we play this translation?
 
-[![Two spellings, three passages: Qwen3-4B versus Qwen3-14B](examples/manchu_lexical_disambiguation/larger/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-comparison-v2/manchu-4b-vs-14b.mp4)
+[![Can Qwen justify its reading of historical Manchu?](examples/manchu_lexical_disambiguation/verification/cover.png)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-evidence-v3/manchu-evidence.mp4)
+
+**[Watch the narrated MP4 (2:17)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-evidence-v3/manchu-evidence.mp4)**
+· [Claims, GPU replies and playback schedules](examples/manchu_lexical_disambiguation/verification/README.md)
+· [Captions](examples/manchu_lexical_disambiguation/verification/manchu-evidence.srt)
+
+Qwen3-14B had to quote surrounding Manchu and justify its reading or abstain.
+**It abstained on all 12 claims**, including the three confident errors and
+all three supported controls. At **0:47**, compare two opposite readings of
+the same legal heading. At **1:18**, watch a refusal arrive too late.
+
+On four simulated delivery schedules per assisted mistake, a timer played
+**6/12** errors. The queue played **0/12**, but also **0/12** supported
+readings. No approval arrived, so this does not show that matching revision
+IDs improved the result. GPU: RTX 5070 Ti Laptop. Video render and mux:
+30.23 s, excluding inference, typesetting and speech synthesis.
+
+### Did a larger Qwen read Manchu better?
 
 **[Watch the narrated comparison (2:35)](https://github.com/rbajaj5/neural-hanzi/releases/download/manchu-comparison-v2/manchu-4b-vs-14b.mp4)**
 · [Passages, model answers and results](examples/manchu_lexical_disambiguation/larger/README.md)

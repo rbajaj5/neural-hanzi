@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:05,750
+The ransom was paid with silver.
+That was the translation. Here was the confidence claim.
+
+2
+00:00:05,750 --> 00:00:10,917
+No uncertainty in context.
+Would you let a translation tool read that aloud?
+
+3
+00:00:10,917 --> 00:00:17,417
+The passage actually describes checking silver
+paid in place of a penalty. The model missed that link.
+
+4
+00:00:17,417 --> 00:00:24,875
+Our new rule asks the same model for evidence.
+Quote nearby Manchu words and explain why they support the claim.
+
+5
+00:00:24,875 --> 00:00:31,958
+If you can't, abstain. For the silver passage,
+the model said the claim relied on a dictionary meaning alone.
+
+6
+00:00:31,958 --> 00:00:39,958
+We tried all three confident mistakes from our earlier experiment.
+Each time, the verifier declined to endorse the reading.
+
+7
+00:00:39,958 --> 00:00:46,792
+That includes a passage about clearing past wrongdoing,
+and a legal heading about a punishment that can be commuted.
+
+8
+00:00:46,792 --> 00:00:54,125
+But what if we give the verifier a good interpretation?
+This time we supplied the missing relationship ourselves.
+
+9
+00:00:54,125 --> 00:01:01,417
+We also reversed it. One claim replaces a penalty with payment.
+The other adds a penalty for making a payment.
+
+10
+00:01:01,417 --> 00:01:06,958
+The model abstained on both.
+In fact, it abstained on every one of the twelve claims.
+
+11
+00:01:06,958 --> 00:01:11,375
+That includes three supported readings.
+None would have reached the listener.
+
+12
+00:01:11,375 --> 00:01:17,583
+Now we can separate the language question from the timing question.
+What if the verdict arrives too late?
+
+13
+00:01:17,583 --> 00:01:25,042
+In this simulated queue, a translation is ready at time zero.
+The player has three hundred milliseconds to decide.
+
+14
+00:01:25,042 --> 00:01:32,458
+The timer plays the answer when time runs out.
+The queue instead waits for approval tied to this exact revision.
+
+15
+00:01:32,458 --> 00:01:40,417
+Here the refusal arrives after playback would have started.
+The queue has already deferred. The timer cannot take its words back.
+
+16
+00:01:40,417 --> 00:01:47,583
+For each of the three confident mistakes,
+we tried four delivery schedules. That's twelve playback opportunities.
+
+17
+00:01:47,583 --> 00:01:54,250
+The timer let six mistakes through. The queue let none through.
+But it also played none of the supported readings.
+
+18
+00:01:54,250 --> 00:02:03,042
+Simply requiring any approval also gave silence.
+No approval ever arrived, so we couldn't show a benefit from matching identities.
+
+19
+00:02:03,042 --> 00:02:09,208
+Timing rules can prevent unverified playback.
+They cannot make this model understand Manchu.
+
+20
+00:02:09,208 --> 00:02:17,292
+The next test needs a specialist to check the evidence,
+and a verifier that sometimes says yes for the right reasons.

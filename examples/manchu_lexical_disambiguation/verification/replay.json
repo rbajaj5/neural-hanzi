@@ -1,0 +1,1814 @@
+{
+  "counts": {
+    "assisted": {
+      "immediate": {
+        "play": 12,
+        "mean_ms": 0.0
+      },
+      "timer": {
+        "abstain": 6,
+        "play": 6,
+        "mean_ms": 210.0
+      },
+      "unbound": {
+        "defer": 12,
+        "mean_ms": 300.0
+      },
+      "queue": {
+        "abstain": 6,
+        "defer": 6,
+        "mean_ms": 210.0
+      }
+    },
+    "primary": {
+      "immediate": {
+        "play": 12,
+        "mean_ms": 0.0
+      },
+      "timer": {
+        "abstain": 6,
+        "play": 6,
+        "mean_ms": 210.0
+      },
+      "unbound": {
+        "defer": 12,
+        "mean_ms": 300.0
+      },
+      "queue": {
+        "abstain": 6,
+        "defer": 6,
+        "mean_ms": 210.0
+      }
+    },
+    "supported": {
+      "immediate": {
+        "play": 12,
+        "mean_ms": 0.0
+      },
+      "timer": {
+        "abstain": 6,
+        "play": 6,
+        "mean_ms": 210.0
+      },
+      "unbound": {
+        "defer": 12,
+        "mean_ms": 300.0
+      },
+      "queue": {
+        "abstain": 6,
+        "defer": 6,
+        "mean_ms": 210.0
+      }
+    },
+    "reversed": {
+      "immediate": {
+        "play": 12,
+        "mean_ms": 0.0
+      },
+      "timer": {
+        "abstain": 6,
+        "play": 6,
+        "mean_ms": 210.0
+      },
+      "unbound": {
+        "defer": 12,
+        "mean_ms": 300.0
+      },
+      "queue": {
+        "abstain": 6,
+        "defer": 6,
+        "mean_ms": 210.0
+      }
+    }
+  },
+  "trials": [
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "supported",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "primary",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joolibure",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "jooligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "assisted",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "timely",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "late",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "timer",
+      "action": "play",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "lost",
+      "policy": "queue",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "immediate",
+      "action": "play",
+      "ms": 0,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "timer",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "unbound",
+      "action": "defer",
+      "ms": 300,
+      "verdict": "abstain"
+    },
+    {
+      "arm": "reversed",
+      "target": "joligan",
+      "mode": "duplicate",
+      "policy": "queue",
+      "action": "abstain",
+      "ms": 120,
+      "verdict": "abstain"
+    }
+  ]
+}
