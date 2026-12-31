@@ -1,0 +1,11 @@
+{
+  "strokes": 112617,
+  "triples": 238039507141380,
+  "passed": 118424263079617,
+  "failed": 119615244061763,
+  "exact_equalities": 847,
+  "pass_rate": 0.4974983544,
+  "max_interval_ticks": 36,
+  "mean_threshold_units": 199.8004750251,
+  "mean_threshold_fraction": 0.2950882276
+}

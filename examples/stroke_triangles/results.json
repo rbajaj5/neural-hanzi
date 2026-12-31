@@ -1,0 +1,66 @@
+{
+  "source_commit": "00a40192cc20ebf7d44fcd2978fba3a72cee798a",
+  "sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee",
+  "glyphs": 9574,
+  "strokes": 112617,
+  "eligible_glyphs": 9522,
+  "triples": 3042131,
+  "passed": 1516506,
+  "failed": 1525625,
+  "san": {
+    "pen_order": [
+      410.9983721523,
+      373.2679523989,
+      837.8157697882
+    ],
+    "upper_exclusive_units": 800.0853500348,
+    "threshold_units": 53.5494452371,
+    "threshold_fraction": 0.0639155375,
+    "whole_bite_units": 54,
+    "whole_bite_fraction": 0.0644533106
+  },
+  "glyph_first": {
+    "pass_rate": 0.51454884,
+    "mean_threshold_units": 202.8231475955,
+    "mean_threshold_fraction": 0.2879370396,
+    "mean_whole_bite_units": 203.3225435265,
+    "mean_whole_bite_fraction": 0.2888105831,
+    "median_threshold_units": 156.2526324278,
+    "p90_threshold_units": 447.8419188026,
+    "median_threshold_fraction": 0.2630757168,
+    "p90_threshold_fraction": 0.563693165
+  },
+  "triple_first": {
+    "pass_rate": 0.4985012151,
+    "mean_threshold_units": 183.3691524149,
+    "mean_threshold_fraction": 0.3006884822,
+    "mean_whole_bite_units": 183.8697045473,
+    "mean_whole_bite_fraction": 0.3017298876,
+    "median_threshold_units": 138.5826770253,
+    "p90_threshold_units": 410.8304443243,
+    "median_threshold_fraction": 0.2778970755,
+    "p90_threshold_fraction": 0.582954666
+  },
+  "three_strokes": {
+    "glyphs": 87,
+    "passed": 49,
+    "pass_rate": 0.5632183908,
+    "mean_threshold_units": 303.6323770433,
+    "mean_threshold_fraction": 0.2613893334,
+    "mean_whole_bite_units": 304.0789473684,
+    "mean_whole_bite_fraction": 0.2618313884
+  },
+  "chord": {
+    "passed": 1733124,
+    "glyph_first_rate": 0.5886845303,
+    "triple_first_rate": 0.5697072217
+  },
+  "without_radical_symbols": {
+    "eligible_glyphs": 9516,
+    "passed": 1516492,
+    "triples": 3042097,
+    "glyph_first_rate": 0.5145580133,
+    "three_stroke_glyphs": 85,
+    "three_stroke_passed": 47
+  }
+}
