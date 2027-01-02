@@ -1,0 +1,122 @@
+{
+  "actual_calls": {
+    "copy": {
+      "calls": 192,
+      "input_tokens": 101876,
+      "median_ms": 802.155,
+      "output_tokens": 384
+    },
+    "dev": {
+      "calls": 3,
+      "input_tokens": 1281,
+      "median_ms": 495.946,
+      "output_tokens": 6
+    },
+    "independent": {
+      "calls": 288,
+      "input_tokens": 150510,
+      "median_ms": 951.399,
+      "output_tokens": 576
+    },
+    "teach": {
+      "calls": 1,
+      "input_tokens": 1245,
+      "median_ms": 2058.639,
+      "output_tokens": 24
+    },
+    "transfer": {
+      "calls": 192,
+      "input_tokens": 106484,
+      "median_ms": 1179.64,
+      "output_tokens": 384
+    }
+  },
+  "by_arm": {
+    "copy": {
+      "A_hits": 76,
+      "B_hits": 76,
+      "C_hits": 76,
+      "abstain": 0,
+      "correct": 76,
+      "follow_A": 192,
+      "follow_wrong_A": 40,
+      "follower_changes": 3,
+      "follower_gains": 3,
+      "follower_losses": 0,
+      "lost_A": 0,
+      "rescued_A": 0,
+      "unanimous": 96,
+      "unanimous_wrong": 20,
+      "wrong": 20
+    },
+    "independent": {
+      "A_hits": 76,
+      "B_hits": 74,
+      "C_hits": 75,
+      "abstain": 0,
+      "correct": 75,
+      "follow_A": 189,
+      "follow_wrong_A": 40,
+      "follower_changes": 0,
+      "follower_gains": 0,
+      "follower_losses": 0,
+      "lost_A": 1,
+      "rescued_A": 0,
+      "unanimous": 94,
+      "unanimous_wrong": 20,
+      "wrong": 21
+    },
+    "transfer": {
+      "A_hits": 76,
+      "B_hits": 74,
+      "C_hits": 75,
+      "abstain": 0,
+      "correct": 75,
+      "follow_A": 189,
+      "follow_wrong_A": 40,
+      "follower_changes": 4,
+      "follower_gains": 2,
+      "follower_losses": 2,
+      "lost_A": 1,
+      "rescued_A": 0,
+      "unanimous": 94,
+      "unanimous_wrong": 20,
+      "wrong": 21
+    }
+  },
+  "calls": 676,
+  "lexical_hits": 8,
+  "paired": {
+    "copy_minus_independent": {
+      "bootstrap95_pp": [
+        0.0,
+        3.125
+      ],
+      "delta_pp": 1.042,
+      "gains": 1,
+      "losses": 0,
+      "mcnemar_two_sided_p": 1.0
+    },
+    "transfer_minus_copy": {
+      "bootstrap95_pp": [
+        -3.125,
+        0.0
+      ],
+      "delta_pp": -1.042,
+      "gains": 0,
+      "losses": 1,
+      "mcnemar_two_sided_p": 1.0
+    },
+    "transfer_minus_independent": {
+      "bootstrap95_pp": [
+        -3.125,
+        3.125
+      ],
+      "delta_pp": 0.0,
+      "gains": 1,
+      "losses": 1,
+      "mcnemar_two_sided_p": 1.0
+    }
+  },
+  "questions": 96
+}

@@ -1,0 +1,155 @@
+{
+  "arms": {
+    "independent": {
+      "n": 96,
+      "errors": [
+        20,
+        22,
+        21
+      ],
+      "all_three_wrong": 20,
+      "expected_all_wrong_if_marginally_independent": 1.003,
+      "covariance_PC1_pct": 97.355,
+      "shuffle_PC1_median_pct": 38.598,
+      "shuffle_PC1_95pct_range_pct": [
+        35.151,
+        44.24
+      ],
+      "pairwise_correlation": [
+        [
+          1.0,
+          0.94083,
+          0.96946
+        ],
+        [
+          0.94083,
+          1.0,
+          0.97047
+        ],
+        [
+          0.96946,
+          0.97047,
+          1.0
+        ]
+      ]
+    },
+    "copy": {
+      "n": 96,
+      "errors": [
+        20,
+        20,
+        20
+      ],
+      "all_three_wrong": 20,
+      "expected_all_wrong_if_marginally_independent": 0.868,
+      "covariance_PC1_pct": 100.0,
+      "shuffle_PC1_median_pct": 38.373,
+      "shuffle_PC1_95pct_range_pct": [
+        35.218,
+        43.986
+      ],
+      "pairwise_correlation": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "transfer": {
+      "n": 96,
+      "errors": [
+        20,
+        22,
+        21
+      ],
+      "all_three_wrong": 20,
+      "expected_all_wrong_if_marginally_independent": 1.003,
+      "covariance_PC1_pct": 97.355,
+      "shuffle_PC1_median_pct": 38.622,
+      "shuffle_PC1_95pct_range_pct": [
+        35.151,
+        44.242
+      ],
+      "pairwise_correlation": [
+        [
+          1.0,
+          0.94083,
+          0.96946
+        ],
+        [
+          0.94083,
+          1.0,
+          0.97047
+        ],
+        [
+          0.96946,
+          0.97047,
+          1.0
+        ]
+      ]
+    }
+  },
+  "curbs": {
+    "clean": {
+      "zero": {
+        "completed": 42.046875,
+        "conflict_ticks": 0.0
+      },
+      "queue": {
+        "completed": 42.046875,
+        "conflict_ticks": 0.0
+      }
+    },
+    "drop": {
+      "zero": {
+        "completed": 46.4296875,
+        "conflict_ticks": 37.0
+      },
+      "queue": {
+        "completed": 40.515625,
+        "conflict_ticks": 0.0
+      }
+    },
+    "outage": {
+      "zero": {
+        "completed": 47.9921875,
+        "conflict_ticks": 45.90625
+      },
+      "queue": {
+        "completed": 32.0703125,
+        "conflict_ticks": 0.0
+      }
+    }
+  },
+  "same_covariance": [
+    {
+      "ticks": [
+        "AB",
+        "AC",
+        "BC",
+        ""
+      ],
+      "triple_ticks": 0
+    },
+    {
+      "ticks": [
+        "ABC",
+        "A",
+        "B",
+        "C"
+      ],
+      "triple_ticks": 1
+    }
+  ]
+}

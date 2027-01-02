@@ -1,0 +1,42 @@
+{
+  "before": {
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "driver_version": "610.91",
+    "memory.total": "12227",
+    "memory.free": "11944",
+    "utilization.gpu": "0"
+  },
+  "script": "1321b5203b5d5547c751c4690aa714e865f4f08212e04058423d613ba6cc6ad3",
+  "source": "eb890c90b1a424668ec39371964a8daaa84ac93eb6f7e39d63e99d0936b28340",
+  "llama_version": [
+    "version: 1.2.0-dev (build 1, commit 868803eb5)",
+    "built with Clang 18.1.8 for Windows AMD64"
+  ],
+  "options": [
+    "--verbosity",
+    "4",
+    "--device",
+    "CUDA0",
+    "--gpu-layers",
+    "all",
+    "--fit",
+    "off",
+    "--parallel",
+    "1",
+    "--ctx-size",
+    "6144",
+    "--no-webui",
+    "--no-slots",
+    "--cache-ram",
+    "0"
+  ],
+  "offload": "offloaded 41/41 layers to GPU",
+  "loaded": {
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "driver_version": "610.91",
+    "memory.total": "12227",
+    "memory.free": "2525",
+    "utilization.gpu": "0"
+  },
+  "elapsed_s": 59.618
+}

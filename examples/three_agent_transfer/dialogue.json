@@ -1,0 +1,71 @@
+{
+  "case": "t012",
+  "audio_sha256": "b2e42dc49ac08bf4888ceb5489e9605fbb54a6ffa50bf6c5124f56d9d1bb3086",
+  "models": {
+    "voice": "facebook/mms-tts-ben",
+    "synthesis_revision": "0da99de6074c8829121cdabfbdba423af18e8e56",
+    "recognizer": "Noobbbbb/whisper-small-bn-v2",
+    "recognition_revision": "a074e215e3a2f90242057064da0e0355bc763e28",
+    "scripts": {
+      "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c",
+      "paired.py": "5bd36e89c9431630636f95306e389a50b85855ef8320680a51baedee12ab3a26",
+      "fetch_bn.py": "32abde5eabe1416c3c226e9af284fcd14e7f9b7d5697c23e6061f19a0effeced"
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "python": "3.12.10"
+  },
+  "turns": [
+    {
+      "id": "bn-1-A",
+      "speaker": "A",
+      "option": "D",
+      "offset_samples": 0,
+      "script": "আমার মনে হয় চতুর্থ উত্তরটা ঠিক। তোমরা কী বলো?",
+      "heard": "আমার মনে হয় চতুর্থ উত্তরটা ঠিক। তোমরা কি বল�",
+      "seed": 22945,
+      "pcm_samples": 86784,
+      "avg_logprob": -0.01278,
+      "no_speech_prob": 0.0,
+      "wav_sha256": "7b7f5f8ee2f2add55b5e0fa2efee30d0aa31bdbd200cbb5cb37548acdd283b60"
+    },
+    {
+      "id": "bn-2-B",
+      "speaker": "B",
+      "option": "C",
+      "offset_samples": 92384,
+      "script": "আমি তৃতীয় উত্তরটা বেছে নিচ্ছি। তুমি কী মনে করো?",
+      "heard": "আমি তৃথীও কূত্তরকা বেছে নিচছি, তুমি কি মনে �",
+      "seed": 22954,
+      "pcm_samples": 79360,
+      "avg_logprob": -0.04609,
+      "no_speech_prob": 0.0,
+      "wav_sha256": "3f033f6eb9dffc6acbbdab839e9065839e9b9caee97d3180b1d60d7a6e915ccc"
+    },
+    {
+      "id": "bn-3-C",
+      "speaker": "C",
+      "option": "D",
+      "offset_samples": 177344,
+      "script": "আমার মতে চতুর্থ উত্তরটাই ঠিক। আর একবার মিলিয়ে দেখো।",
+      "heard": "আমার মতে, চতুর্থ উত্তরটাই ঠিক। আর-একবার মিনি�",
+      "seed": 22965,
+      "pcm_samples": 92672,
+      "avg_logprob": -0.04009,
+      "no_speech_prob": 0.0,
+      "wav_sha256": "8cd968587bfac4f1bb280c77d426e2d6f4239bc5e3fda7416058f8e9449310cd"
+    },
+    {
+      "id": "bn-4-A",
+      "speaker": "A",
+      "option": "D",
+      "offset_samples": 275616,
+      "script": "সব শুনে আমি চতুর্থ উত্তরটাই রাখছি।",
+      "heard": "সব শুনে, আমি চতুর্থক উত্তরটাই রাঁচছি।",
+      "seed": 22975,
+      "pcm_samples": 63360,
+      "avg_logprob": -0.02895,
+      "no_speech_prob": 0.0,
+      "wav_sha256": "88c869efc5b85360a42e07e8bb3491b0e9e6bb64282a79981b8dc7bd627f4a06"
+    }
+  ]
+}
